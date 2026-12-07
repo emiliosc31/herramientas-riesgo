@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluador de riesgo portuario</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: informe técnico de seguridad portuaria, sobrio y claro para quien empieza.
+   IDEA: la puerta de un contenedor con su precinto y su placa de inspección.
+   PICTURE: el panel de resultado como puerta corrugada con la cifra estarcida, y la matriz amenaza × vulnerabilidad.
+   COLOUR and TYPE: azul mar profundo, amarillo de señalización, rojo contenedor; Saira Stencil para cifras y títulos, IBM Plex Sans para el texto.
+   LAYOUT: cabecera con pestañas; en Evaluar, formulario a la izquierda y resultado fijo a la derecha; en móvil, barra de resultado abajo. */
+:root{color-scheme:light dark;--bg:light-dark(#eef2f3,#0b1316);--card:light-dark(#fff,#132026);--soft:light-dark(#f5f8f9,#0f1a1f);--ink:light-dark(#0f1c22,#e4edf0);--mut:light-dark(#4f6168,#97aab1);--line:light-dark(#d3dce0,#27383f);--sea:light-dark(#0e3b4a,#0d3442);--seaink:light-dark(#0e3b4a,#7cc3d8);--acc:#ffc400;--low:#2f7d55;--mid:#b07900;--high:#d0601a;--crit:#b52f27;--r:10px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{text-wrap:balance}
+header{background:var(--sea);color:#eef6f8;border-bottom:6px solid var(--acc)}
+.hin{max-width:1320px;margin:0 auto;padding:clamp(18px,3vw,34px) max(4vw,16px) 0}
+header h1{font:400 clamp(28px,4.2vw,44px)/1.05 "Saira Stencil One",sans-serif;margin:0 0 6px;letter-spacing:.5px}
+header p{margin:0;color:#c3dae1;max-width:70ch;font-size:15px}
+#status{font-size:13px;color:#a9c9d3;margin-top:6px}
+nav{display:flex;gap:4px;overflow-x:auto;margin-top:16px;scrollbar-width:none}
+nav a{flex:none;color:#d6e8ee;text-decoration:none;padding:11px 16px;border-radius:8px 8px 0 0;font-weight:500;font-size:15px}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+nav a:hover:not([aria-current]){background:rgba(255,255,255,.08)}
+main{max-width:1320px;margin:0 auto;padding:clamp(16px,2.5vw,32px) max(4vw,16px) 96px}
+section.view{display:none}section.view.on{display:block}
+.split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,2.4vw,30px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(16px,2vw,24px);margin-bottom:16px}
+.card h2{font-size:20px;margin:0 0 4px;font-weight:600}
+.card h3{font-size:17px;margin:0 0 4px;font-weight:600}
+.hint{color:var(--mut);font-size:14px;margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px 16px}
+label.f{display:block;font-size:14px;font-weight:500}
+input[type=text],input[type=date],input[type=number],select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;margin-top:4px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink);min-height:44px}
+textarea{min-height:110px;resize:vertical}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:10px 16px;border-radius:8px;border:0;background:var(--sea);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.warn{background:var(--crit)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qh{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--seaink);font:600 14px/1 "IBM Plex Sans";cursor:pointer;flex:none;padding:0}
+.help{display:none;background:var(--soft);border-left:3px solid var(--acc);padding:9px 12px;margin:6px 0 2px;font-size:14px;border-radius:0 8px 8px 0}
+.help.on{display:block}.help .norm{color:var(--mut);font-size:13px;margin-top:4px}
+.help button{margin-top:6px;font:inherit;font-size:13px;font-weight:600;color:var(--seaink);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:9px 2px;border-top:1px solid var(--line);font-size:15px}
+.chk:first-child{border-top:0}.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--sea);flex:none}
+.chk label{flex:1;cursor:pointer}
+.layer{border:1px solid var(--line);border-radius:10px;margin-top:12px;overflow:hidden}
+.lh{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 14px;background:var(--soft)}
+.lh h3{margin:0;font-size:16px}.lh small{color:var(--mut);font-size:13px;white-space:nowrap}
+.ctl{padding:10px 14px;border-top:1px solid var(--line)}
+.ctop{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.cname{flex:1 1 260px;display:flex;gap:8px;align-items:flex-start;font-size:15px}
+.key{display:inline-block;font-size:11px;font-weight:600;background:var(--acc);color:#3a2c00;border-radius:4px;padding:1px 6px;margin-left:4px;vertical-align:2px;white-space:nowrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;flex:none}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{padding:8px 11px;font-size:14px;cursor:pointer;min-height:40px;display:flex;align-items:center;border-left:1px solid var(--line);white-space:nowrap}
+.seg label:first-of-type{border-left:0}
+.seg input:focus-visible+label{outline:3px solid var(--acc);outline-offset:-3px}
+.seg input[value=si]:checked+label{background:var(--low);color:#fff}
+.seg input[value=parcial]:checked+label{background:var(--mid);color:#fff}
+.seg input[value=no]:checked+label{background:var(--crit);color:#fff}
+.seg input[value=na]:checked+label{background:var(--mut);color:#fff}
+aside.res{position:sticky;top:14px;align-self:start}
+.door{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.plate{position:relative;padding:20px 22px 18px;color:#fff;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 14px,rgba(0,0,0,.09) 14px 28px),var(--lvl,var(--crit));transition:background-color .4s}
+.plate .lab{font-size:14px;opacity:.92}
+.score{font:400 clamp(70px,9vw,110px)/1 "Saira Stencil One",sans-serif;margin:4px 0 4px;font-variant-numeric:tabular-nums}
+.lvl{display:inline-block;background:#fff;color:#111;font-weight:600;border-radius:6px;padding:3px 10px;font-size:15px}
+.seal{position:absolute;right:18px;top:18px;width:60px;height:60px;border-radius:50%;background:var(--acc);color:#3a2c00;display:grid;place-items:center;font:600 11px/1.15 "IBM Plex Sans";text-align:center;box-shadow:inset 0 0 0 4px rgba(0,0,0,.13)}
+.sub{padding:14px 20px;border-top:1px solid var(--line);font-size:15px}
+.sub>strong{display:block;margin-bottom:6px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kpis small{display:block;color:var(--mut);font-size:12.5px;line-height:1.25}.kpis b{font-size:22px;font-variant-numeric:tabular-nums}
+.mx{display:grid;grid-template-columns:22px 1fr;gap:6px;align-items:stretch}
+.my{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12.5px;color:var(--mut);text-align:center}
+.mgrid{position:relative;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);aspect-ratio:5/3.2;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.mgrid span{opacity:.36}
+:root:not([data-theme=light]) .mgrid span{opacity:light-dark(.36,.6)}
+.dot{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#fff;border:4px solid #111;box-shadow:0 0 0 2px #fff;transition:left .4s,top .4s}
+.mxl{font-size:12.5px;color:var(--mut);text-align:center;margin-top:4px;grid-column:2}
+.bar{display:grid;grid-template-columns:9.6em 1fr 3.2em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.bar i{display:block;height:10px;border-radius:5px;background:light-dark(#e1e7ea,#22323a);overflow:hidden}.bar i em{display:block;height:100%;background:var(--seaink);border-radius:5px;transition:width .4s}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.warn{background:light-dark(#fff4cf,#3a2f05);border-left:4px solid var(--acc);padding:10px 12px;border-radius:0 8px 8px 0;font-size:14px;margin-top:10px}
+.ok{background:light-dark(#e4f4ea,#0f2a1c);border-left:4px solid var(--low);padding:10px 12px;border-radius:0 8px 8px 0;font-size:14px;margin-top:10px}
+ol.gaps{margin:4px 0 0;padding-left:1.4em;font-size:14px}ol.gaps li{margin:6px 0}
+.pts{font-weight:600;color:var(--crit);white-space:nowrap;font-variant-numeric:tabular-nums}
+.muted{color:var(--mut)}small.muted{font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13.5px;color:var(--mut)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td select,td input{min-height:38px;padding:6px 8px;font-size:14px;margin:0}
+td select{min-width:7.2em}td input[type=text]{min-width:9em}
+td .btn{min-height:36px;padding:6px 11px;font-size:14px}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;color:#fff;white-space:nowrap}
+.scroll{overflow-x:auto}
+.fig{position:relative;height:220px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.ai-out{font-size:15px;margin-top:12px}.ai-out h4{font-size:16px;margin:16px 0 4px}.ai-out ul,.ai-out ol{margin:4px 0;padding-left:1.3em}.ai-out p{margin:6px 0}.ai-out li{margin:3px 0}
+.stale{font-size:13px;color:var(--high);margin-top:6px}
+.q{background:var(--soft);border-radius:8px;padding:8px 12px;margin:14px 0 4px;font-size:14px;font-weight:500}
+.prop{width:100%;font-size:14px}
+.msg{font-size:14px;margin-top:8px;min-height:1.2em}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.tile small{color:var(--mut);display:block;font-size:13px}.tile b{font:400 34px/1.1 "Saira Stencil One",sans-serif}
+.hbar{display:grid;grid-template-columns:minmax(0,13em) 1fr 3.4em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.hbar i{display:block;height:14px;border-radius:4px;background:light-dark(#e1e7ea,#22323a);overflow:hidden}.hbar i em{display:block;height:100%}
+.hbar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hbar b{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.mbar{display:none}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;position:relative;padding:4px 0 12px 44px}.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;font-weight:600}
+dl.gl dt{font-weight:600;margin-top:10px}dl.gl dd{margin:2px 0 0;color:var(--mut)}
+.note{color:var(--mut);font-size:13px;margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font:inherit;font-size:13px;font-weight:500;border:1px solid var(--line);background:var(--card);color:var(--seaink);border-radius:999px;padding:5px 11px;cursor:pointer;min-height:32px}
+.chip:hover{border-color:var(--seaink)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:8px 0 18px}
+.fcard{text-align:left;font:inherit;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:11px 13px;cursor:pointer;color:var(--ink);min-height:44px}
+.fcard:hover{border-color:var(--seaink)}.fcard b{display:block;font-size:15px}.fcard small{color:var(--mut);font-size:12.5px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;border-radius:4px;padding:1px 7px;margin-top:4px}
+.tag.of{background:light-dark(#dcefe4,#163627);color:light-dark(#1f5b3b,#9fdcb8)}.tag.pr{background:light-dark(#fbeccc,#3a2f05);color:light-dark(#6b4b00,#f3d27a)}.tag.us{background:light-dark(#e2ecf5,#16293a);color:light-dark(#1d4a73,#9cc7ee)}
+mark{background:#ffe48a;color:#111;border-radius:2px;padding:0 1px}
+.hit{border-top:1px solid var(--line);padding:10px 0}.hit:first-child{border-top:0}.hit b{font-size:15px}.hit p{margin:4px 0;font-size:14.5px}
+#fichabox{border:2px solid var(--seaink)}
+.frag{white-space:pre-wrap;background:var(--soft);padding:12px 14px;border-radius:8px;font-size:14.5px;max-height:420px;overflow:auto}
+.cat h3{margin:14px 0 2px}
+.evrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.evrow select{width:auto;min-width:12em;flex:0 0 auto;min-height:38px;padding:6px 8px;font-size:14px;margin:0}
+.evrow input{flex:1 1 220px;min-height:38px;padding:6px 10px;font-size:14px;margin:0}
+.chk2{display:flex;gap:8px;align-items:center;font-size:15px;padding:4px 0}.chk2 input{width:20px;height:20px;accent-color:var(--sea)}
+.scn{display:grid;grid-template-columns:1.6em 1fr auto;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.scn i{font-style:normal;font-weight:600;color:var(--mut)}
+.qa li{margin:4px 0;font-size:14.5px}.qa .e{color:var(--crit)}.qa .w{color:var(--mid)}.qa .o{color:var(--low)}
+.prog{font-size:14px;color:var(--mut);margin-top:8px}
+iframe.prev{width:100%;height:900px;border:1px solid var(--line);border-radius:8px;background:#fff;margin-top:12px}
+@media(max-width:900px){.split{grid-template-columns:1fr}aside.res{position:static}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:5;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:var(--lvl,var(--crit));color:#fff;font-weight:600;box-shadow:0 -2px 10px rgba(0,0,0,.2)}
+ .mbar b{font:400 28px/1 "Saira Stencil One",sans-serif}.mbar a{color:#fff;font-size:14px}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,1fr)}.bar{grid-template-columns:7.4em 1fr 3em}.hbar{grid-template-columns:minmax(0,8em) 1fr 3.2em}
+ table.stack thead{display:none}table.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}table.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}table.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--mut);font-size:13px}table.stack td:empty{display:none}table.stack td.n{text-align:start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>#fillcard,.card:has([data-ai="diag"]),.card:has([data-ai="plan"]),.card:has(#qf),.card:has(#kbaf),.card:has(#up-file),#b-rep,[data-ai],[data-copy],[data-ask]{display:none!important}</style>
+</head>
+<body><div style="background:#f2c230;color:#0d2236;font:600 13px/1.4 system-ui,sans-serif;padding:6px 14px;text-align:center">Versión local, sin Claude · Datos a 07/12/2026 · <a href="../Abrir%20herramientas.html" style="color:inherit">Todas las herramientas</a></div>
+<header><div class="hin">
+  <h1>Evaluador de riesgo portuario</h1>
+  <p>Mide el riesgo de que un envío marítimo sea usado por el crimen organizado y propone las medidas para reducirlo. Modelo del corredor Guayaquil–Algeciras.</p>
+  <div id="status">Cargando tus datos…</div>
+  <nav aria-label="Secciones">
+    <a href="#evaluar">1. Evaluar</a><a href="#plan">2. Plan de acción</a><a href="#ia">3. Informes</a><a href="#cartera">4. Cartera</a><a href="#normativa">5. Normativa</a><a href="#modelo">6. Modelo</a><a href="#ayuda">Ayuda</a>
+  </nav>
+</div></header>
+
+<main>
+<!-- EVALUAR -->
+<section class="view" id="v-evaluar">
+<div class="split">
+<div id="form">
+  <div class="card">
+    <div class="row" style="justify-content:space-between"><h2 id="evtitle">Nueva evaluación</h2><span class="muted" id="dirty"></span></div>
+    <div class="row" style="margin-top:8px"><button class="btn alt" type="button" id="b-new">Nueva en blanco</button><button class="btn alt" type="button" id="b-ex">Cargar ejemplo</button><button class="btn" type="button" id="b-save">Guardar en la cartera</button></div>
+    <p class="msg" id="savemsg" role="status"></p>
+  </div>
+
+  <div class="card" id="fillcard">
+    <h2>Rellenar con IA a partir de un texto</h2>
+    <p class="hint">Pega un correo de reserva, una nota o la descripción del envío. La IA propone los valores y tú decides cuáles aplicar.</p>
+    <textarea id="filltext" placeholder="Ejemplo: Nuevo cliente de Guayaquil, dado de alta hace dos meses, quiere enviar 3 contenedores refrigerados de plátano a Algeciras con transbordo en Panamá. Paga un intermediario de Panamá…"></textarea>
+    <div class="row" style="margin-top:8px"><button class="btn" type="button" id="b-fill">Proponer valores</button><span class="muted" id="fillstate"></span></div>
+    <div id="fillprop"></div>
+  </div>
+
+  <div class="card">
+    <h2>Paso 0 · Encargo</h2>
+    <p class="hint">Los datos del trabajo que te han encargado. No cambian el cálculo, pero sin ellos el informe no se puede entregar: un informe profesional dice para quién es, qué se ha evaluado, cómo y con qué límites.</p>
+    <div class="grid2">
+      <label class="f">Cliente (empresa que encarga)<input type="text" data-e="cliente" autocomplete="off"></label>
+      <label class="f">Actividad del cliente<input type="text" data-e="sector" autocomplete="off" placeholder="Naviera, terminal, transitario…"></label>
+      <label class="f">Consultor responsable<input type="text" data-e="consultor" autocomplete="off"></label>
+      <label class="f">Fecha de la visita o del trabajo de campo<input type="date" data-e="visita"></label>
+      <label class="f">Clasificación del informe<select data-e="clasif"><option>Confidencial</option><option>Uso interno</option><option>Difusión restringida</option></select></label>
+      <label class="f">Versión<input type="text" data-e="version" autocomplete="off"></label>
+    </div>
+    <label class="f" style="margin-top:12px">Alcance: qué se ha evaluado y qué no<textarea data-e="alcance" style="min-height:70px"></textarea></label>
+    <div style="margin-top:10px"><span class="f" style="font-size:14px;font-weight:500">Cómo se ha obtenido la información</span>
+      <div class="grid2" id="metodos" style="margin-top:4px"></div></div>
+    <div class="grid2" style="margin-top:8px">
+      <label class="f">Personas entrevistadas (puestos, no nombres)<textarea data-e="entrevistados" style="min-height:60px"></textarea></label>
+      <label class="f">Documentos revisados<textarea data-e="documentos" style="min-height:60px"></textarea></label>
+    </div>
+    <label class="f" style="margin-top:12px">Limitaciones (lo que no se pudo comprobar)<textarea data-e="limitaciones" style="min-height:60px"></textarea></label>
+  </div>
+
+  <div class="card">
+    <h2>Paso 1 · Datos del envío</h2>
+    <p class="hint">Sirven para identificar la evaluación. No cambian el cálculo, salvo el impacto.</p>
+    <div class="grid2">
+      <label class="f">Operador evaluado<input type="text" data-k="op" autocomplete="off"></label>
+      <label class="f">Tipo de operador<select data-k="tipo"><option>Naviera</option><option>Terminal portuaria</option><option>Transitario</option><option>Importador</option><option>Exportador</option></select></label>
+      <label class="f">Ruta<input type="text" data-k="ruta" autocomplete="off"></label>
+      <label class="f">Puerto de origen<input type="text" data-k="puerto" autocomplete="off"></label>
+      <label class="f">Referencia del envío<input type="text" data-k="ref" autocomplete="off"></label>
+      <label class="f">Fecha de la evaluación<input type="date" data-k="fecha"></label>
+      <label class="f">Evaluado por<input type="text" data-k="evaluador" autocomplete="off"></label>
+    </div>
+    <label class="f" style="margin-top:12px">Notas<textarea data-k="notas" style="min-height:70px"></textarea></label>
+    <div id="rutabox"></div>
+  </div>
+
+  <div class="card">
+    <h2>Paso 2 · Amenaza del envío</h2>
+    <p class="hint">Lo expuesto que está el envío antes de aplicar ninguna medida. Pulsa <b>?</b> para ver la explicación de cada dato.</p>
+    <div id="factors"></div>
+    <div class="layer"><div class="lh"><h3>Señales de alerta</h3><small id="alcount"></small></div><div style="padding:4px 14px" id="alerts"></div></div>
+  </div>
+
+  <div class="card">
+    <h2>Paso 3 · Controles del operador</h2>
+    <p class="hint">Marca lo que el operador hace de verdad: <b>Sí</b> si lo aplica siempre, <b>Parcial</b> si lo hace a veces o a medias, <b>No</b> si no lo hace y <b>N/A</b> si no tiene sentido para este operador. Los marcados como <span class="key">clave</span> pesan más en la prioridad. Debajo de cada control anota la <b>evidencia</b>: cómo lo sabes y qué viste. Es lo que distingue un informe profesional de una opinión.</p>
+    <div id="layers"></div>
+  </div>
+</div>
+
+<aside class="res" aria-label="Resultado">
+  <div class="door">
+    <div class="plate" id="plate">
+      <div class="lab">Riesgo residual · de 0 a 100</div>
+      <div class="score" id="score">0</div>
+      <span class="lvl" id="lvl">—</span>
+      <div class="seal" aria-hidden="true">ISO<br>28000</div>
+    </div>
+    <div class="sub kpis">
+      <div><small>Amenaza</small><b id="kA">0</b></div>
+      <div><small>Vulnerabilidad</small><b id="kV">0</b></div>
+      <div><small>Controles cubiertos</small><b id="kC">0 %</b></div>
+      <div><small>Impacto</small><b id="kI">×1</b></div>
+    </div>
+    <div class="sub" id="rutares" hidden></div>
+    <div class="sub"><strong>Dónde está el envío</strong>
+      <div class="mx"><div class="my">Vulnerabilidad →</div><div class="mgrid" id="mgrid" role="img" aria-label="Matriz de amenaza y vulnerabilidad"></div><div class="mxl">Amenaza →</div></div>
+    </div>
+    <div class="sub"><strong>Escenarios de riesgo</strong><div id="scnlist"></div><p class="note">Riesgo de cada escenario después de los controles (probabilidad × impacto, de 1 a 25).</p></div>
+    <div class="sub"><strong>Cobertura por capa</strong><div id="bars"></div><div id="flag"></div></div>
+    <div class="sub"><strong>Las 5 medidas que más reducen el riesgo</strong><ol class="gaps" id="gaps"></ol>
+      <div class="row" style="margin-top:10px"><a class="btn alt" href="#plan">Ver el plan completo</a><a class="btn alt" href="#ia">Pedir informe a la IA</a></div></div>
+  </div>
+</aside>
+</div>
+</section>
+
+<!-- PLAN -->
+<section class="view" id="v-plan">
+  <div class="card">
+    <h2>Plan de acción</h2>
+    <p class="hint">Todas las medidas que faltan, ordenadas por lo que reducen el riesgo. Asigna responsable, plazo, coste y estado. Se guarda con la evaluación.</p>
+    <div class="tiles" id="plantiles"></div>
+    <h3>Cuánto baja el riesgo si aplicas las medidas en este orden</h3>
+    <div class="fig" id="planfig" role="img" aria-label="Riesgo residual según el número de medidas aplicadas"><svg id="plansvg"></svg></div>
+    <label class="f" style="margin-top:14px">Simular: aplicar las <b id="simn">0</b> primeras medidas<input type="range" id="sim" min="0" max="0" value="0" style="width:100%;margin-top:8px"></label>
+    <p id="simres" class="msg"></p>
+  </div>
+  <div class="card">
+    <div class="row" style="justify-content:space-between"><h3>Medidas</h3><div class="row"><button class="btn alt" type="button" id="b-plancsv">Descargar plan (.csv)</button></div></div>
+    <div class="scroll"><table class="stack" id="plantable"><thead><tr><th>#</th><th>Medida</th><th class="n">Reduce</th><th class="n">Riesgo tras aplicarla</th><th>Responsable</th><th>Plazo</th><th>Coste</th><th>Estado</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">«Reduce» son los puntos de riesgo que se quitan si esa medida pasa a «Sí», con todo lo demás igual. «Riesgo tras aplicarla» es el acumulado aplicando las medidas en orden.</p>
+  </div>
+</section>
+
+<!-- IA -->
+<section class="view" id="v-ia">
+  <div class="card">
+    <h2>Informes</h2>
+    <p class="hint" id="aistate">Conectando con la IA…</p>
+    <p class="note" hidden>La IA trabaja solo con los datos de la evaluación abierta: <b id="aiev">—</b>. Revisa siempre lo que escribe antes de entregarlo a nadie.</p>
+  </div>
+  <div class="card" id="txtcard">
+    <h3>Textos del informe</h3>
+    <p class="hint">Los cuatro apartados que lee primero la dirección. Si los dejas vacíos, el informe usa un texto automático redactado a partir de los datos de la evaluación. Pulsa «Proponer textos» para verlo aquí, corregirlo y completarlo con tu criterio.</p>
+    <label class="f">1. Resumen ejecutivo<textarea data-e="txt_resumen" style="min-height:140px"></textarea></label>
+    <label class="f">3. Contexto de la amenaza<textarea data-e="txt_contexto" style="min-height:120px"></textarea></label>
+    <label class="f">4. Interpretación de los escenarios<textarea data-e="txt_escenarios" style="min-height:110px"></textarea></label>
+    <label class="f">8. Conclusiones<textarea data-e="txt_conclusiones" style="min-height:110px"></textarea></label>
+    <div class="row" style="margin-top:10px"><button class="btn alt" type="button" id="b-autotxt">Proponer textos (rellena los vacíos)</button><span class="muted" id="autotxtmsg"></span></div>
+  </div>
+  <div class="card" id="repcard">
+    <h3>Informe de consultoría completo</h3>
+    <p class="hint">El entregable para el cliente: portada, control del documento, resumen ejecutivo, alcance y metodología, contexto de la amenaza, registro de escenarios de riesgo, hallazgos con evidencias, hoja de ruta, indicadores, conclusiones y anexos. La IA redacta las partes narrativas con la biblioteca de normativa; el resto sale de tus datos.</p>
+    <h4 style="margin:10px 0 4px">Control de calidad antes de emitir</h4>
+    <ul class="qa" id="qa"></ul>
+    <div class="row" style="margin-top:10px"><button class="btn" type="button" id="b-rep">Redactar el informe de consultoría</button><button class="btn alt" type="button" id="b-repdl">Descargar informe (.html)</button><button class="btn alt" type="button" id="b-repprev">Ver vista previa</button></div>
+    <p class="prog" id="repprog"></p>
+    <p class="note">Para obtener el PDF: descarga el .html, ábrelo en el navegador y usa Imprimir → Guardar como PDF (tamaño A4, con «gráficos de fondo» activado).</p>
+    <div id="repprevbox"></div>
+  </div>
+  <div class="card">
+    <h3>Diagnóstico técnico</h3>
+    <p class="hint">Para ti o para el responsable de seguridad: nivel de riesgo, cómo podrían aprovechar este envío las redes, cinco recomendaciones con norma y plazo, e indicadores.</p>
+    <div class="row"><button class="btn" type="button" data-ai="diag">Generar diagnóstico</button><button class="btn alt" type="button" data-copy="diag">Copiar</button></div>
+    <div class="stale" id="st-diag"></div><div class="ai-out" id="o-diag" aria-live="polite"></div><div id="s-diag"></div>
+  </div>
+  <div class="card">
+    <h3>Ficha técnica del envío</h3>
+    <p class="hint">Resumen de la evaluación con sus cifras, escenarios y medidas, en un archivo que puedes imprimir o guardar como PDF.</p>
+    <div class="row"><button class="btn" type="button" data-ai="report">Redactar informe</button><button class="btn alt" type="button" data-copy="report">Copiar</button><button class="btn alt" type="button" id="b-html">Descargar ficha técnica (.html)</button></div>
+    <div class="stale" id="st-report"></div><div class="ai-out" id="o-report" aria-live="polite"></div><div id="s-report"></div>
+  </div>
+  <div class="card">
+    <h3>Plan de implantación detallado</h3>
+    <p class="hint">La IA desarrolla las cinco primeras medidas del plan: pasos, responsable sugerido, coste orientativo y errores habituales.</p>
+    <div class="row"><button class="btn" type="button" data-ai="plan">Desarrollar el plan</button><button class="btn alt" type="button" data-copy="plan">Copiar</button></div>
+    <div class="stale" id="st-plan"></div><div class="ai-out" id="o-plan" aria-live="polite"></div><div id="s-plan"></div>
+  </div>
+  <div class="card">
+    <h3>Preguntas sobre este envío</h3>
+    <p class="hint">Pregunta lo que quieras: qué significa un control, qué haría primero, cómo se lo explicarías al cliente…</p>
+    <div id="chat" class="ai-out" aria-live="polite"></div>
+    <form id="qf" class="row" style="margin-top:10px"><input type="text" id="qi" placeholder="Escribe tu pregunta" aria-label="Pregunta a la IA" style="flex:1;min-width:220px;margin:0"><button class="btn" type="submit">Preguntar</button><button class="btn alt" type="button" id="b-clearchat">Borrar conversación</button></form>
+  </div>
+  <p class="msg" id="aimsg" role="status"></p>
+</section>
+
+<!-- CARTERA -->
+<section class="view" id="v-cartera">
+  <div class="tiles" id="ctiles"></div>
+  <div class="split">
+    <div class="card"><h3>Riesgo de cada evaluación</h3><p class="hint">Calculado con los ajustes actuales del modelo.</p><div id="cbars"></div></div>
+    <div class="card"><h3>Controles que más faltan</h3><p class="hint">Porcentaje de evaluaciones en las que el control no está en «Sí».</p><div id="cmiss"></div></div>
+  </div>
+  <div class="card">
+    <div class="row" style="justify-content:space-between"><h3>Evaluaciones guardadas</h3><input type="text" id="csearch" placeholder="Buscar por operador, ruta o referencia" aria-label="Buscar" style="max-width:340px;margin:0"></div>
+    <div class="scroll"><table class="stack" id="ctable"><thead><tr><th>Fecha</th><th>Operador</th><th>Ruta y envío</th><th class="n">Amenaza</th><th class="n">Controles</th><th class="n">Riesgo</th><th>Nivel</th><th></th></tr></thead><tbody></tbody></table></div>
+    <p class="msg" id="cmsg" role="status"></p>
+    <div class="row" style="margin-top:10px"><button class="btn alt" type="button" id="b-csv">Descargar cartera (.csv)</button><button class="btn alt" type="button" id="b-json">Copia de seguridad (.json)</button><label class="btn alt" style="cursor:pointer">Importar copia (.json)<input type="file" id="f-import" accept=".json,application/json" hidden></label></div>
+  </div>
+</section>
+
+<!-- NORMATIVA -->
+<section class="view" id="v-normativa">
+  <div class="card">
+    <h2>Biblioteca de normativa</h2>
+    <p class="hint" id="kbstate">Cargando la biblioteca…</p>
+    <form id="kbf" class="row"><input type="text" id="kbq" placeholder="Busca una norma, un artículo o un tema: «precinto», «OEA seguridad del personal», «NIS2 notificación»" aria-label="Buscar en la normativa" style="flex:1;min-width:240px;margin:0"><button class="btn" type="submit">Buscar</button></form>
+    <div id="kbres"></div>
+  </div>
+  <div class="card" id="fichabox" hidden></div>
+  <div class="card">
+    <h3>Pregunta a la biblioteca</h3>
+    <p class="hint">La IA busca en las fichas y en tus documentos y responde citando la fuente. Útil para preparar el marco normativo del TFM o responder a un cliente.</p>
+    <form id="kbaf" class="row"><input type="text" id="kbaq" placeholder="Ejemplo: ¿Qué exige el OEA sobre el personal en puestos sensibles?" aria-label="Pregunta a la biblioteca" style="flex:1;min-width:240px;margin:0"><button class="btn" type="submit" id="b-kbask">Preguntar</button></form>
+    <div class="ai-out" id="kbans" aria-live="polite"></div>
+    <div id="kbsrc"></div>
+    <p class="msg" id="kbmsg" role="status"></p>
+  </div>
+  <div class="card">
+    <h3>Fichas de normativa</h3>
+    <p class="hint">Resúmenes redactados para esta aplicación: qué es cada norma, a quién obliga, qué exige y con qué controles se relaciona. <span class="tag of">Texto oficial enlazado</span> significa que el texto oficial es público y tienes el enlace. <span class="tag pr">Texto protegido</span> significa que el texto completo tiene derechos de autor: súbelo tú si tienes tu copia. <span class="tag us">Fuente pública enlazada</span> son informes y datos públicos resumidos.</p>
+    <div id="kblist"></div>
+  </div>
+  <div class="card">
+    <h3>Mis documentos</h3>
+    <p class="hint">Sube tus PDF o archivos de texto (leyes, normas ISO que hayas comprado, guías, apuntes). La aplicación extrae el texto y lo añade a la biblioteca para que la búsqueda y la IA lo usen. Se guardan en tu base de datos privada.</p>
+    <div class="grid2">
+      <label class="f">Archivo (.pdf, .txt o .md)<input type="file" id="up-file" accept=".pdf,.txt,.md,application/pdf,text/plain,text/markdown" style="padding:9px"></label>
+      <label class="f">Título<input type="text" id="up-title" placeholder="Por ejemplo: UNE-ISO 28000:2023" autocomplete="off"></label>
+      <label class="f">Categoría<select id="up-cat"></select></label>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="btn" type="button" id="b-up">Añadir a la biblioteca</button><span class="muted" id="upstate"></span></div>
+    <div class="warn">Sube solo documentos que tengas derecho a usar. Las normas ISO y UNE se compran con una licencia de uso personal: si las subes, no des permiso de edición de esta aplicación a otras personas, porque podrían leerlas.</div>
+    <div id="mydocs" style="margin-top:12px"></div>
+  </div>
+</section>
+
+<!-- MODELO -->
+<section class="view" id="v-modelo">
+  <div class="card">
+    <h2>Ajustes del modelo</h2>
+    <p class="hint">Cambia aquí los pesos y la fórmula para calibrar el modelo con lo que te digan los expertos. Los cambios se aplican al momento a todas las evaluaciones.</p>
+    <h3 style="margin-top:12px">La fórmula</h3>
+    <p><b>Riesgo residual</b> = Amenaza × Vulnerabilidad ÷ 100 × Impacto, con un máximo de 100.<br><b>Vulnerabilidad</b> = 100 × (1 − Eficacia × Cobertura de controles).<br><b>Cobertura</b> = media ponderada de las capas; dentro de cada capa, Sí = 1, Parcial = valor de «parcial», No = 0, y N/A no cuenta.</p>
+  </div>
+  <div class="split">
+    <div class="card">
+      <h3>Peso de cada capa (deben sumar 100)</h3>
+      <div id="wform" class="grid2" style="margin-top:8px"></div>
+      <p class="msg" id="wsum"></p>
+      <h3 style="margin-top:14px">Parámetros</h3>
+      <div class="grid2">
+        <label class="f">Eficacia máxima de los controles (0,5 a 1)<input type="number" id="p-eff" min="0.5" max="1" step="0.05"></label>
+        <label class="f">Valor de un control «Parcial» (0 a 1)<input type="number" id="p-part" min="0" max="1" step="0.05"></label>
+        <label class="f">Multiplicador de los controles clave (1 a 2)<input type="number" id="p-boost" min="1" max="2" step="0.05"></label>
+      </div>
+      <label class="chk2" style="margin-top:10px"><input type="checkbox" id="p-cons"> Criterio conservador: un «Sí» sin evidencia (o solo declarado) cuenta como «Parcial»</label>
+      <h3 style="margin-top:14px">Umbrales de los niveles</h3>
+      <div class="grid2">
+        <label class="f">Moderado desde<input type="number" id="p-t0" min="1" max="98" step="1"></label>
+        <label class="f">Alto desde<input type="number" id="p-t1" min="2" max="99" step="1"></label>
+        <label class="f">Crítico desde<input type="number" id="p-t2" min="3" max="100" step="1"></label>
+      </div>
+      <div class="row" style="margin-top:14px"><button class="btn" type="button" id="b-psave">Guardar ajustes</button><button class="btn alt" type="button" id="b-preset">Restaurar valores de fábrica</button></div>
+      <p class="msg" id="pmsg" role="status"></p>
+    </div>
+    <div class="card">
+      <h3>Puntos de amenaza</h3>
+      <p class="hint">Cada dato del paso 2 suma estos puntos (máximo total 100). Cada señal de alerta suma 5.</p>
+      <div id="ptable"></div>
+      <h3 style="margin-top:16px">Escenarios de riesgo</h3>
+      <p class="hint">Cada escenario combina los datos de amenaza que le afectan y los controles que lo frenan. Probabilidad = amenaza del escenario × vulnerabilidad del escenario, en una escala de 1 a 5. Impacto de 1 a 5, ajustado por las consecuencias para el operador.</p>
+      <div id="stable" class="scroll"></div>
+    </div>
+  </div>
+</section>
+
+<!-- AYUDA -->
+<section class="view" id="v-ayuda">
+  <div class="split">
+    <div class="card">
+      <h2>Cómo usarla en cinco pasos</h2>
+      <ol class="steps">
+        <li><b>Rellena el envío.</b> En «1. Evaluar», escribe los datos o pega un texto y deja que la IA los proponga.</li>
+        <li><b>Marca la amenaza.</b> Origen, carga, transbordos, cliente, destino, impacto y señales de alerta.</li>
+        <li><b>Marca los controles.</b> Sí, Parcial, No o N/A en los 30 controles. Sé honesto: el resultado depende de ello.</li>
+        <li><b>Lee el resultado y guarda.</b> El panel de la derecha se actualiza solo. Pulsa «Guardar en la cartera».</li>
+        <li><b>Actúa.</b> En «2. Plan de acción» repartes las medidas; en «3. Informe con IA» obtienes el diagnóstico y el informe para el cliente; en «5. Normativa» consultas qué exige cada norma.</li>
+      </ol>
+      <p>El manual completo, con ejemplos y preguntas frecuentes: <a href="../Manuales/Manual%20del%20Evaluador.html">Manual de uso del Evaluador de riesgo portuario</a>.</p>
+      <p id="rutahelp"></p>
+    </div>
+    <div class="card">
+      <h2>Glosario rápido</h2>
+      <dl class="gl">
+        <dt>Amenaza</dt><dd>Lo atractivo que es el envío para las redes, antes de cualquier medida (0–100).</dd>
+        <dt>Vulnerabilidad</dt><dd>Lo fácil que es aprovecharlo con los controles que hay (20–100 con los ajustes de fábrica).</dd>
+        <dt>Riesgo residual</dt><dd>El riesgo que queda después de los controles. Es la cifra grande.</dd>
+        <dt>Capa</dt><dd>Grupo de controles: origen, tránsito, destino, amenaza interna, y gobierno y respuesta.</dd>
+        <dt>Control clave</dt><dd>Medida que el modelo considera imprescindible; su prioridad se multiplica.</dd>
+        <dt>Gancho ciego (rip-on/rip-off)</dt><dd>Meter droga en un contenedor legal sin que lo sepa el exportador y sacarla en destino.</dd>
+        <dt>OEA</dt><dd>Operador Económico Autorizado: certificación aduanera de la UE que incluye requisitos de seguridad.</dd>
+        <dt>Código PBIP</dt><dd>Código internacional de protección de buques e instalaciones portuarias (ISPS en inglés).</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="card"><h3>Tus datos</h3><p>Las evaluaciones se guardan en la base de datos privada de esta aplicación. Solo tú y las personas a las que des permiso de edición podéis verlas. Si la base de datos no está disponible, se guardan solo en este navegador: en ese caso haz copias de seguridad desde «4. Cartera». La IA recibe los datos de la evaluación abierta cuando pulsas uno de sus botones; no metas datos personales de nadie.</p><p class="note">Modelo orientativo elaborado para un Trabajo Fin de Máster. No sustituye a una auditoría de seguridad certificada.</p></div>
+</section>
+</main>
+
+<div class="mbar" id="mbar"><span>Riesgo <b id="mscore">0</b> <span id="mlvl"></span></span><a href="#evaluar" id="mlink">Ver resultado</a></div>
+
+<script src="../Comun/biblioteca.js"></script>
+<script src="../Comun/datos.js"></script>
+<script src="../Comun/local.js"></script>
+<script src="../Comun/rutas-core.js"></script>
+<script src="enlace-rutas.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clone=o=>JSON.parse(JSON.stringify(o));
+const today=()=>new Date().toISOString().slice(0,10);
+const newId=()=>'ev-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);
+const fmtDate=d=>d?d.split('-').reverse().join('/'):'';
+const optOf=(f,i)=>f.opts[i]||f.opts[f===IMPACT?1:0];
+const MANUAL='../Manuales/Manual%20del%20Evaluador.html';
+
+const FACT=[
+ {id:'origen',label:'Riesgo del puerto de origen',help:'Nivel de penetración del crimen organizado en el puerto donde se carga el contenedor. Para decidirlo, consulta fuentes abiertas: el Índice Global de Crimen Organizado (GI-TOC), los informes de Europol y de la Agencia de la UE sobre Drogas (EUDA) y la Organización Mundial de Aduanas. Guayaquil se considera de riesgo muy alto.',opts:[['Bajo',5],['Medio',15],['Alto',25],['Muy alto',35]]},
+ {id:'carga',label:'Tipo de carga',help:'Las redes prefieren cargas perecederas y de gran volumen: se inspeccionan menos para no retrasarlas y permiten esconder la droga dentro del producto. La fruta refrigerada es la más utilizada en la ruta de Ecuador.',opts:[['Fruta refrigerada',20],['Pescado o marisco congelado',18],['Café, cacao o flores',15],['Contenedor vacío o en reposicionamiento',12],['Carga general',8],['Maquinaria o vehículos',5]]},
+ {id:'transb',label:'Transbordos en la ruta',help:'Cada transbordo es una oportunidad más para abrir el contenedor o cambiar su contenido sin que nadie lo note.',opts:[['Ninguno, ruta directa',0],['Uno',6],['Dos o más',12]]},
+ {id:'cliente',label:'Antigüedad del cliente',help:'Las redes suelen usar empresas pantalla o exportadores recién dados de alta. Un cliente con años de historial limpio es menos arriesgado.',opts:[['Nuevo, menos de 6 meses',12],['Entre 6 meses y 2 años',6],['Más de 2 años con historial limpio',2]]},
+ {id:'destino',label:'Puerto de destino',help:'Algunos puertos europeos son objetivo prioritario de las redes por su volumen y sus conexiones, como Algeciras, Valencia, Barcelona, Amberes, Róterdam, Hamburgo o Le Havre.',opts:[['Prioritario para las redes',8],['Secundario',4]]}
+];
+const IMPACT={id:'impacto',label:'Consecuencias para el operador si se encuentra droga',help:'Multiplica el riesgo según lo grave que sería un hallazgo para este operador: perder la certificación OEA, la retención de buques o mercancía, el daño a la reputación ante clientes importantes o el riesgo para la seguridad del personal.',opts:[['Moderadas',0.85],['Graves',1],['Muy graves',1.15]]};
+const ALERTS=[
+ ['pago','Pago al contado o por un tercero ajeno a la operación'],
+ ['cambios','Cambios de última hora en la reserva, el destino o el consignatario'],
+ ['consig','Consignatario o exportador sin historial verificable'],
+ ['rutal','Ruta sin lógica comercial (rodeos o puertos innecesarios)'],
+ ['precio','Flete o seguro caros para una mercancía de poco valor'],
+ ['contacto','Datos de contacto genéricos (correo gratuito, sin web ni dirección comprobable)'],
+ ['prisa','Prisa inusual o petición de evitar inspecciones'],
+ ['peso','Peso o volumen declarado que no cuadra con la mercancía']
+];
+const ALERT_PTS=5;
+const LAYERS=[
+ {id:'o',name:'Origen',help:'Medidas en el país de origen, antes de que el contenedor embarque. Es donde se introduce la droga en la mayoría de los casos.',items:[
+  {id:'kyc',t:'Verificación del cliente antes de aceptar la reserva',h:'Comprobar que el exportador existe, a qué se dedica de verdad, quién paga y si tiene historial. Es la primera barrera contra las empresas pantalla.',n:'OEA (seguridad de los socios) · TAPA · BASC',key:1},
+  {id:'oea',t:'Exportador o socio con certificación OEA, BASC o C-TPAT',h:'Trabajar con socios cuya seguridad ha auditado un tercero reduce el riesgo de contaminación en su almacén.',n:'Código Aduanero de la Unión (OEA) · BASC'},
+  {id:'p7',t:'Inspección del contenedor vacío en 7 puntos',h:'Antes de llenarlo, revisar el frontal, los laterales, el suelo, el techo, las puertas y los bajos para detectar dobles fondos o manipulaciones.',n:'Marco SAFE de la OMA · BASC'},
+  {id:'llen',t:'Supervisión del llenado por personal de confianza',h:'Que alguien de confianza esté presente mientras se carga la mercancía y se cierra el contenedor. Evita que se introduzca droga dentro del producto.',n:'ISO 28000 (control operacional)',key:1},
+  {id:'prec',t:'Precinto de alta seguridad (ISO 17712)',h:'Un precinto certificado, numerado y difícil de manipular, colocado al cerrar el contenedor.',n:'ISO 17712',key:1},
+  {id:'scan',t:'Escaneo o inspección no intrusiva en origen',h:'Pasar el contenedor por un escáner de rayos X antes de embarcarlo, sobre todo los de mayor riesgo.',n:'Marco SAFE de la OMA'},
+  {id:'foto',t:'Registro fotográfico del llenado y del precinto',h:'Fotos con fecha del contenedor abierto, lleno y cerrado, y del número de precinto. Sirven de prueba y para detectar cambios.',n:'ISO 28000 (registros)'}]},
+ {id:'t',name:'Tránsito',help:'Medidas mientras el contenedor viaja y pasa por puertos intermedios.',items:[
+  {id:'ptrans',t:'Comprobación del precinto en cada transbordo',h:'Verificar que el número y el estado del precinto no han cambiado al llegar a cada puerto intermedio.',n:'Código PBIP · ISO 17712'},
+  {id:'gps',t:'Sensor de apertura de puertas o GPS en los contenedores de riesgo',h:'Un dispositivo que avisa si se abre la puerta o si el contenedor se mueve fuera de lo previsto.',n:'TAPA TSR'},
+  {id:'desv',t:'Alertas por paradas, retrasos o desvíos no justificados',h:'Seguimiento del viaje con avisos automáticos cuando algo se sale de lo planificado.',n:'TAPA TSR · ISO 28000'},
+  {id:'casco',t:'Inspección del casco del buque en puertos de riesgo',h:'Revisión subacuática del buque, porque las redes también esconden droga en cajas adosadas al casco o en las tomas de agua.',n:'Código PBIP'}]},
+ {id:'d',name:'Destino',help:'Medidas al llegar a Algeciras o al puerto final, donde las redes intentan sacar la droga.',items:[
+  {id:'lib',t:'Liberación del contenedor con autenticación digital, sin código PIN reutilizable',h:'Que solo el transportista autorizado pueda retirar el contenedor, con una credencial digital que no se pueda copiar ni vender. Europol señala el fraude del código PIN como método habitual para sacar la droga.',n:'Europol, Criminal networks in EU ports (2023)',key:1},
+  {id:'acc',t:'Control de accesos a la terminal (personas y vehículos)',h:'Identificar y registrar a toda persona y vehículo que entra en la terminal.',n:'Código PBIP'},
+  {id:'transp',t:'Verificación del transportista y del conductor que recoge',h:'Comprobar que el camión y el conductor son los autorizados antes de entregar el contenedor.',n:'TAPA TSR · OEA'},
+  {id:'vac',t:'Revisión de los contenedores devueltos vacíos',h:'Inspeccionar los contenedores que vuelven vacíos, porque pueden usarse para sacar la droga del puerto.',n:'Buenas prácticas portuarias (Europol)'},
+  {id:'aviso',t:'Aviso previo a Aduanas de los contenedores de riesgo',h:'Comunicar a Vigilancia Aduanera los envíos con señales de alerta antes de que lleguen.',n:'OEA · cooperación público-privada'}]},
+ {id:'i',name:'Amenaza interna',help:'Medidas para evitar que un empleado propio facilite el delito, por dinero o bajo amenaza. Es el hueco más difícil de cubrir y el que permite saltarse el resto.',items:[
+  {id:'ver',t:'Verificación de antecedentes del personal en puestos sensibles',h:'Comprobar a quien se contrata para planificación, documentación, sistemas, grúas o puertas, y repetirlo periódicamente.',n:'ISO 28000 · OEA (seguridad del personal)',key:1},
+  {id:'min',t:'Acceso mínimo a los datos de reservas y ubicación de contenedores',h:'Cada empleado ve solo los datos que necesita. Las redes pagan sobre todo por saber dónde está un contenedor y cuándo sale.',n:'ISO/IEC 27001 · Directiva NIS2',key:1},
+  {id:'log',t:'Registro y revisión de quién consulta qué en los sistemas',h:'Guardar y revisar los accesos a los sistemas para detectar consultas sospechosas.',n:'ISO/IEC 27001'},
+  {id:'rot',t:'Separación de funciones y rotación en puestos críticos',h:'Que ninguna persona controle sola un proceso completo, y que los puestos más expuestos roten.',n:'ISO 28000'},
+  {id:'den',t:'Canal de denuncia confidencial',h:'Un canal donde cualquier empleado pueda informar de forma segura. En España lo regula la Ley 2/2023.',n:'Ley 2/2023 de protección del informante'},
+  {id:'form',t:'Formación sobre captación criminal',h:'Enseñar al personal cómo intentan captarle las redes y qué hacer si ocurre.',n:'ISO 28000 · OEA'},
+  {id:'intim',t:'Protocolo de apoyo ante intimidación o amenazas',h:'Muchos empleados colaboran por miedo, no por dinero. Un protocolo de protección y apoyo les da una salida.',n:'Buenas prácticas (European Ports Alliance)'}]},
+ {id:'g',name:'Gobierno y respuesta',help:'La organización que sostiene todo lo anterior: quién manda, cómo se revisa y qué se hace cuando algo falla.',items:[
+  {id:'resp',t:'Responsable de seguridad designado y con autoridad',h:'Una persona con nombre y apellidos, formación y autoridad real sobre la seguridad.',n:'Código PBIP (oficial de protección) · ISO 28000'},
+  {id:'ar',t:'Análisis de riesgos documentado y revisado cada año',h:'Un análisis por escrito de las amenazas de cada ruta, actualizado al menos una vez al año.',n:'ISO 31000 · ISO 28000'},
+  {id:'hall',t:'Protocolo ante el hallazgo de droga',h:'Qué hacer si aparece droga: no tocar nada, avisar a las autoridades, preservar las pruebas y proteger al personal.',n:'ISO 28000 (respuesta ante incidentes)'},
+  {id:'coord',t:'Coordinación con Guardia Civil, Policía y Vigilancia Aduanera',h:'Contacto establecido y canales de comunicación con las autoridades del puerto.',n:'Cooperación público-privada (European Ports Alliance)'},
+  {id:'aud',t:'Auditoría interna de seguridad cada año',h:'Comprobar que los controles se aplican en la práctica y no solo en el papel.',n:'ISO 28000 (evaluación del desempeño)'},
+  {id:'iso',t:'Certificación ISO 28000 u OEA del propio operador',h:'Que un tercero independiente haya auditado y certificado el sistema de seguridad del operador.',n:'ISO 28000 · OEA'},
+  {id:'kpi',t:'Indicadores de seguridad revisados por la dirección',h:'Cifras como contenedores contaminados o clientes verificados, revisadas por la dirección de forma periódica.',n:'ISO 28000 (revisión por la dirección)'}]}
+];
+const CTL={};LAYERS.forEach(L=>L.items.forEach(c=>{CTL[c.id]={...c,layer:L}}));
+const STATES=[['si','Sí'],['parcial','Parcial'],['no','No'],['na','N/A']];
+const EVT=[['','Evidencia…'],['obs','Observado in situ'],['doc','Documento revisado'],['ent','Entrevista'],['decl','Declarado sin prueba']];
+const EVL={obs:'Observado in situ',doc:'Documento revisado',ent:'Entrevista',decl:'Declarado sin prueba'};
+const METODOS=[['visita','Visita in situ'],['entrevistas','Entrevistas'],['documental','Revisión documental'],['cuestionario','Cuestionario del cliente'],['osint','Fuentes abiertas (OSINT)']];
+const THR={origen:f=>[5,15,25,35][f.origen]/35,carga:f=>[20,18,15,12,8,5][f.carga]/20,transb:f=>[0,6,12][f.transb]/12,cliente:f=>[12,6,2][f.cliente]/12,destino:f=>[8,4][f.destino]/8};
+const SCN=[
+ {id:'S1',n:'Droga introducida en la mercancía en origen',d:'La red esconde la droga dentro del producto (cajas de fruta, pescado) con la complicidad o el engaño del exportador.',w:{origen:.35,carga:.3,cliente:.2,alertas:.15},c:['kyc','oea','llen','scan','foto','p7','ver'],imp:4},
+ {id:'S2',n:'Gancho ciego (rip-on) en el puerto de origen',d:'Se introduce la droga en un contenedor legal ya cerrado, rompiendo y sustituyendo el precinto, sin que lo sepa el exportador.',w:{origen:.45,carga:.35,alertas:.2},c:['prec','p7','foto','scan','ptrans'],imp:4},
+ {id:'S3',n:'Manipulación durante el tránsito o en un transbordo',d:'El contenedor se abre o se cambia su contenido en un puerto intermedio.',w:{transb:.6,origen:.25,alertas:.15},c:['ptrans','gps','desv','prec'],imp:3},
+ {id:'S4',n:'Droga oculta en el buque (casco o tomas de agua)',d:'La droga viaja adosada al casco o en compartimentos del buque, al margen de la carga.',w:{origen:.7,carga:.3},c:['casco','resp','coord'],imp:3},
+ {id:'S5',n:'Extracción en destino (rip-off, fraude en la recogida)',d:'En Algeciras, la red saca la droga antes del control: recogida fraudulenta con un código robado, contenedores devueltos vacíos o accesos irregulares.',w:{destino:.5,origen:.3,carga:.2},c:['lib','acc','transp','vac','aviso'],imp:4},
+ {id:'S6',n:'Colaboración interna y fuga de información',d:'Un empleado, por dinero o bajo amenaza, facilita información sobre reservas o ubicaciones o manipula procesos.',w:{origen:.3,destino:.3,alertas:.2,cliente:.2},c:['min','log','ver','rot','den','form','intim'],imp:5},
+ {id:'S7',n:'Respuesta deficiente ante un hallazgo',d:'Al aparecer droga, una mala reacción agrava las consecuencias: responsabilidad legal, pérdida del OEA, retención de buques, daño a la reputación o riesgo para el personal.',w:{origen:.4,destino:.3,carga:.3},c:['hall','coord','resp','ar','aud','iso','kpi'],imp:4}
+];
+const KPI={kyc:'% de reservas nuevas con verificación completa del cliente antes de aceptarlas',oea:'% de exportadores con certificación OEA, BASC o C-TPAT',p7:'% de contenedores con inspección de 7 puntos registrada',llen:'% de llenados de alto riesgo supervisados por personal de confianza',prec:'% de contenedores con precinto ISO 17712 clase H registrado',scan:'% de contenedores de alto riesgo escaneados en origen',foto:'% de envíos con reportaje fotográfico completo del llenado y del precinto',ptrans:'% de transbordos con comprobación del precinto registrada',gps:'% de contenedores de alto riesgo con sensor de apertura o GPS',desv:'Nº de desvíos o paradas no justificados detectados y analizados',casco:'Nº de inspecciones de casco en escalas de puertos de riesgo',lib:'% de liberaciones con autenticación digital, sin código PIN reutilizable',acc:'Nº de accesos no autorizados detectados en la terminal',transp:'% de recogidas con verificación de transportista y conductor',vac:'% de contenedores devueltos vacíos inspeccionados',aviso:'Nº de avisos previos a Aduanas sobre envíos con señales de alerta',ver:'% de personal en puestos sensibles con verificación vigente',min:'% de usuarios con acceso a reservas y ubicaciones ajustado a su función',log:'Nº de consultas anómalas a los sistemas detectadas y revisadas',rot:'% de puestos críticos con separación de funciones o rotación',den:'Nº de comunicaciones recibidas en el canal de denuncia y tiempo de respuesta',form:'% de personal formado en captación criminal en los últimos 12 meses',intim:'Nº de casos de intimidación atendidos con el protocolo',resp:'Responsable de seguridad designado y con formación acreditada (sí o no)',ar:'Fecha de la última revisión del análisis de riesgos (máximo 12 meses)',hall:'Nº de simulacros del protocolo de hallazgo realizados al año',coord:'Nº de reuniones de coordinación con las autoridades al año',aud:'% de controles auditados en el último año',iso:'Estado de la certificación ISO 28000 u OEA',kpi:'Nº de revisiones de los indicadores de seguridad por la dirección al año'};
+
+const LEV=[['Bajo','--low'],['Moderado','--mid'],['Alto','--high'],['Crítico','--crit']];
+const P0={w:{o:30,t:15,d:20,i:25,g:10},eff:0.8,partial:0.5,thr:[20,40,60],boost:1.25,conserv:false};
+let P=clone(P0);
+
+const blank=()=>({id:newId(),fecha:today(),op:'',tipo:'Naviera',ruta:'',puerto:'',ref:'',evaluador:'',notas:'',fac:{origen:1,carga:4,transb:0,cliente:1,destino:1,impacto:1},alerts:[],ctl:Object.fromEntries(Object.keys(CTL).map(k=>[k,'no'])),plan:{},ai:{chat:[]},enc:{cliente:'',sector:'',consultor:'',visita:'',alcance:'',metodos:[],entrevistados:'',documentos:'',limitaciones:'',clasif:'Confidencial',version:'1.0'},ev:{},rutaId:''});
+const EX=()=>({...blank(),op:'Naviera Atlántico Sur (ficticia)',tipo:'Naviera',ruta:'Guayaquil → Algeciras',puerto:'Guayaquil (Ecuador)',ref:'Reserva 4417 · 2 contenedores refrigerados de plátano',notas:'Datos de ejemplo de un envío ficticio. Cliente dado de alta hace 3 meses. Transbordo previsto en Manzanillo (Panamá).',fac:{origen:3,carga:0,transb:1,cliente:0,destino:0,impacto:1},alerts:['cambios','contacto'],ctl:{kyc:'parcial',oea:'no',p7:'si',llen:'no',prec:'si',scan:'no',foto:'si',ptrans:'si',gps:'no',desv:'parcial',casco:'no',lib:'no',acc:'si',transp:'parcial',vac:'no',aviso:'no',ver:'parcial',min:'no',log:'no',rot:'no',den:'si',form:'parcial',intim:'no',resp:'si',ar:'parcial',hall:'si',coord:'si',aud:'no',iso:'no',kpi:'no'},
+ enc:{cliente:'Naviera Atlántico Sur (ficticia)',sector:'Naviera de contenedores',consultor:'',visita:'',alcance:'Envío de dos contenedores refrigerados de plátano desde la aceptación de la reserva en Guayaquil hasta la entrega al transportista en Algeciras. Incluye los procesos de la naviera y de su agente en origen. No incluye el almacén del exportador ni la terminal de Algeciras, que pertenecen a terceros.',metodos:['entrevistas','documental','osint'],entrevistados:'Responsable de seguridad de la naviera; jefe de operaciones en Algeciras; agente de la naviera en Guayaquil (por videollamada).',documentos:'Procedimiento de aceptación de reservas; contrato con el proveedor de precintos; protocolo ante hallazgos; registro de accesos de la oficina de Algeciras.',limitaciones:'No se ha visitado el puerto de origen ni se ha observado un llenado. Las respuestas del agente en Guayaquil no se han podido contrastar con documentos.',clasif:'Confidencial',version:'1.0'},
+ ev:{prec:{t:'doc',n:'Contrato con el proveedor de precintos ISO 17712 clase H.'},p7:{t:'decl',n:'El agente afirma que se hace, pero no hay registros.'},foto:{t:'decl',n:'Se hacen fotos «cuando da tiempo»; no se archivan de forma sistemática.'},ptrans:{t:'decl',n:'Lo hace la terminal de transbordo; la naviera no recibe confirmación.'},acc:{t:'obs',n:'Control de accesos con tarjeta y registro en la oficina de Algeciras.'},hall:{t:'doc',n:'Protocolo escrito de 2025, sin simulacros desde entonces.'},coord:{t:'ent',n:'Contacto habitual con la Guardia Civil del puerto.'},resp:{t:'doc',n:'Responsable de seguridad nombrado por la dirección.'},den:{t:'doc',n:'Canal de denuncia corporativo conforme a la Ley 2/2023.'},kyc:{t:'ent',n:'Se comprueba la existencia de la empresa, pero no quién paga ni su historial.'},llen:{t:'ent',n:'Nadie de la naviera presencia el llenado: el exportador carga y cierra solo.'},lib:{t:'doc',n:'El código PIN de recogida se envía por correo electrónico al transportista y es reutilizable.'},min:{t:'obs',n:'Todo el personal de reservas ve todas las reservas y ubicaciones de contenedores.'},ver:{t:'ent',n:'Solo se verifica al personal al contratarlo, no después.'},form:{t:'ent',n:'Una charla general de seguridad al año, sin contenido sobre captación criminal.'}}});
+
+/* ---------- cálculo ---------- */
+const val=(s,p,ev)=>s==='si'?(p.conserv&&(!ev||!ev.t||ev.t==='decl')?p.partial:1):s==='parcial'?p.partial:0;
+function level(r,p){return r<p.thr[0]?0:r<p.thr[1]?1:r<p.thr[2]?2:3}
+function calc(e,p=P){
+  const fac=e.fac||{};
+  const fp=FACT.reduce((s,f)=>s+(f.opts[fac[f.id]]||f.opts[0])[1],0);
+  const A=Math.min(100,fp+(e.alerts||[]).length*ALERT_PTS);
+  const layers=LAYERS.map(L=>{const ap=L.items.filter(c=>(e.ctl[c.id]||'no')!=='na');const n=ap.length;const s=ap.reduce((t,c)=>t+val(e.ctl[c.id]||'no',p,(e.ev||{})[c.id]),0);return{L,n,cov:n?s/n:null,yes:ap.filter(c=>e.ctl[c.id]==='si').length}});
+  let ws=0,acc=0;layers.forEach(x=>{if(x.n){ws+=p.w[x.L.id];acc+=p.w[x.L.id]*x.cov}});
+  const cov=ws?acc/ws:0;
+  const V=100*(1-p.eff*cov);
+  const I=(IMPACT.opts[fac.impacto]||IMPACT.opts[1])[1];
+  const raw=Math.min(100,A*V/100*I);
+  return{A,V,I,cov,raw,R:Math.round(raw),lv:level(raw,p),layers};
+}
+function gapsOf(e,p=P){
+  const base=calc(e,p).raw;const out=[];
+  Object.keys(CTL).forEach(k=>{const s=e.ctl[k]||'no';if(s==='si'||s==='na')return;const e2={...e,ctl:{...e.ctl,[k]:'si'},ev:{...(e.ev||{}),[k]:{t:'obs',n:''}}};const d=base-calc(e2,p).raw;out.push({id:k,c:CTL[k],state:s,d,pr:d*(CTL[k].key?p.boost:1)})});
+  out.sort((a,b)=>b.pr-a.pr||b.d-a.d);
+  let cur={...e,ctl:{...e.ctl},ev:{...(e.ev||{})}};out.forEach(g=>{cur.ctl[g.id]='si';cur.ev[g.id]={t:'obs',n:''};g.after=calc(cur,p).raw});
+  return out;
+}
+
+function scenarios(e,p=P){
+  const f=e.fac||{};const comp={...Object.fromEntries(Object.entries(THR).map(([k,fn])=>[k,fn(f)||0])),alertas:Math.min(1,(e.alerts||[]).length/4)};
+  const adj=[-1,0,1][f.impacto??1]||0;
+  return SCN.map(sc=>{
+    let ws=0,t=0;Object.entries(sc.w).forEach(([k,w])=>{ws+=w;t+=w*(comp[k]||0)});const T=ws?t/ws:0;
+    const ap=sc.c.filter(c=>(e.ctl[c]||'no')!=='na');const cov=ap.length?ap.reduce((s,c)=>s+val(e.ctl[c]||'no',p,(e.ev||{})[c]),0)/ap.length:0;
+    const Li=Math.max(1,Math.min(5,Math.ceil(T*5)));const Lr=Math.max(1,Math.min(5,Math.ceil(T*(1-p.eff*cov)*5)));
+    const I=Math.max(1,Math.min(5,sc.imp+adj));
+    const miss=sc.c.filter(c=>{const s=e.ctl[c]||'no';return s==='no'||s==='parcial'});
+    return{...sc,T,cov,Li,Lr,I,ri:Li*I,rr:Lr*I,miss};
+  });
+}
+const SLEV=r=>r>=15?3:r>=10?2:r>=5?1:0;
+/* ---------- estado ---------- */
+let cur=blank(),cartera=[],dirty=false,R=calc(cur);
+let DB=null,DL=null,S=null,mode='local';
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function normalize(e){
+  const b=blank();const o={...b,...e};
+  o.fac={...b.fac,...(e.fac||{})};o.ctl={...b.ctl,...(e.ctl||{})};o.plan=e.plan||{};o.ai={chat:[],...(e.ai||{})};
+  o.alerts=(e.alerts||[]).filter(a=>ALERTS.some(x=>x[0]===a));
+  o.enc={...b.enc,...(e.enc||{})};o.rutaId=typeof e.rutaId==='string'?e.rutaId:'';if(!Array.isArray(o.enc.metodos))o.enc.metodos=[];o.ev={...(e.ev||{})};
+  return o;
+}
+
+/* ---------- formulario ---------- */
+const qbtn=id=>`<button type="button" class="qh" data-help="${id}" aria-label="Ver explicación" aria-expanded="false">?</button>`;
+function helpBox(id,text,norm,ask){return `<div class="help" id="h-${id}">${esc(text)}${norm?`<div class="norm">Referencia: ${esc(norm)}</div>`:''}${ask?`<div class="chips" data-nrel="${id.replace(/^c-/,'')}"></div><button type="button" data-ask="${id}">Pregúntale a la IA por este control</button>`:''}</div>`}
+$('factors').innerHTML=[...FACT,IMPACT].map(f=>`<div style="margin-bottom:12px"><div class="row" style="flex-wrap:nowrap;align-items:flex-end"><label class="f" style="flex:1">${esc(f.label)}<select data-fac="${f.id}">${f.opts.map((o,i)=>`<option value="${i}">${esc(o[0])}${f===IMPACT?` (×${String(o[1]).replace('.',',')})`:` (+${o[1]})`}</option>`).join('')}</select></label>${qbtn('f-'+f.id)}</div>${helpBox('f-'+f.id,f.help)}</div>`).join('');
+$('alerts').innerHTML=ALERTS.map(a=>`<div class="chk"><input type="checkbox" id="al-${a[0]}" data-alert="${a[0]}"><label for="al-${a[0]}">${esc(a[1])}</label></div>`).join('')+`<p class="note" style="margin-bottom:10px">Cada señal suma ${ALERT_PTS} puntos de amenaza. Son indicios habituales de empresas pantalla y de envíos preparados para el narcotráfico.</p>`;
+$('layers').innerHTML=LAYERS.map(L=>`<div class="layer"><div class="lh"><div><h3>${esc(L.name)}</h3><small style="white-space:normal">${esc(L.help)}</small></div><small id="lc-${L.id}"></small></div>${L.items.map(c=>`<div class="ctl"><div class="ctop"><div class="cname">${qbtn('c-'+c.id)}<span>${esc(c.t)}${c.key?'<span class="key">clave</span>':''}</span></div><div class="seg" role="radiogroup" aria-label="${esc(c.t)}">${STATES.map(s=>`<input type="radio" name="c-${c.id}" id="c-${c.id}-${s[0]}" value="${s[0]}" data-ctl="${c.id}"><label for="c-${c.id}-${s[0]}">${s[1]}</label>`).join('')}</div></div>${helpBox('c-'+c.id,c.h,c.n,true)}<div class="evrow"><select data-evt="${c.id}" aria-label="Tipo de evidencia">${EVT.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('')}</select><input type="text" data-evn="${c.id}" placeholder="Observación o prueba: qué viste, qué documento, quién lo dijo" aria-label="Observación"></div></div>`).join('')}</div>`).join('');
+
+$('metodos').innerHTML=METODOS.map(m=>`<label class="chk2"><input type="checkbox" data-met="${m[0]}">${m[1]}</label>`).join('');
+function fill(){
+  document.querySelectorAll('[data-k]').forEach(el=>{el.value=cur[el.dataset.k]??''});
+  document.querySelectorAll('[data-fac]').forEach(el=>{el.value=String(cur.fac[el.dataset.fac]??0)});
+  document.querySelectorAll('[data-alert]').forEach(el=>{el.checked=cur.alerts.includes(el.dataset.alert)});
+  Object.keys(CTL).forEach(k=>{const r=$(`c-${k}-${cur.ctl[k]||'no'}`);if(r)r.checked=true});
+  document.querySelectorAll('[data-e]').forEach(el=>{el.value=cur.enc[el.dataset.e]??''});
+  document.querySelectorAll('[data-met]').forEach(el=>{el.checked=cur.enc.metodos.includes(el.dataset.met)});
+  document.querySelectorAll('[data-evt]').forEach(el=>{el.value=(cur.ev[el.dataset.evt]||{}).t||''});
+  document.querySelectorAll('[data-evn]').forEach(el=>{el.value=(cur.ev[el.dataset.evn]||{}).n||''});
+}
+function onForm(ev){
+  const el=ev.target;
+  if(el.dataset.k!=null)cur[el.dataset.k]=el.value;
+  else if(el.dataset.fac)cur.fac[el.dataset.fac]=+el.value;
+  else if(el.dataset.alert){const a=el.dataset.alert;cur.alerts=cur.alerts.filter(x=>x!==a);if(el.checked)cur.alerts.push(a)}
+  else if(el.dataset.ctl){if(!el.checked)return;cur.ctl[el.dataset.ctl]=el.value}
+  else if(el.dataset.e!=null)cur.enc[el.dataset.e]=el.value;
+  else if(el.dataset.met){const m=el.dataset.met;cur.enc.metodos=cur.enc.metodos.filter(x=>x!==m);if(el.checked)cur.enc.metodos.push(m)}
+  else if(el.dataset.evt){const k=el.dataset.evt;cur.ev[k]={...(cur.ev[k]||{}),t:el.value}}
+  else if(el.dataset.evn){const k=el.dataset.evn;cur.ev[k]={...(cur.ev[k]||{}),n:el.value}}
+  else return;
+  markDirty();renderAll();
+}
+$('form').addEventListener('input',onForm);$('form').addEventListener('change',onForm);
+document.addEventListener('click',ev=>{
+  const h=ev.target.closest('[data-help]');
+  if(h){const box=$('h-'+h.dataset.help);const on=!box.classList.contains('on');box.classList.toggle('on',on);h.setAttribute('aria-expanded',on);return}
+  const a=ev.target.closest('[data-ask]');
+  if(a){const c=CTL[a.dataset.ask.replace(/^c-/,'')];if(c){location.hash='ia';askChat(`Explícame en detalle el control «${c.t}»: para qué sirve, cómo lo implantaría un operador de esta ruta, qué coste y esfuerzo supone aproximadamente y qué errores son habituales. Ten en cuenta cómo está marcado en esta evaluación.`)}}
+});
+function markDirty(){dirty=true;$('dirty').textContent='Cambios sin guardar';LS.set('evr.draft',cur)}
+function markClean(){dirty=false;$('dirty').textContent=cartera.some(e=>e.id===cur.id)?'Guardada':'';LS.set('evr.draft',cur)}
+
+/* ---------- resultados ---------- */
+function setLevelColor(lv){const v=`var(${LEV[lv][1]})`;$('plate').style.setProperty('--lvl',v);$('mbar').style.setProperty('--lvl',v)}
+function renderMatrix(){
+  const g=$('mgrid');let h='';
+  for(let r=4;r>=0;r--)for(let c=0;c<5;c++){const lv=level((c+.5)*20*((r+.5)*20)/100,P);h+=`<span style="background:var(${LEV[lv][1]})"></span>`}
+  h+=`<i class="dot" style="left:${Math.max(3,Math.min(97,R.A))}%;top:${Math.max(4,Math.min(96,100-R.V))}%"></i>`;
+  g.innerHTML=h;
+}
+function renderResults(){
+  R=calc(cur);
+  $('score').textContent=R.R;$('lvl').textContent='Nivel '+LEV[R.lv][0].toLowerCase();setLevelColor(R.lv);
+  $('mscore').textContent=R.R;$('mlvl').textContent=LEV[R.lv][0];
+  $('kA').textContent=R.A;$('kV').textContent=Math.round(R.V);$('kC').textContent=Math.round(R.cov*100)+' %';$('kI').textContent='×'+String(R.I).replace('.',',');
+  renderMatrix();
+  $('bars').innerHTML=R.layers.map(x=>`<div class="bar"><span>${esc(x.L.name)}</span><i><em style="width:${x.n?Math.round(x.cov*100):0}%"></em></i><span>${x.n?Math.round(x.cov*100)+' %':'N/A'}</span></div>`).join('');
+  R.layers.forEach(x=>{$('lc-'+x.L.id).textContent=x.n?`${x.yes} de ${x.n} en «Sí»`:'No aplica'});
+  $('alcount').textContent=`${cur.alerts.length} marcadas · +${cur.alerts.length*ALERT_PTS} puntos`;
+  const ins=R.layers.find(x=>x.L.id==='i');
+  $('flag').innerHTML=ins.n&&ins.cov<0.5?'<div class="warn"><b>Hueco en amenaza interna.</b> Menos de la mitad de sus controles están cubiertos. Un empleado captado por las redes puede saltarse el resto de medidas.</div>':(R.lv===0?'<div class="ok">El riesgo residual es bajo. Mantén los controles y revisa la evaluación si cambia el cliente o la ruta.</div>':'');
+  const SC=scenarios(cur);
+  $('scnlist').innerHTML=SC.map(x=>`<div class="scn"><i>${x.id}</i><span>${esc(x.n)}</span><span class="pill" style="background:var(${LEV[SLEV(x.rr)][1]})">${x.rr}</span></div>`).join('');
+  const g=gapsOf(cur).slice(0,5);
+  $('gaps').innerHTML=g.length?g.map(x=>`<li>${esc(x.c.t)}${x.c.key?'<span class="key">clave</span>':''} <span class="pts">−${x.d.toFixed(1).replace('.',',')} pts</span><br><small class="muted">${esc(x.c.layer.name)} · ahora «${x.state==='parcial'?'Parcial':'No'}»</small></li>`).join(''):'<li>No falta ninguna medida: todos los controles aplicables están en «Sí».</li>';
+}
+function renderAll(){renderResults();if(window.RutasLink)RutasLink.render();const v=curView();if(v==='plan')renderPlan();if(v==='ia')renderAI();$('evtitle').textContent=cur.op?cur.op:'Nueva evaluación';$('aiev').textContent=evLabel(cur)}
+const evLabel=e=>[e.op||'Sin operador',e.ref||e.ruta].filter(Boolean).join(' · ');
+
+/* ---------- plan ---------- */
+const PLAZOS=['Inmediato','3 meses','6 meses','12 meses'],COSTES=['Bajo','Medio','Alto'],ESTADOS=['Pendiente','En curso','Hecho'];
+const opt=(arr,v)=>arr.map(x=>`<option${x===v?' selected':''}>${x}</option>`).join('');
+function renderPlan(){
+  const g=gapsOf(cur);
+  const fin=g.length?g.at(-1).after:R.raw;
+  $('plantiles').innerHTML=`<div class="tile"><small>Riesgo actual</small><b>${R.R}</b></div><div class="tile"><small>Medidas pendientes</small><b>${g.length}</b></div><div class="tile"><small>Con las 5 primeras</small><b>${g.length?Math.round((g[Math.min(4,g.length-1)]).after):R.R}</b></div><div class="tile"><small>Con todas</small><b>${Math.round(fin)}</b></div>`;
+  const tb=$('plantable').tBodies[0];
+  tb.innerHTML=g.length?g.map((x,i)=>{const pl=cur.plan[x.id]||{};return `<tr><td data-l="#">${i+1}</td><td data-l="Medida">${esc(x.c.t)}${x.c.key?'<span class="key">clave</span>':''}<br><small class="muted">${esc(x.c.layer.name)} · ahora «${x.state==='parcial'?'Parcial':'No'}»</small></td><td class="n" data-l="Reduce"><span class="pts">−${x.d.toFixed(1).replace('.',',')}</span></td><td class="n" data-l="Riesgo tras aplicarla">${Math.round(x.after)}</td><td data-l="Responsable"><input type="text" data-plan="${x.id}" data-f="resp" value="${esc(pl.resp||'')}" aria-label="Responsable"></td><td data-l="Plazo"><select data-plan="${x.id}" data-f="plazo" aria-label="Plazo"><option value="">—</option>${opt(PLAZOS,pl.plazo)}</select></td><td data-l="Coste"><select data-plan="${x.id}" data-f="coste" aria-label="Coste"><option value="">—</option>${opt(COSTES,pl.coste)}</select><br><small class="muted">≈ ${rangoE(x.id)}</small></td><td data-l="Estado"><select data-plan="${x.id}" data-f="estado" aria-label="Estado">${opt(ESTADOS,pl.estado||'Pendiente')}</select></td></tr>`}).join(''):'<tr><td colspan="8">No hay medidas pendientes: todos los controles aplicables están en «Sí».</td></tr>';
+  const s=$('sim');s.max=g.length;if(+s.value>g.length)s.value=g.length;
+  drawPlan(g);sim(g);
+}
+function sim(g=gapsOf(cur)){const n=+$('sim').value;$('simn').textContent=n;const r=n?g[n-1].after:R.raw;const lv=level(r,P);$('simres').innerHTML=n?`Aplicando las ${n} primeras medidas, el riesgo bajaría de <b>${R.R}</b> a <b>${Math.round(r)}</b> (nivel <span class="pill" style="background:var(${LEV[lv][1]})">${LEV[lv][0]}</span>).`:'Mueve el control para ver cuánto bajaría el riesgo.';drawPlan(g)}
+function drawPlan(g){
+  const svg=$('plansvg');const W=svg.clientWidth||600,H=svg.clientHeight||220;const pl=44,pr=14,pt=12,pb=30;
+  const pts=[R.raw,...g.map(x=>x.after)];const n=pts.length-1||1;
+  const X=i=>pl+(W-pl-pr)*i/n,Y=v=>pt+(H-pt-pb)*(1-v/100);
+  let s='';
+  [[0,P.thr[0]],[P.thr[0],P.thr[1]],[P.thr[1],P.thr[2]],[P.thr[2],100]].forEach((b,i)=>{s+=`<rect x="${pl}" y="${Y(b[1])}" width="${W-pl-pr}" height="${Y(b[0])-Y(b[1])}" fill="var(${LEV[i][1]})" opacity=".12"/>`});
+  [0,25,50,75,100].forEach(v=>{s+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${pl-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${v}</text>`});
+  s+=`<polyline fill="none" stroke="var(--seaink)" stroke-width="2.5" points="${pts.map((v,i)=>`${X(i)},${Y(v)}`).join(' ')}"/>`;
+  const k=+$('sim').value;s+=`<line x1="${X(k)}" x2="${X(k)}" y1="${pt}" y2="${H-pb}" stroke="var(--acc)" stroke-width="2" stroke-dasharray="4 4"/><circle cx="${X(k)}" cy="${Y(pts[k])}" r="6" fill="var(--acc)" stroke="#111" stroke-width="1.5"/>`;
+  s+=`<text x="${pl}" y="${H-8}" font-size="12" fill="currentColor" opacity=".7">0 medidas</text><text x="${W-pr}" y="${H-8}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${g.length} medidas</text>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s;
+}
+new ResizeObserver(()=>{if(curView()==='plan')drawPlan(gapsOf(cur))}).observe($('planfig'));
+$('sim').addEventListener('input',()=>sim());
+$('plantable').addEventListener('input',ev=>{const el=ev.target;if(!el.dataset.plan)return;const p=cur.plan[el.dataset.plan]||(cur.plan[el.dataset.plan]={});p[el.dataset.f]=el.value;markDirty()});
+$('plantable').addEventListener('change',ev=>{const el=ev.target;if(!el.dataset.plan)return;const p=cur.plan[el.dataset.plan]||(cur.plan[el.dataset.plan]={});p[el.dataset.f]=el.value;markDirty()});
+
+/* ---------- textos para la IA y exportación ---------- */
+const stLabel=s=>({si:'Sí',parcial:'Parcial',no:'No',na:'No aplica'}[s]||'No');
+function summary(e=cur){
+  const r=calc(e);const g=gapsOf(e).slice(0,8);
+  return [
+   `Operador: ${e.op||'(sin nombre)'} (${e.tipo}). Ruta: ${e.ruta||'-'}. Puerto de origen: ${e.puerto||'-'}. Envío: ${e.ref||'-'}. Fecha: ${fmtDate(e.fecha)}.`,
+   e.notas?`Notas del evaluador: ${e.notas}`:'',
+   'AMENAZA: '+FACT.map(f=>`${f.label}: ${optOf(f,e.fac[f.id])[0]}`).join('; ')+`; ${IMPACT.label}: ${optOf(IMPACT,e.fac.impacto)[0]}.`,
+   `Señales de alerta: ${e.alerts.length?ALERTS.filter(a=>e.alerts.includes(a[0])).map(a=>a[1]).join('; '):'ninguna'}.`,
+   `RESULTADO: amenaza ${r.A}/100; cobertura de controles ${Math.round(r.cov*100)} %; vulnerabilidad ${Math.round(r.V)}/100; impacto ×${r.I}; riesgo residual ${r.R}/100, nivel ${LEV[r.lv][0].toLowerCase()}.`,
+   'CONTROLES POR CAPA:',
+   ...LAYERS.map(L=>{const x=r.layers.find(y=>y.L===L);return `- ${L.name} (peso ${P.w[L.id]} %, cobertura ${x.n?Math.round(x.cov*100)+' %':'no aplica'}): `+L.items.map(c=>`${c.t} = ${stLabel(e.ctl[c.id])}${(e.ev||{})[c.id]&&e.ev[c.id].t?` (${EVL[e.ev[c.id].t]})`:''}`).join('; ')}),
+   'MEDIDAS QUE MÁS REDUCEN EL RIESGO (en orden): '+(g.length?g.map((x,i)=>`${i+1}. ${x.c.t} (−${x.d.toFixed(1)} puntos)`).join('; '):'ninguna'),
+   window.RutasLink?RutasLink.summary(e):'',
+   Object.keys(e.plan||{}).length?'PLAN ACORDADO: '+Object.entries(e.plan).filter(([k,v])=>CTL[k]&&(v.resp||v.plazo||v.coste)).map(([k,v])=>`${CTL[k].t}: responsable ${v.resp||'-'}, plazo ${v.plazo||'-'}, coste ${v.coste||'-'}, estado ${v.estado||'Pendiente'}`).join('; '):''
+  ].filter(Boolean).join('\n');
+}
+async function download(filename,data,msgEl){
+  if(!DL){msgEl.textContent='Las descargas no están disponibles en esta vista. Usa los botones de copiar.';return}
+  try{await DL.save({filename,data});msgEl.textContent='Archivo preparado: '+filename}catch(e){msgEl.textContent='No se descargó el archivo'+(e&&e.message?': '+e.message:'.')}
+}
+const csvCell=v=>{const s=String(v??'');return /[;"\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+const csv=rows=>'﻿'+rows.map(r=>r.map(csvCell).join(';')).join('\n');
+const slug=s=>(s||'evaluacion').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40).toLowerCase()||'evaluacion';
+$('b-plancsv').addEventListener('click',()=>{const g=gapsOf(cur);download(`plan-${slug(cur.ref||cur.op)}.csv`,csv([['Orden','Medida','Capa','Estado actual','Reduce (puntos)','Riesgo tras aplicarla','Responsable','Plazo','Coste','Coste orientativo (€)','Estado'],...g.map((x,i)=>{const p=cur.plan[x.id]||{};return [i+1,x.c.t,x.c.layer.name,stLabel(x.state),x.d.toFixed(1).replace('.',','),Math.round(x.after),p.resp||'',p.plazo||'',p.coste||'',rangoE(x.id),p.estado||'Pendiente']})]),$('simres'))});
+
+function reportHTML(e){
+  const r=calc(e),g=gapsOf(e),ai=e.ai||{};
+  const sec=(t,b)=>`<h2>${esc(t)}</h2>${b}`;
+  const pre=t=>t?`<div class="pre">${esc(t)}</div>`:'<p class="m">No generado.</p>';
+  return `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Informe de riesgo · ${esc(evLabel(e))}</title><style>body{font:15px/1.55 system-ui,sans-serif;color:#13232a;max-width:860px;margin:0 auto;padding:32px 20px}h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 8px;border-bottom:2px solid #ffc400;padding-bottom:4px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid #d6dde0;padding:6px;text-align:left;vertical-align:top}th{background:#f1f5f6}.big{font-size:44px;font-weight:700}.pill{display:inline-block;padding:2px 10px;border-radius:999px;color:#fff;font-weight:600;background:${['#2f7d55','#b07900','#d0601a','#b52f27'][r.lv]}}.pre{white-space:pre-wrap;background:#f6f8f9;padding:12px 14px;border-radius:8px}.m{color:#5a6b72}@media print{body{padding:0}}</style></head><body>
+<h1>Informe de riesgo del envío</h1><p class="m">${esc(evLabel(e))} · ${esc(fmtDate(e.fecha))}${e.evaluador?' · Evaluado por '+esc(e.evaluador):''}</p>
+<p><span class="big">${r.R}</span> / 100 &nbsp; <span class="pill">Nivel ${LEV[r.lv][0].toLowerCase()}</span></p>
+<p>Amenaza ${r.A} · Vulnerabilidad ${Math.round(r.V)} · Controles cubiertos ${Math.round(r.cov*100)} % · Impacto ×${String(r.I).replace('.',',')}</p>
+${sec('Datos del envío',`<table><tr><th>Operador</th><td>${esc(e.op)} (${esc(e.tipo)})</td></tr><tr><th>Ruta</th><td>${esc(e.ruta)}</td></tr><tr><th>Puerto de origen</th><td>${esc(e.puerto)}</td></tr><tr><th>Envío</th><td>${esc(e.ref)}</td></tr><tr><th>Notas</th><td>${esc(e.notas)}</td></tr></table>`)}
+${sec('Amenaza',`<table>${[...FACT,IMPACT].map(f=>`<tr><th>${esc(f.label)}</th><td>${esc(optOf(f,e.fac[f.id])[0])}</td></tr>`).join('')}<tr><th>Señales de alerta</th><td>${e.alerts.length?ALERTS.filter(a=>e.alerts.includes(a[0])).map(a=>esc(a[1])).join('<br>'):'Ninguna'}</td></tr></table>`)}
+${sec('Controles',LAYERS.map(L=>{const x=r.layers.find(y=>y.L===L);return `<h3>${esc(L.name)} · ${x.n?Math.round(x.cov*100)+' % cubierto':'no aplica'}</h3><table><tr><th>Control</th><th>Estado</th><th>Referencia</th></tr>${L.items.map(c=>`<tr><td>${esc(c.t)}</td><td>${stLabel(e.ctl[c.id])}</td><td>${esc(c.n)}</td></tr>`).join('')}</table>`}).join(''))}
+${sec('Plan de acción',g.length?`<table><tr><th>#</th><th>Medida</th><th>Reduce</th><th>Riesgo tras aplicarla</th><th>Responsable</th><th>Plazo</th><th>Coste</th><th>Estado</th></tr>${g.map((x,i)=>{const p=(e.plan||{})[x.id]||{};return `<tr><td>${i+1}</td><td>${esc(x.c.t)}</td><td>−${x.d.toFixed(1).replace('.',',')}</td><td>${Math.round(x.after)}</td><td>${esc(p.resp||'')}</td><td>${esc(p.plazo||'')}</td><td>${esc(rangoE(x.id))}${p.coste?' · '+esc(p.coste):''}</td><td>${esc(p.estado||'Pendiente')}</td></tr>`}).join('')}</table>`:'<p>No hay medidas pendientes.</p>')}
+${(()=>{const fs=[...new Set(g.slice(0,10).flatMap(x=>fichasForCtl(x.id).map(f=>f.id)))].map(fichaById).filter(Boolean);return fs.length?sec('Normativa de referencia para las medidas',`<table><tr><th>Norma</th><th>A quién obliga</th><th>Cómo citarla</th></tr>${fs.map(f=>`<tr><td>${/^https:\/\//.test(f.url)?`<a href="${esc(f.url)}">${esc(f.titulo)}</a>`:esc(f.titulo)}</td><td>${esc(f.obliga)}</td><td>${esc(f.citar)}</td></tr>`).join('')}</table><p class="m">Resúmenes orientativos de la biblioteca del Evaluador: comprueba el texto oficial antes de citarlos.</p>`):''})()}${sec('Diagnóstico técnico (IA)',pre(ai.diag))}${sec('Informe ejecutivo (IA)',pre(ai.report))}${sec('Plan de implantación (IA)',pre(ai.plan))}
+<p class="m" style="margin-top:28px">Modelo orientativo: riesgo residual = amenaza × vulnerabilidad ÷ 100 × impacto; vulnerabilidad = 100 × (1 − ${String(P.eff).replace('.',',')} × cobertura). Pesos de las capas: ${LAYERS.map(L=>L.name+' '+P.w[L.id]+' %').join(', ')}. Los textos marcados como IA deben revisarse antes de su uso. No sustituye a una auditoría de seguridad certificada.</p></body></html>`;
+}
+
+/* ---------- IA ---------- */
+const SYS='Actúas como consultor sénior de seguridad de la cadena de suministro marítima, experto en el Código PBIP, ISO 28000, ISO 31000, OEA, TAPA e ISO 17712. Analizas envíos del corredor Guayaquil–Algeciras y rutas similares, donde el riesgo principal es la contaminación de contenedores con cocaína (droga dentro del producto, gancho ciego o rip-on/rip-off, cajas adosadas al casco, fraude en la liberación de contenedores) y la corrupción o intimidación del personal. Escribe en español de España, claro y profesional, sin anglicismos innecesarios. Básate solo en los datos que te doy; si falta información, dilo. No inventes cifras, casos reales, nombres de empresas ni normas. Tienes la herramienta buscar_normativa, que consulta la biblioteca del usuario (fichas de normas y documentos que ha subido): úsala para fundamentar cada recomendación en la norma aplicable y cita la fuente entre corchetes, por ejemplo [ISO 28000, apartado 8] o [Reglamento (UE) 952/2013, art. 39]. Si la biblioteca no cubre algo, dilo y no inventes artículos. Formato: cada sección empieza con una línea «## Título»; usa viñetas con «- ». No uses tablas ni negritas.';
+const TASKS={
+ diag:{tier:'complex',prompt:()=>`${SYS}\n\nDATOS DE LA EVALUACIÓN\n${summary()}${normContext(gapsOf(cur).slice(0,5).map(x=>x.id))}\n\nRedacta un diagnóstico técnico con estas secciones:\n## Diagnóstico (3-4 frases: nivel de riesgo y por qué, citando las cifras)\n## Cómo podría aprovecharse este envío (los 2-3 métodos más probables con estos datos y en qué punto de la ruta)\n## Recomendaciones prioritarias (5 viñetas: medida concreta, norma de referencia citada entre corchetes y plazo: inmediato, 3 meses o 12 meses)\n## Indicadores que conviene vigilar (3 viñetas)\nMáximo 450 palabras.`},
+ report:{tier:'complex',prompt:()=>`${SYS}\n\nDATOS DE LA EVALUACIÓN\n${summary()}${normContext(gapsOf(cur).slice(0,5).map(x=>x.id))}\n\nRedacta un informe ejecutivo formal dirigido a la dirección de la empresa evaluada (trato de usted, tono de consultoría, sin jerga innecesaria). Secciones:\n## Resumen ejecutivo (un párrafo con la conclusión principal)\n## Nivel de riesgo y su explicación\n## Principales vulnerabilidades detectadas\n## Recomendaciones (viñetas con la medida, la norma de referencia entre corchetes, el plazo y el beneficio esperado)\n## Próximos pasos\n## Alcance y limitaciones (evaluación basada en la información facilitada y en un modelo orientativo; no es una auditoría certificada)\nMáximo 650 palabras.`},
+ plan:{tier:'complex',prompt:()=>{const g=gapsOf(cur).slice(0,5);return `${SYS}\n\nDATOS DE LA EVALUACIÓN\n${summary()}${normContext(g.map(x=>x.id))}\n\nDesarrolla un plan de implantación para estas medidas, en este orden:\n${g.map((x,i)=>`${i+1}. ${x.c.t} (referencia: ${x.c.n})`).join('\n')||'(no hay medidas pendientes; propón cómo mantener y auditar los controles)'}\n\nPara cada medida, una sección «## N. Nombre de la medida» con viñetas: pasos concretos (3-5), responsable sugerido (puesto, no nombre), coste orientativo (bajo, medio o alto, sin cifras inventadas), plazo realista, la norma que lo exige o recomienda (citada entre corchetes) y un error habitual que evitar. Máximo 700 palabras.`}}
+};
+function md(el,text){
+  el.replaceChildren();let list=null;
+  String(text||'').split('\n').forEach(raw=>{
+    const l=raw.trim();if(!l){list=null;return}
+    const clean=s=>s.replace(/\*\*/g,'').replace(/^#+\s*/,'');
+    if(/^#{1,4}\s/.test(l)){list=null;const h=document.createElement('h4');h.textContent=clean(l);el.appendChild(h);return}
+    const m=l.match(/^([-*•]|\d+[.)])\s+(.*)$/);
+    if(m){const ord=/\d/.test(m[1]);if(!list||list.tagName!==(ord?'OL':'UL')){list=document.createElement(ord?'ol':'ul');el.appendChild(list)}const li=document.createElement('li');li.textContent=clean(m[2]);list.appendChild(li);return}
+    list=null;const p=document.createElement('p');p.textContent=clean(l);el.appendChild(p);
+  });
+}
+let busy=false;
+const srcList=l=>{const seen=new Set();return l.filter(d=>{const k=d.key;if(seen.has(k))return false;seen.add(k);return true}).slice(0,10).map(d=>({src:d.src,fid:d.fid,did:d.did,title:d.title,ref:d.ref,key:d.key}))};
+const srcFromSaved=l=>Array.isArray(l)?l.filter(d=>d&&(d.src==='ficha'?typeof d.fid==='string':typeof d.did==='string')&&typeof d.key==='string'):[];
+function aiErr(e){return e&&e.code==='not_granted'?'No se ha dado permiso para usar la IA en esta página. Vuelve a pulsar el botón y acepta el aviso.':e&&e.code==='rate_limited'?'Demasiadas consultas seguidas. Espera un minuto y vuelve a intentarlo.':'No se pudo obtener respuesta de la IA. Comprueba la conexión e inténtalo de nuevo.'}
+function setBusy(b){busy=b;document.querySelectorAll('[data-ai],#qf button[type=submit],#b-fill,#b-kbask,#b-rep').forEach(x=>x.disabled=b||!S)}
+async function runTask(k){
+  if(busy||!S)return;setBusy(true);$('aimsg').textContent='';
+  const out=$('o-'+k);out.textContent='Pensando…';$('s-'+k).replaceChildren();
+  try{
+    await ensureChunks();toolLog=[];
+    const r=await sampleKB(TASKS[k].prompt(),{cache:false,modelTier:TASKS[k].tier,onText:({text})=>md(out,text)});
+    cur.ai[k]=r.text;cur.ai[k+'R']=calc(cur).R;cur.ai[k+'At']=new Date().toISOString();cur.ai[k+'Src']=srcList(toolLog);md(out,r.text);markDirty();renderAI();
+  }catch(e){out.textContent='';$('aimsg').textContent=aiErr(e)}
+  setBusy(false);
+}
+document.querySelectorAll('[data-ai]').forEach(b=>b.addEventListener('click',()=>runTask(b.dataset.ai)));
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const t=cur.ai[b.dataset.copy];if(!t){$('aimsg').textContent='Todavía no hay texto que copiar.';return}try{await navigator.clipboard.writeText(t);$('aimsg').textContent='Texto copiado.'}catch(e){$('aimsg').textContent='No se pudo copiar automáticamente: selecciona el texto y cópialo a mano.'}}));
+$('b-html').addEventListener('click',()=>download(`informe-${slug(cur.ref||cur.op)}.html`,reportHTML(cur),$('aimsg')));
+function renderAI(){
+  renderQA();
+  ['diag','report','plan'].forEach(k=>{const t=cur.ai[k];const out=$('o-'+k);if(t)md(out,t);else if(!busy)out.replaceChildren();renderSources($('s-'+k),srcFromSaved(cur.ai[k+'Src']));$('st-'+k).textContent=t&&cur.ai[k+'R']!==calc(cur).R?`Generado cuando el riesgo era ${cur.ai[k+'R']}. Los datos han cambiado: vuelve a generarlo.`:''});
+  const c=$('chat');c.replaceChildren();
+  (cur.ai.chat||[]).forEach(m=>{if(m.role==='user'){const q=document.createElement('div');q.className='q';q.textContent='Tú: '+m.content;c.appendChild(q)}else{const d=document.createElement('div');md(d,m.content);c.appendChild(d);if(m.src&&m.src.length){const sb=document.createElement('div');renderSources(sb,srcFromSaved(m.src));c.appendChild(sb)}}});
+}
+async function askChat(q){
+  if(!q||busy)return;
+  if(!S){$('aimsg').textContent='La IA no está disponible en esta vista.';return}
+  setBusy(true);$('aimsg').textContent='';
+  cur.ai.chat=cur.ai.chat||[];
+  const hist=cur.ai.chat.slice(-10);
+  const msgs=[{role:'user',content:`${SYS} En esta conversación respondes preguntas breves y concretas (máximo 250 palabras) sobre esta evaluación.\n\nDATOS DE LA EVALUACIÓN\n${summary()}`},{role:'assistant',content:'Entendido. Tengo los datos de la evaluación. ¿Qué quieres saber?'},...hist.map(m=>({role:m.role,content:m.content})),{role:'user',content:q}];
+  cur.ai.chat.push({role:'user',content:q});renderAI();
+  const d=document.createElement('div');d.textContent='Pensando…';$('chat').appendChild(d);
+  try{await ensureChunks();toolLog=[];const r=await sampleKB(msgs,{cache:false,modelTier:'default',onText:({text})=>md(d,text)});cur.ai.chat.push({role:'assistant',content:r.text,src:srcList(toolLog)});markDirty()}
+  catch(e){cur.ai.chat.pop();$('aimsg').textContent=aiErr(e)}
+  renderAI();setBusy(false);
+}
+$('qf').addEventListener('submit',ev=>{ev.preventDefault();const q=$('qi').value.trim();if(!q)return;$('qi').value='';askChat(q)});
+$('b-clearchat').addEventListener('click',()=>{cur.ai.chat=[];markDirty();renderAI()});
+
+/* rellenar desde texto */
+let proposal=null;
+$('b-fill').addEventListener('click',async()=>{
+  const txt=$('filltext').value.trim();
+  if(!txt){$('fillstate').textContent='Primero pega o escribe un texto.';return}
+  if(!S||busy)return;setBusy(true);$('fillstate').textContent='La IA está leyendo el texto…';$('fillprop').replaceChildren();
+  const opts=[...FACT,IMPACT].map(f=>`- ${f.id} (${f.label}): `+f.opts.map((o,i)=>`${i}=${o[0]}`).join(', ')).join('\n');
+  const prompt=`Extrae de un texto los datos para una evaluación de riesgo de un envío marítimo. Devuelve SOLO un objeto JSON válido, sin explicación ni bloque de código, con esta forma (incluye solo los campos que el texto dice o permite deducir con seguridad; omite el resto):\n{"op":"nombre del operador evaluado","tipo":"Naviera|Terminal portuaria|Transitario|Importador|Exportador","ruta":"origen → destino","puerto":"puerto de origen","ref":"referencia o descripción corta del envío","notas":"otros datos útiles","fac":{"origen":n,"carga":n,"transb":n,"cliente":n,"destino":n,"impacto":n},"alerts":["id",...],"ctl":{"idControl":"si|parcial|no"},"dudas":["dato importante que falta o es ambiguo"]}\n\nÍndices posibles de fac:\n${opts}\n\nIdentificadores de alerts: ${ALERTS.map(a=>`${a[0]}=${a[1]}`).join('; ')}\n\nIdentificadores de ctl (solo si el texto dice expresamente si se aplica): ${Object.values(CTL).map(c=>`${c.id}=${c.t}`).join('; ')}\n\nTEXTO:\n"""${txt.slice(0,6000)}"""`;
+  try{
+    const r=await S(prompt,{cache:false,modelTier:'default'});
+    const m=r.text.match(/\{[\s\S]*\}/);if(!m)throw{code:'parse'};
+    proposal=JSON.parse(m[0]);showProposal();$('fillstate').textContent='Revisa la propuesta y aplica lo que quieras.';
+  }catch(e){$('fillstate').textContent=e&&e.code==='parse'||e instanceof SyntaxError?'La IA no devolvió datos legibles. Prueba con un texto más claro.':aiErr(e)}
+  setBusy(false);
+});
+function showProposal(){
+  const p=proposal||{};const rows=[];
+  const add=(key,label,value,apply)=>rows.push({key,label,value,apply});
+  ['op','tipo','ruta','puerto','ref','notas'].forEach(k=>{if(typeof p[k]==='string'&&p[k].trim()){const lab={op:'Operador',tipo:'Tipo de operador',ruta:'Ruta',puerto:'Puerto de origen',ref:'Referencia',notas:'Notas'}[k];if(k==='tipo'&&!['Naviera','Terminal portuaria','Transitario','Importador','Exportador'].includes(p[k]))return;add('k-'+k,lab,p[k],()=>{cur[k]=k==='notas'&&cur.notas?cur.notas+'\n'+p[k]:p[k]})}});
+  [...FACT,IMPACT].forEach(f=>{const v=p.fac&&p.fac[f.id];if(Number.isInteger(v)&&f.opts[v])add('f-'+f.id,f.label,f.opts[v][0],()=>{cur.fac[f.id]=v})});
+  (Array.isArray(p.alerts)?p.alerts:[]).forEach(a=>{const al=ALERTS.find(x=>x[0]===a);if(al)add('a-'+a,'Señal de alerta',al[1],()=>{if(!cur.alerts.includes(a))cur.alerts.push(a)})});
+  Object.entries(p.ctl||{}).forEach(([k,v])=>{if(CTL[k]&&['si','parcial','no'].includes(v))add('c-'+k,'Control: '+CTL[k].t,stLabel(v),()=>{cur.ctl[k]=v})});
+  const box=$('fillprop');box.replaceChildren();
+  if(!rows.length){box.innerHTML='<p class="msg">La IA no encontró datos que pueda aplicar en ese texto.</p>';return}
+  const t=document.createElement('table');t.className='prop';t.innerHTML='<thead><tr><th></th><th>Campo</th><th>Valor propuesto</th></tr></thead>';
+  const tb=document.createElement('tbody');
+  rows.forEach((r,i)=>{const tr=document.createElement('tr');tr.innerHTML=`<td><input type="checkbox" checked id="pp-${i}" aria-label="Aplicar"></td><td></td><td></td>`;tr.children[1].textContent=r.label;tr.children[2].textContent=r.value;tb.appendChild(tr)});
+  t.appendChild(tb);box.appendChild(t);
+  if(Array.isArray(p.dudas)&&p.dudas.length){const d=document.createElement('div');d.className='warn';d.textContent='Datos que faltan o son dudosos: '+p.dudas.join(' · ');box.appendChild(d)}
+  const row=document.createElement('div');row.className='row';row.style.marginTop='10px';
+  const ap=document.createElement('button');ap.className='btn';ap.type='button';ap.textContent='Aplicar los marcados';
+  const no=document.createElement('button');no.className='btn alt';no.type='button';no.textContent='Descartar';
+  ap.addEventListener('click',()=>{let n=0;rows.forEach((r,i)=>{if($('pp-'+i).checked){r.apply();n++}});box.replaceChildren();proposal=null;fill();markDirty();renderAll();$('fillstate').textContent=`Aplicados ${n} valores. Revisa el formulario y completa lo que falte.`});
+  no.addEventListener('click',()=>{box.replaceChildren();proposal=null;$('fillstate').textContent='Propuesta descartada.'});
+  row.append(ap,no);box.appendChild(row);
+}
+
+/* ---------- almacenamiento ---------- */
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,rej)=>setTimeout(()=>rej({code:'timeout'}),ms))]);
+async function persistEval(e){
+  if(mode==='db'){await DB.collection('evaluaciones').doc(e.id).set(JSON.parse(JSON.stringify(e)))}
+  const i=cartera.findIndex(x=>x.id===e.id);if(i>=0)cartera[i]=clone(e);else cartera.push(clone(e));
+  if(mode!=='db')LS.set('evr.cartera',cartera);
+}
+async function removeEval(id){if(mode==='db')await DB.collection('evaluaciones').doc(id).delete();cartera=cartera.filter(x=>x.id!==id);if(mode!=='db')LS.set('evr.cartera',cartera)}
+async function persistParams(){if(mode==='db')await DB.doc('ajustes/modelo').set(clone(P));else LS.set('evr.params',P)}
+$('b-save').addEventListener('click',async()=>{
+  const b=$('b-save');b.disabled=true;$('savemsg').textContent='Guardando…';
+  try{cur.guardado=new Date().toISOString();await persistEval(cur);markClean();$('savemsg').textContent=`Guardada en la cartera (${mode==='db'?'base de datos privada':'este navegador'}).`;renderCartera()}
+  catch(e){$('savemsg').textContent=e&&e.code==='quota_exceeded'?'No queda espacio en la base de datos: borra evaluaciones antiguas desde la cartera.':'No se pudo guardar. Inténtalo de nuevo; si persiste, descarga una copia de seguridad.'}
+  b.disabled=false;
+});
+function openEval(e){cur=normalize(clone(e));fill();markClean();renderAll();$('savemsg').textContent='';$('fillprop').replaceChildren();location.hash='evaluar'}
+$('b-new').addEventListener('click',()=>{if(dirty&&!askTwice('b-new','Hay cambios sin guardar. Pulsa otra vez para empezar de cero.'))return;openEval(blank());$('evtitle').textContent='Nueva evaluación'});
+$('b-ex').addEventListener('click',()=>{if(dirty&&!askTwice('b-ex','Hay cambios sin guardar. Pulsa otra vez para cargar el ejemplo.'))return;openEval(EX());markDirty()});
+const armed={};
+function askTwice(id,msg){if(armed[id]&&Date.now()-armed[id]<6000){armed[id]=0;return true}armed[id]=Date.now();$('savemsg').textContent=msg;return false}
+
+/* ---------- cartera ---------- */
+function renderCartera(){
+  const q=($('csearch').value||'').toLowerCase();
+  const rows=cartera.map(e=>({e:normalize(e),r:calc(normalize(e))})).sort((a,b)=>(b.e.fecha||'').localeCompare(a.e.fecha||''));
+  const n=rows.length,avg=n?Math.round(rows.reduce((s,x)=>s+x.r.raw,0)/n):0,crit=rows.filter(x=>x.r.lv===3).length,high=rows.filter(x=>x.r.lv>=2).length;
+  $('ctiles').innerHTML=`<div class="tile"><small>Evaluaciones</small><b>${n}</b></div><div class="tile"><small>Riesgo medio</small><b>${avg}</b></div><div class="tile"><small>Alto o crítico</small><b>${high}</b></div><div class="tile"><small>Críticas</small><b>${crit}</b></div>`;
+  $('cbars').innerHTML=n?rows.slice().sort((a,b)=>b.r.raw-a.r.raw).slice(0,15).map(x=>`<div class="hbar"><span title="${esc(evLabel(x.e))}">${esc(x.e.op||'Sin operador')}<br><small class="muted">${esc(x.e.ref||x.e.ruta||'')}</small></span><i><em style="width:${x.r.R}%;background:var(${LEV[x.r.lv][1]})"></em></i><b style="text-align:right">${x.r.R}</b></div>`).join(''):'<p class="muted">Aún no hay evaluaciones guardadas. Guarda la primera desde «1. Evaluar».</p>';
+  if(n){const miss=Object.keys(CTL).map(k=>{const ap=rows.filter(x=>x.e.ctl[k]!=='na');const m=ap.filter(x=>x.e.ctl[k]!=='si').length;return{c:CTL[k],p:ap.length?m/ap.length:0}}).sort((a,b)=>b.p-a.p).slice(0,8);
+    $('cmiss').innerHTML=miss.map(x=>`<div class="hbar"><span title="${esc(x.c.t)}">${esc(x.c.t)}</span><i><em style="width:${Math.round(x.p*100)}%;background:var(--seaink)"></em></i><b style="text-align:right">${Math.round(x.p*100)} %</b></div>`).join('')}
+  else $('cmiss').innerHTML='<p class="muted">Aparecerá cuando guardes evaluaciones.</p>';
+  const f=rows.filter(x=>!q||[x.e.op,x.e.ruta,x.e.ref,x.e.puerto].join(' ').toLowerCase().includes(q));
+  $('ctable').tBodies[0].innerHTML=f.length?f.map(x=>`<tr><td data-l="Fecha">${esc(fmtDate(x.e.fecha))}</td><td data-l="Operador">${esc(x.e.op||'Sin operador')}<br><small class="muted">${esc(x.e.tipo)}</small></td><td data-l="Ruta y envío">${esc(x.e.ruta)}<br><small class="muted">${esc(x.e.ref)}</small></td><td class="n" data-l="Amenaza">${x.r.A}</td><td class="n" data-l="Controles">${Math.round(x.r.cov*100)} %</td><td class="n" data-l="Riesgo"><b>${x.r.R}</b></td><td data-l="Nivel"><span class="pill" style="background:var(${LEV[x.r.lv][1]})">${LEV[x.r.lv][0]}</span></td><td data-l=""><div class="row"><button class="btn alt" type="button" data-open="${esc(x.e.id)}">Abrir</button><button class="btn alt" type="button" data-dup="${esc(x.e.id)}">Duplicar</button><button class="btn alt" type="button" data-del="${esc(x.e.id)}">Borrar</button></div></td></tr>`).join(''):`<tr><td colspan="8">${n?'Ninguna evaluación coincide con la búsqueda.':'Todavía no hay evaluaciones guardadas.'}</td></tr>`;
+}
+$('csearch').addEventListener('input',renderCartera);
+$('ctable').addEventListener('click',async ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.open){const e=cartera.find(x=>x.id===b.dataset.open);if(e){if(dirty&&!askTwice('open'+e.id,'Hay cambios sin guardar en la evaluación abierta. Pulsa «Abrir» otra vez para descartarlos.')){$('cmsg').textContent=$('savemsg').textContent;return}openEval(e)}}
+  if(b.dataset.dup){const e=cartera.find(x=>x.id===b.dataset.dup);if(e){const c=normalize(clone(e));c.id=newId();c.fecha=today();c.ref=(c.ref?c.ref+' ':'')+'(copia)';c.ai={chat:[]};openEval(c);markDirty();$('savemsg').textContent='Copia creada. Cámbiala y pulsa «Guardar en la cartera».'}}
+  if(b.dataset.del){const id=b.dataset.del;if(!askTwice('del'+id,'')){b.textContent='¿Seguro? Pulsa otra vez';$('cmsg').textContent='Pulsa otra vez «¿Seguro?» para borrar la evaluación. No se puede deshacer.';return}
+    try{await removeEval(id);$('cmsg').textContent='Evaluación borrada.';if(cur.id===id)markDirty();renderCartera()}catch(e){$('cmsg').textContent='No se pudo borrar. Inténtalo de nuevo.'}}
+});
+$('b-csv').addEventListener('click',()=>download('cartera-evaluaciones.csv',csv([['Fecha','Operador','Tipo','Ruta','Puerto de origen','Envío','Amenaza','Vulnerabilidad','Cobertura (%)','Impacto','Riesgo residual','Nivel',...LAYERS.map(L=>'Cobertura '+L.name+' (%)'),'Ruta del panel','Riesgo de la ruta (1-5)'],...cartera.map(normalize).map(e=>{const r=calc(e);const rx=window.RutasLink&&e.rutaId?RutasLink.scoreFor(e):null;return [fmtDate(e.fecha),e.op,e.tipo,e.ruta,e.puerto,e.ref,r.A,Math.round(r.V),Math.round(r.cov*100),String(r.I).replace('.',','),r.R,LEV[r.lv][0],...r.layers.map(x=>x.n?Math.round(x.cov*100):''),rx?rx.ruta.nombre:'',rx?rx.score.toFixed(1).replace('.',','):'']})]),$('cmsg')));
+$('b-json').addEventListener('click',()=>download(`copia-evaluador-${today()}.json`,JSON.stringify({app:'evaluador-riesgo-portuario',version:2,exportado:new Date().toISOString(),ajustes:P,evaluaciones:cartera},null,1),$('cmsg')));
+$('f-import').addEventListener('change',async ev=>{
+  const file=ev.target.files[0];ev.target.value='';if(!file)return;
+  try{const d=JSON.parse(await file.text());const list=Array.isArray(d)?d:d.evaluaciones;if(!Array.isArray(list))throw 0;
+    let n=0;for(const e of list){if(e&&typeof e==='object'&&e.fac&&e.ctl){const x=normalize(e);if(!x.id||!/^[A-Za-z0-9_.~:@+-]+$/.test(x.id))x.id=newId();await persistEval(x);n++}}
+    $('cmsg').textContent=`Importadas ${n} evaluaciones.`;renderCartera()}
+  catch(e){$('cmsg').textContent='El archivo no es una copia de seguridad válida del evaluador.'}
+});
+
+/* ---------- modelo ---------- */
+function renderModelo(){
+  $('wform').innerHTML=LAYERS.map(L=>`<label class="f">${esc(L.name)}<input type="number" min="0" max="100" step="1" data-w="${L.id}" value="${P.w[L.id]}"></label>`).join('');
+  $('p-cons').checked=!!P.conserv;$('stable').innerHTML=`<table><thead><tr><th>Escenario</th><th>Datos de amenaza</th><th>Controles</th><th class="n">Impacto base</th></tr></thead><tbody>${SCN.map(x=>`<tr><td><b>${x.id}</b> ${esc(x.n)}</td><td>${Object.entries(x.w).map(([k,w])=>`${k} ${Math.round(w*100)} %`).join(', ')}</td><td>${x.c.map(c=>esc(CTL[c].t)).join('; ')}</td><td class="n">${x.imp}</td></tr>`).join('')}</tbody></table>`;$('p-eff').value=P.eff;$('p-part').value=P.partial;$('p-boost').value=P.boost;$('p-t0').value=P.thr[0];$('p-t1').value=P.thr[1];$('p-t2').value=P.thr[2];
+  wsum();
+  $('ptable').innerHTML=`<table><thead><tr><th>Dato</th><th>Opción</th><th class="n">Puntos</th></tr></thead><tbody>${FACT.map(f=>f.opts.map((o,i)=>`<tr><td>${i?'':esc(f.label)}</td><td>${esc(o[0])}</td><td class="n">+${o[1]}</td></tr>`).join('')).join('')}<tr><td>${esc(IMPACT.label)}</td><td>${IMPACT.opts.map(o=>esc(o[0])+' ×'+String(o[1]).replace('.',',')).join(' · ')}</td><td class="n">multiplica</td></tr><tr><td>Señales de alerta</td><td>Cada una</td><td class="n">+${ALERT_PTS}</td></tr></tbody></table>`;
+}
+function readParams(){
+  const p=clone(P);document.querySelectorAll('[data-w]').forEach(i=>{p.w[i.dataset.w]=Math.max(0,+i.value||0)});
+  const num=(id,lo,hi,def)=>{const v=+$(id).value;return isFinite(v)&&v>=lo&&v<=hi?v:def};
+  p.eff=num('p-eff',0.5,1,P.eff);p.partial=num('p-part',0,1,P.partial);p.boost=num('p-boost',1,2,P.boost);
+  p.thr=[num('p-t0',1,98,P.thr[0]),num('p-t1',2,99,P.thr[1]),num('p-t2',3,100,P.thr[2])];p.conserv=$('p-cons').checked;
+  return p;
+}
+function wsum(){const s=[...document.querySelectorAll('[data-w]')].reduce((t,i)=>t+(+i.value||0),0);$('wsum').innerHTML=s===100?`Suma: <b>100</b>. Correcto.`:`Suma: <b>${s}</b>. Deben sumar 100 para poder guardar.`;return s}
+$('v-modelo').addEventListener('input',ev=>{if(ev.target.matches('[data-w]'))wsum()});
+$('b-psave').addEventListener('click',async()=>{
+  if(wsum()!==100){$('pmsg').textContent='Los pesos deben sumar exactamente 100.';return}
+  const p=readParams();if(!(p.thr[0]<p.thr[1]&&p.thr[1]<p.thr[2])){$('pmsg').textContent='Los umbrales deben ir de menor a mayor: moderado < alto < crítico.';return}
+  P=p;try{await persistParams();$('pmsg').textContent='Ajustes guardados. Todas las evaluaciones se recalculan con ellos.'}catch(e){$('pmsg').textContent='Ajustes aplicados, pero no se pudieron guardar. Inténtalo de nuevo.'}
+  renderAll();renderModelo();
+});
+$('b-preset').addEventListener('click',async()=>{P=clone(P0);renderModelo();try{await persistParams()}catch(e){}$('pmsg').textContent='Valores de fábrica restaurados.';renderAll()});
+
+/* ---------- biblioteca de normativa ---------- */
+let KB={fichas:[],cats:[],aviso:''},KBX=null,myDocs=[],myChunks={},kbLoaded=false,kbChunksLoaded=false,kbView=null;
+const STOP=new Set('a al algo ante antes como con contra cual cuando de del desde donde durante e el ella ellas ellos en entre era es esa esas ese eso esos esta estas este esto estos fue ha han hasta hay la las le les lo los mas me mi mismo muy no nos o os otra otro para pero por porque que quien se sea segun ser si sin sobre son su sus tambien te tiene tienen todo todos tu un una uno unos y ya cada dos tres debe deben puede pueden otros otras asi tal cual sera seran hace hacer muy bien the of and to in for on with by is are'.split(' '));
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const stem=w=>w.length>5&&w.endsWith('es')?w.slice(0,-2):w.length>4&&w.endsWith('s')?w.slice(0,-1):w;
+const toks=s=>norm(s).split(/[^a-z0-9ñ]+/).filter(w=>w&&(w.length>1||/\d/.test(w))&&!STOP.has(w)).map(stem);
+function fichaText(f){return [f.titulo,f.corto,f.tipo,f.obliga,f.resumen,...(f.puntos||[]),f.citar].join('\n')}
+function buildIndex(){
+  const docs=[];
+  KB.fichas.forEach(f=>{
+    docs.push({key:'f:'+f.id+':0',src:'ficha',fid:f.id,title:f.corto,ref:'ficha · resumen',text:[f.titulo,f.obliga,f.resumen].join('\n')});
+    (f.puntos||[]).forEach((pt,i)=>docs.push({key:'f:'+f.id+':'+(i+1),src:'ficha',fid:f.id,title:f.corto,ref:'ficha · punto '+(i+1),text:f.titulo+'\n'+pt}));
+  });
+  Object.entries(myChunks).forEach(([id,arr])=>{const m=myDocs.find(d=>d.id===id);if(!m)return;arr.forEach((c,i)=>docs.push({key:'u:'+id+':'+i,src:'doc',did:id,title:m.titulo,ref:c.p?'pág. '+c.p:'fragmento '+(i+1),text:c.t}))});
+  const df={},N=docs.length;let avg=0;
+  docs.forEach(d=>{d.tk=toks(d.text);d.tf={};d.tk.forEach(w=>d.tf[w]=(d.tf[w]||0)+1);avg+=d.tk.length;Object.keys(d.tf).forEach(w=>df[w]=(df[w]||0)+1)});
+  avg=N?avg/N:1;KBX={docs,df,N,avg};
+}
+function kbSearch(q,k=8){
+  if(!KBX)buildIndex();
+  const qt=[...new Set(toks(q))];if(!qt.length)return[];
+  const {docs,df,N,avg}=KBX,k1=1.4,b=.72;const nq=norm(q);
+  const res=docs.map(d=>{let s=0;qt.forEach(w=>{const f=d.tf[w];if(!f)return;const idf=Math.log(1+(N-df[w]+.5)/(df[w]+.5));s+=idf*f*(k1+1)/(f+k1*(1-b+b*d.tk.length/avg))});
+    if(s&&d.src==='ficha'&&norm(d.title).split(/\s+/).some(t=>t.length>2&&nq.includes(t)))s*=1.35;return{d,s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
+  const top=res.length?res[0].s:0;const out=[],seen={};
+  for(const x of res){if(x.s<top*0.22)break;const g=x.d.src==='ficha'?x.d.fid:x.d.did;seen[g]=(seen[g]||0)+1;if(seen[g]>3)continue;out.push(x);if(out.length>=k)break}
+  return out;
+}
+function snippet(text,q,len=260){
+  const t=String(text).replace(/\s+/g,' ').trim();const qt=toks(q);const nt=norm(t);
+  let pos=-1;for(const w of qt){const i=nt.indexOf(w);if(i>=0&&(pos<0||i<pos))pos=i}
+  const st=Math.max(0,pos-80);let s=(st?'…':'')+t.slice(st,st+len)+(t.length>st+len?'…':'');return s;
+}
+function hlNode(text,q){
+  const frag=document.createDocumentFragment();const qt=toks(q).filter(w=>w.length>2);
+  if(!qt.length){frag.append(text);return frag}
+  const nt=norm(text);const marks=[];
+  qt.forEach(w=>{let i=0;while((i=nt.indexOf(w,i))>=0){marks.push([i,i+w.length]);i+=w.length}});
+  marks.sort((a,b)=>a[0]-b[0]);let last=0;
+  marks.forEach(([a,b2])=>{if(a<last)return;frag.append(text.slice(last,a));const m=document.createElement('mark');m.textContent=text.slice(a,b2);frag.append(m);last=b2});
+  frag.append(text.slice(last));return frag;
+}
+const fichaById=id=>KB.fichas.find(f=>f.id===id);
+function fichasForCtl(cid){return KB.fichas.filter(f=>(f.controles||[]).includes(cid))}
+function fillNrel(){document.querySelectorAll('[data-nrel]').forEach(box=>{const fs=fichasForCtl(box.dataset.nrel);box.replaceChildren();if(!fs.length)return;const l=document.createElement('span');l.className='muted';l.style.fontSize='13px';l.textContent='Normas relacionadas:';box.appendChild(l);fs.forEach(f=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.ficha=f.id;b.textContent=f.corto;box.appendChild(b)})})}
+function openFicha(id){kbView={type:'ficha',id};if(curView()!=='normativa'){keepScroll=true;location.hash='normativa'}else renderNormativa();setTimeout(()=>$('fichabox').scrollIntoView({behavior:'smooth',block:'start'}),60)}
+function openFrag(did,i){kbView={type:'frag',did,i};renderNormativa();setTimeout(()=>$('fichabox').scrollIntoView({behavior:'smooth',block:'start'}),60)}
+document.addEventListener('click',ev=>{
+  const f=ev.target.closest('[data-ficha]');if(f){ev.preventDefault();openFicha(f.dataset.ficha);return}
+  const g=ev.target.closest('[data-frag]');if(g){const [d,i]=g.dataset.frag.split('|');openFrag(d,+i);return}
+  const c=ev.target.closest('[data-goctl]');if(c){const id=c.dataset.goctl;keepScroll=true;location.hash='evaluar';setTimeout(()=>{const h=$('h-c-'+id);if(h){h.classList.add('on');h.scrollIntoView({behavior:'smooth',block:'center'})}},80)}
+});
+function renderFichaBox(){
+  const box=$('fichabox');box.replaceChildren();
+  if(!kbView){box.hidden=true;return}box.hidden=false;
+  const close=document.createElement('button');close.type='button';close.className='btn alt';close.textContent='Cerrar';close.style.float='right';close.addEventListener('click',()=>{kbView=null;renderFichaBox()});box.appendChild(close);
+  if(kbView.type==='ficha'){
+    const f=fichaById(kbView.id);if(!f){box.hidden=true;return}
+    const h=document.createElement('h2');h.textContent=f.titulo;box.appendChild(h);
+    const t=document.createElement('p');t.className='muted';t.textContent=`${f.tipo} · ${f.categoria}`;box.appendChild(t);
+    const add=(lab,txt)=>{const p=document.createElement('p');const b=document.createElement('b');b.textContent=lab+' ';p.append(b,txt);box.appendChild(p)};
+    add('A quién obliga.',f.obliga);
+    const r=document.createElement('p');r.textContent=f.resumen;box.appendChild(r);
+    const h3=document.createElement('h3');h3.textContent='Lo esencial';box.appendChild(h3);
+    const ul=document.createElement('ul');(f.puntos||[]).forEach(x=>{const li=document.createElement('li');li.textContent=x;ul.appendChild(li)});box.appendChild(ul);
+    const h4=document.createElement('h3');h4.textContent='Controles del Evaluador relacionados';box.appendChild(h4);
+    const ch=document.createElement('div');ch.className='chips';(f.controles||[]).forEach(cid=>{const c=CTL[cid];if(!c)return;const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.goctl=cid;b.textContent=c.t;ch.appendChild(b)});box.appendChild(ch);
+    add('Cómo citarla.',f.citar);
+    const lp=document.createElement('p');const b=document.createElement('b');b.textContent='Texto oficial. ';lp.appendChild(b);
+    if(/^https:\/\//.test(f.url)){const a=document.createElement('a');a.href=f.url;a.textContent=f.url;a.target='_blank';a.rel='noopener';lp.appendChild(a)}
+    if(f.protegido)lp.append(' · Texto protegido por derechos de autor: consulta tu copia o súbela en «Mis documentos».');
+    box.appendChild(lp);
+    const n=document.createElement('p');n.className='note';n.textContent=KB.aviso;box.appendChild(n);
+  }else{
+    const m=myDocs.find(d=>d.id===kbView.did);const c=(myChunks[kbView.did]||[])[kbView.i];
+    const h=document.createElement('h2');h.textContent=m?m.titulo:'Documento';box.appendChild(h);
+    const t=document.createElement('p');t.className='muted';t.textContent=(c&&c.p?'Página '+c.p:'Fragmento '+(kbView.i+1))+(m?' · '+m.categoria:'');box.appendChild(t);
+    const d=document.createElement('div');d.className='frag';d.textContent=c?c.t:'No se encontró el fragmento.';box.appendChild(d);
+    const row=document.createElement('div');row.className='row';row.style.marginTop='10px';
+    [['Anterior',-1],['Siguiente',1]].forEach(([l,dl])=>{const bt=document.createElement('button');bt.type='button';bt.className='btn alt';bt.textContent=l;const ni=kbView.i+dl;bt.disabled=!(myChunks[kbView.did]||[])[ni];bt.addEventListener('click',()=>openFrag(kbView.did,ni));row.appendChild(bt)});
+    box.appendChild(row);
+  }
+}
+function renderNormativa(){
+  const nf=KB.fichas.length,nd=myDocs.length,nfrag=Object.values(myChunks).reduce((s,a)=>s+a.length,0);
+  $('kbstate').textContent=kbLoaded?`${nf} fichas de normativa${nd?` y ${nd} documentos tuyos`:''}. Busca por palabras.`:'No se pudo cargar la biblioteca. Recarga la página.';
+  $('kblist').replaceChildren();
+  KB.cats.forEach(cat=>{const fs=KB.fichas.filter(f=>f.categoria===cat);if(!fs.length)return;const w=document.createElement('div');w.className='cat';const h=document.createElement('h3');h.textContent=cat;w.appendChild(h);const g=document.createElement('div');g.className='fgrid';
+    fs.forEach(f=>{const b=document.createElement('button');b.type='button';b.className='fcard';b.dataset.ficha=f.id;const bb=document.createElement('b');bb.textContent=f.corto;const sm=document.createElement('small');sm.textContent=f.tipo;const tg=document.createElement('span');const inf=f.categoria==='Informes y estrategias de referencia';tg.className='tag '+(f.protegido?'pr':inf?'us':'of');tg.textContent=f.protegido?'Texto protegido':inf?'Fuente pública enlazada':'Texto oficial enlazado';b.append(bb,sm,document.createElement('br'),tg);g.appendChild(b)});
+    w.appendChild(g);$('kblist').appendChild(w)});
+  const sel=$('up-cat');if(!sel.options.length){[...KB.cats,'Mis apuntes'].forEach(c=>{const o=document.createElement('option');o.textContent=c;sel.appendChild(o)});sel.value='Mis apuntes'}
+  const md=$('mydocs');md.replaceChildren();
+  if(!nd){md.innerHTML='<p class="muted">Todavía no has subido documentos.</p>'}
+  else{const t=document.createElement('table');t.className='stack';t.innerHTML='<thead><tr><th>Documento</th><th>Categoría</th><th class="n">Páginas</th><th class="n">Fragmentos</th><th></th></tr></thead>';const tb=document.createElement('tbody');
+    myDocs.slice().sort((a,b)=>a.titulo.localeCompare(b.titulo)).forEach(d=>{const tr=document.createElement('tr');
+      const c1=document.createElement('td');c1.dataset.l='Documento';c1.textContent=d.titulo;const sm=document.createElement('small');sm.className='muted';sm.textContent=' '+(d.nombre||'');c1.append(document.createElement('br'),sm);
+      const c2=document.createElement('td');c2.dataset.l='Categoría';c2.textContent=d.categoria;
+      const c3=document.createElement('td');c3.className='n';c3.dataset.l='Páginas';c3.textContent=d.paginas||'—';
+      const c4=document.createElement('td');c4.className='n';c4.dataset.l='Fragmentos';c4.textContent=d.fragmentos;
+      const c5=document.createElement('td');c5.dataset.l='';const row=document.createElement('div');row.className='row';
+      const ver=document.createElement('button');ver.type='button';ver.className='btn alt';ver.textContent='Leer';ver.dataset.frag=d.id+'|0';
+      const del=document.createElement('button');del.type='button';del.className='btn alt';del.textContent='Quitar';del.addEventListener('click',()=>removeDoc(d.id,del));
+      row.append(ver,del);c5.appendChild(row);tr.append(c1,c2,c3,c4,c5);tb.appendChild(tr)});
+    t.appendChild(tb);md.appendChild(t)}
+  renderFichaBox();
+}
+$('kbf').addEventListener('submit',async ev=>{
+  ev.preventDefault();const q=$('kbq').value.trim();const box=$('kbres');box.replaceChildren();if(!q)return;
+  await ensureChunks();const r=kbSearch(q,10);
+  if(!r.length){box.innerHTML='<p class="muted">No hay resultados. Prueba con otras palabras o con el nombre de la norma.</p>';return}
+  r.forEach(({d})=>{const h=document.createElement('div');h.className='hit';const b=document.createElement('b');b.textContent=d.title;const tg=document.createElement('span');tg.className='tag '+(d.src==='ficha'?'of':'us');tg.style.marginLeft='6px';tg.textContent=d.src==='ficha'?'Ficha':'Tu documento';const sm=document.createElement('small');sm.className='muted';sm.textContent=' · '+d.ref;
+    const p=document.createElement('p');p.appendChild(hlNode(snippet(d.text,q),q));
+    const bt=document.createElement('button');bt.type='button';bt.className='chip';bt.textContent=d.src==='ficha'?'Abrir la ficha':'Leer el fragmento';
+    if(d.src==='ficha')bt.dataset.ficha=d.fid;else bt.dataset.frag=d.did+'|'+d.key.split(':')[2];
+    h.append(b,tg,sm,p,bt);box.appendChild(h)});
+});
+async function loadKB(){
+  try{const r=await fetch('biblioteca.json',{cache:'no-cache'});const d=await r.json();KB={fichas:d.fichas||[],cats:d.categorias||[],aviso:d.aviso||''};kbLoaded=true}
+  catch(e){kbLoaded=false}
+  KBX=null;fillNrel();if(curView()==='normativa')renderNormativa();
+}
+async function loadMyDocsMeta(){
+  if(mode!=='db'){return}
+  try{const s=await withTimeout(DB.collection('biblioteca').get(),10000);myDocs=s.docs.map(d=>d.data()).filter(m=>m&&m.id&&m.titulo)}catch(e){}
+}
+let chunkPromise=null;
+function ensureChunks(){
+  if(kbChunksLoaded||mode!=='db'||!myDocs.length)return Promise.resolve();
+  if(!chunkPromise)chunkPromise=(async()=>{
+    for(const m of myDocs){if(myChunks[m.id])continue;const arr=[];
+      for(let k=0;k<(m.partes||0);k++){try{const s=await DB.doc(`biblioteca/${m.id}/partes/${k}`).get();if(s.exists)arr.push(...(s.data().c||[]))}catch(e){}}
+      myChunks[m.id]=arr}
+    kbChunksLoaded=true;KBX=null;
+  })();
+  return chunkPromise;
+}
+function chunkText(pages){
+  const out=[];const MAX=1100;
+  pages.forEach((txt,pi)=>{const t=txt.replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();if(!t)return;
+    let i=0;while(i<t.length){let end=Math.min(t.length,i+MAX);if(end<t.length){const cut=t.lastIndexOf('. ',end);if(cut>i+500)end=cut+1}
+      out.push({p:pages.length>1?pi+1:0,t:t.slice(i,end).trim()});i=end}});
+  return out.filter(c=>c.t.length>20);
+}
+let pdfjsP=null;
+function loadPdfjs(){if(!pdfjsP)pdfjsP=import('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/6.5.438/pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/6.5.438/pdf.worker.min.mjs';return m});return pdfjsP}
+async function extractPages(file,onProg){
+  if(/\.pdf$/i.test(file.name)||file.type==='application/pdf'){
+    const pdfjs=await loadPdfjs();const doc=await pdfjs.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise;const pages=[];
+    for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i);const tc=await pg.getTextContent();pages.push(tc.items.map(it=>(it.str||'')+(it.hasEOL?'\n':' ')).join(''));if(i%5===0||i===doc.numPages)onProg(`Leyendo página ${i} de ${doc.numPages}…`)}
+    return pages;
+  }
+  return [await file.text()];
+}
+$('up-file').addEventListener('change',()=>{const f=$('up-file').files[0];if(f&&!$('up-title').value.trim())$('up-title').value=f.name.replace(/\.[^.]+$/,'').replace(/[_-]+/g,' ')});
+$('b-up').addEventListener('click',async()=>{
+  const f=$('up-file').files[0];const st=$('upstate');
+  if(!f){st.textContent='Elige primero un archivo.';return}
+  if(f.size>60*1024*1024){st.textContent='El archivo es demasiado grande (máximo 60 MB).';return}
+  const titulo=($('up-title').value.trim()||f.name).slice(0,160);const categoria=$('up-cat').value||'Mis apuntes';
+  const b=$('b-up');b.disabled=true;st.textContent='Leyendo el archivo…';
+  try{
+    const pages=await extractPages(f,m=>st.textContent=m);
+    const chunks=chunkText(pages);const chars=chunks.reduce((s,c)=>s+c.t.length,0);
+    if(chars<200)throw{code:'empty'};
+    const id='doc-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,6);
+    const parts=[];let cur=[],size=0;chunks.forEach(c=>{const l=c.t.length+20;if(size+l>180000&&cur.length){parts.push(cur);cur=[];size=0}cur.push(c);size+=l});if(cur.length)parts.push(cur);
+    const meta={id,titulo,categoria,nombre:f.name,paginas:pages.length>1?pages.length:0,fragmentos:chunks.length,caracteres:chars,partes:parts.length,fecha:new Date().toISOString()};
+    if(mode==='db'){
+      for(let k=0;k<parts.length;k++){st.textContent=`Guardando ${k+1} de ${parts.length}…`;await DB.doc(`biblioteca/${id}/partes/${k}`).set({c:parts[k]})}
+      await DB.doc(`biblioteca/${id}`).set(meta);
+      st.textContent=`«${titulo}» añadido: ${chunks.length} fragmentos${meta.paginas?` de ${meta.paginas} páginas`:''}.`;
+    }else st.textContent=`«${titulo}» añadido solo para esta sesión: sin base de datos no se puede guardar.`;
+    myDocs.push(meta);myChunks[id]=chunks;KBX=null;$('up-file').value='';$('up-title').value='';renderNormativa();
+  }catch(e){
+    st.textContent=e&&e.code==='empty'?'No se pudo extraer texto: el PDF parece escaneado (una imagen). Usa un PDF con texto seleccionable.':e&&e.code==='quota_exceeded'?'No queda espacio en la base de datos: quita algún documento.':'No se pudo leer el archivo'+(e&&e.message?': '+e.message:'.');
+  }
+  b.disabled=false;
+});
+async function removeDoc(id,btn){
+  if(!askTwice('deldoc'+id,'')){btn.textContent='¿Seguro?';$('upstate').textContent='Pulsa otra vez «¿Seguro?» para quitar el documento de la biblioteca.';return}
+  const m=myDocs.find(d=>d.id===id);
+  try{if(mode==='db'){for(let k=0;k<((m&&m.partes)||0);k++)await DB.doc(`biblioteca/${id}/partes/${k}`).delete();await DB.doc(`biblioteca/${id}`).delete()}
+    myDocs=myDocs.filter(d=>d.id!==id);delete myChunks[id];KBX=null;if(kbView&&kbView.did===id)kbView=null;$('upstate').textContent='Documento quitado.';renderNormativa()}
+  catch(e){$('upstate').textContent='No se pudo quitar. Inténtalo de nuevo.'}
+}
+/* herramienta para la IA */
+let toolLog=[];
+const KB_TOOL={name:'buscar_normativa',description:'Busca en la biblioteca de normativa del usuario (fichas de síntesis de normas ISO, leyes españolas y de la UE, estándares del sector e informes, y documentos que el usuario ha subido). Devuelve los fragmentos más relevantes con su fuente. Úsala para fundamentar recomendaciones y citar la norma aplicable.',inputSchema:{type:'object',properties:{consulta:{type:'string',description:'Palabras clave o pregunta, en español'}},required:['consulta']},
+  execute:async({consulta})=>{await ensureChunks();const r=kbSearch(String(consulta||''),6);toolLog.push(...r.map(x=>x.d));
+    return {resultados:r.map(({d})=>({fuente:d.src==='ficha'?(fichaById(d.fid)||{}).titulo:d.title,tipo:d.src==='ficha'?'ficha de síntesis':'documento del usuario',referencia:d.ref,como_citar:d.src==='ficha'?(fichaById(d.fid)||{}).citar:d.title+(d.ref?', '+d.ref:''),texto:d.text.slice(0,1100)}))}}};
+async function sampleKB(input,opts){
+  try{return await S(input,{...opts,tools:[KB_TOOL]})}
+  catch(e){if(e&&(e.code==='not_granted'||e.code==='rate_limited'))throw e;return await S(input,opts)}
+}
+function normContext(ids){
+  const fs=[...new Set(ids.flatMap(c=>fichasForCtl(c).map(f=>f.id)))].map(fichaById).filter(Boolean).slice(0,8);
+  if(!fs.length)return'';
+  return '\n\nNORMATIVA RELACIONADA CON LAS MEDIDAS PRIORITARIAS (fichas de la biblioteca):\n'+fs.map(f=>`- ${f.titulo}. Cómo citar: ${f.citar}. Clave: ${(f.puntos||[]).slice(0,2).join(' ')}`).join('\n');
+}
+function renderSources(box,list){
+  box.replaceChildren();const seen=new Set();const uniq=list.filter(d=>{const k=d.src==='ficha'?d.fid:d.did+d.ref;if(seen.has(k))return false;seen.add(k);return true}).slice(0,10);
+  if(!uniq.length)return;const l=document.createElement('p');l.className='muted';l.style.fontSize='13px';l.style.margin='10px 0 0';l.textContent='Fuentes consultadas en la biblioteca:';box.appendChild(l);
+  const ch=document.createElement('div');ch.className='chips';uniq.forEach(d=>{const b=document.createElement('button');b.type='button';b.className='chip';if(d.src==='ficha'){b.dataset.ficha=d.fid;b.textContent=d.title}else{b.dataset.frag=d.did+'|'+d.key.split(':')[2];b.textContent=d.title+' · '+d.ref}ch.appendChild(b)});box.appendChild(ch);
+}
+$('kbaf').addEventListener('submit',async ev=>{
+  ev.preventDefault();const q=$('kbaq').value.trim();if(!q)return;
+  if(!S){$('kbmsg').textContent='La IA no está disponible en esta vista. Puedes usar el buscador.';return}
+  if(busy)return;setBusy(true);$('kbmsg').textContent='';const out=$('kbans');out.textContent='Buscando en la biblioteca…';$('kbsrc').replaceChildren();
+  await ensureChunks();const pre=kbSearch(q,6);toolLog=pre.map(x=>x.d);
+  const ctx=pre.map(({d},i)=>`[${i+1}] ${d.src==='ficha'?(fichaById(d.fid)||{}).titulo:d.title} (${d.ref}). Cómo citar: ${d.src==='ficha'?(fichaById(d.fid)||{}).citar:d.title+', '+d.ref}\n${d.text.slice(0,1100)}`).join('\n\n');
+  const prompt=`${SYS}\n\nResponde a la pregunta del usuario usando la biblioteca de normativa. Abajo tienes los fragmentos más relevantes; si necesitas más, usa la herramienta buscar_normativa. Cita cada afirmación normativa entre corchetes con la fuente. Si las fichas son resúmenes, recuérdale que compruebe el texto oficial antes de citarlo en el TFM. Máximo 350 palabras.\n\nFRAGMENTOS\n${ctx||'(no se encontraron fragmentos)'}\n\nPREGUNTA: ${q}`;
+  try{const r=await sampleKB(prompt,{cache:false,modelTier:'default',onText:({text})=>md(out,text)});md(out,r.text);renderSources($('kbsrc'),toolLog)}
+  catch(e){out.textContent='';$('kbmsg').textContent=aiErr(e)}
+  setBusy(false);
+});
+
+/* ---------- informe de consultoría ---------- */
+function qaCheck(e=cur){
+  const out=[];const E=(t)=>out.push(['e',t]),W=(t)=>out.push(['w',t]);
+  const en=e.enc||{};
+  if(!en.cliente)E('Falta el cliente en el paso 0.');
+  if(!en.consultor)E('Falta el consultor responsable en el paso 0.');
+  if(!en.alcance||en.alcance.length<40)E('Describe el alcance en el paso 0: qué se ha evaluado y qué no.');
+  if(!en.metodos.length)E('Indica cómo has obtenido la información (visita, entrevistas, documentos…).');
+  if(!en.limitaciones)W('No has indicado limitaciones. Todo trabajo las tiene; declararlas te protege.');
+  if(!e.op||!e.ruta)E('Faltan el operador o la ruta en el paso 1.');
+  const ids=Object.keys(CTL);
+  const siSin=ids.filter(k=>e.ctl[k]==='si'&&(!e.ev[k]||!e.ev[k].t||e.ev[k].t==='decl'));
+  const gapSin=ids.filter(k=>(e.ctl[k]==='no'||e.ctl[k]==='parcial')&&!(e.ev[k]&&e.ev[k].n));
+  if(siSin.length)W(`${siSin.length} controles en «Sí» sin evidencia verificada. En el informe aparecerán como «declarado, no verificado».`);
+  if(gapSin.length)W(`${gapSin.length} hallazgos («No» o «Parcial») sin observación. Un hallazgo sin evidencia es fácil de discutir por el cliente.`);
+  const top=gapsOf(e).slice(0,5);const sinPlan=top.filter(x=>!(e.plan[x.id]&&e.plan[x.id].resp));
+  if(sinPlan.length)W(`${sinPlan.length} de las 5 medidas prioritarias no tienen responsable en el plan de acción.`);
+  if(!e.notas||!/fuente|gi-toc|europol|euda|oma|índice|informe/i.test(e.notas))W('Anota en «Notas» la fuente con la que has valorado el riesgo del puerto de origen.');
+  const r=e.ai&&e.ai.rep;if(r&&r.R!==calc(e).R)W('El texto del informe se redactó con otros datos: vuelve a redactarlo.');
+  const hoy=today();
+  if(en.visita&&e.fecha&&en.visita>e.fecha)E(`La fecha del trabajo de campo (${fmtDate(en.visita)}) es posterior a la fecha del informe (${fmtDate(e.fecha)}). Corrige una de las dos.`);
+  if(en.visita&&en.visita>hoy)E(`La fecha del trabajo de campo (${fmtDate(en.visita)}) está en el futuro.`);
+  if(e.fecha&&e.fecha>hoy)W(`La fecha del informe (${fmtDate(e.fecha)}) está en el futuro.`);
+  if(window.RutasLink&&RutasLink.check)RutasLink.check(e).forEach(x=>out.push(x));
+  const cons=(en.consultor||'').trim().toLowerCase();if(cons){const nc=Object.values(e.plan||{}).filter(p=>(p.resp||'').trim().toLowerCase()===cons).length;if(nc)W(`Figuras como responsable de ${nc===1?'una medida':nc+' medidas'}. Quien implanta cada medida debe ser alguien del cliente; tú acompañas y verificas.`)}
+  const au=TXTK.filter(k=>txtSrc(e,k)==='auto');if(au.length)W(`${au.length===4?'Los cuatro apartados narrativos usan':au.length===1?'Un apartado usa':au.length+' apartados usan'} el texto automático (${au.map(k=>TXTN[k]).join(', ')}). Revísalos y complétalos en «Textos del informe».`);
+  return out.sort((a,b)=>(a[0]==='e'?0:1)-(b[0]==='e'?0:1));
+}
+function renderQA(){
+  const q=qaCheck();const ul=$('qa');ul.replaceChildren();
+  if(!q.length){const li=document.createElement('li');li.className='o';li.textContent='Todo correcto: la evaluación está lista para emitir el informe.';ul.appendChild(li)}
+  q.forEach(([t,m])=>{const li=document.createElement('li');li.className=t;li.textContent=(t==='e'?'Falta: ':'Revisa: ')+m;ul.appendChild(li)});
+  const r=cur.ai&&cur.ai.rep;$('repprog').textContent=r?`Texto redactado el ${new Date(r.at).toLocaleString('es-ES')} con riesgo ${r.R}.`:'';
+}
+function horizon(e,x,i){const pl=(e.plan[x.id]||{}).plazo;if(pl==='Inmediato')return 0;if(pl==='3 meses')return 1;if(pl==='6 meses'||pl==='12 meses')return 2;return i<3?0:i<7?1:2}
+const HZ=['0–30 días','30–90 días','90–365 días'];
+function mdHtml(t){
+  if(!t)return '<p class="m">Sin redactar.</p>';
+  let h='',list=null;const cl=s=>esc(s.replace(/\*\*/g,'').replace(/^#+\s*/,''));
+  String(t).split('\n').forEach(raw=>{const l=raw.trim();if(!l){if(list){h+=`</${list}>`;list=null}return}
+    if(/^#{1,4}\s/.test(l)){if(list){h+=`</${list}>`;list=null}h+=`<h3>${cl(l)}</h3>`;return}
+    const m=l.match(/^([-*•]|\d+[.)])\s+(.*)$/);
+    if(m){const tg=/\d/.test(m[1])?'ol':'ul';if(list!==tg){if(list)h+=`</${list}>`;h+=`<${tg}>`;list=tg}h+=`<li>${cl(m[2])}</li>`;return}
+    if(list){h+=`</${list}>`;list=null}h+=`<p>${cl(l)}</p>`});
+  if(list)h+=`</${list}>`;return h;
+}
+function heatSvg(SC,key){
+  const W=440,H=330,x0=52,y0=14,cw=(W-x0-10)/5,ch=(H-y0-40)/5;let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:520px" role="img" aria-label="Matriz de probabilidad e impacto">`;
+  const col=['#2f7d55','#b07900','#d0601a','#b52f27'];
+  for(let l=1;l<=5;l++)for(let i=1;i<=5;i++){const lv=SLEV(l*i);s+=`<rect x="${x0+(i-1)*cw}" y="${y0+(5-l)*ch}" width="${cw-2}" height="${ch-2}" rx="3" fill="${col[lv]}" opacity=".22"/>`}
+  const cell={};SC.forEach(x=>{const L=key==='r'?x.Lr:x.Li;const k=L+'-'+x.I;(cell[k]=cell[k]||[]).push(x.id)});
+  Object.entries(cell).forEach(([k,ids])=>{const [L,I]=k.split('-').map(Number);const n=ids.length,per=n>4?3:n>1?2:1,rows=Math.ceil(n/per),rr=n>4?8.5:n>1?10:12,sp=rr*2+3,fs=n>4?8.5:10;
+    ids.forEach((id,j)=>{const row=Math.floor(j/per),inRow=Math.min(per,n-row*per),col=j%per;const cx=x0+(I-1)*cw+(cw-2)/2+(col-(inRow-1)/2)*sp,cy=y0+(5-L)*ch+(ch-2)/2+(row-(rows-1)/2)*sp;s+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${rr}" fill="#0e3b4a"/><text x="${cx.toFixed(1)}" y="${(cy+fs*0.36).toFixed(1)}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="#fff">${id}</text>`})});
+  for(let i=1;i<=5;i++){s+=`<text x="${x0+(i-1)*cw+cw/2}" y="${H-24}" text-anchor="middle" font-size="11" fill="#444">${i}</text><text x="${x0-10}" y="${y0+(5-i)*ch+ch/2+4}" text-anchor="end" font-size="11" fill="#444">${i}</text>`}
+  s+=`<text x="${x0+(W-x0)/2}" y="${H-6}" text-anchor="middle" font-size="12" fill="#222">Impacto</text><text x="12" y="${y0+(H-y0-40)/2}" font-size="12" fill="#222" transform="rotate(-90 12 ${y0+(H-y0-40)/2})" text-anchor="middle">Probabilidad</text></svg>`;
+  return s;
+}
+/* ---------- textos automáticos, costes y responsables orientativos ---------- */
+const CTLX={kyc:['Bajo','Bajo','Comercial y reservas'],oea:['Medio','Medio','Compras y comercial'],p7:['Bajo','Bajo','Operaciones en origen (agente)'],llen:['Medio','Medio','Operaciones en origen (agente)'],prec:['Bajo','Bajo','Operaciones en origen'],scan:['Alto','Medio','Operaciones en origen, con la terminal y la aduana'],foto:['Bajo','Bajo','Operaciones en origen'],
+ ptrans:['Bajo','Bajo','Operaciones (transbordos)'],gps:['Medio','Medio','Operaciones y sistemas'],desv:['Medio','Medio','Centro de control de operaciones'],casco:['Alto','Medio','Flota (capitán y oficial de protección del buque)'],
+ lib:['Medio','Medio','Sistemas, con la terminal'],acc:['Medio','Medio','Seguridad de instalaciones'],transp:['Bajo','Bajo','Operaciones en destino'],vac:['Medio','Medio','Operaciones en destino, con la terminal'],aviso:['Bajo','Bajo','Responsable de seguridad'],
+ ver:['Medio','Medio','Recursos humanos'],min:['Medio','Medio','Sistemas'],log:['Medio','Medio','Sistemas'],rot:['Medio','Alto','Dirección de operaciones y recursos humanos'],den:['Bajo','Bajo','Cumplimiento normativo'],form:['Bajo','Bajo','Recursos humanos y responsable de seguridad'],intim:['Bajo','Medio','Recursos humanos y responsable de seguridad'],
+ resp:['Bajo','Bajo','Dirección general'],ar:['Bajo','Medio','Responsable de seguridad'],hall:['Bajo','Bajo','Responsable de seguridad'],coord:['Bajo','Bajo','Responsable de seguridad'],aud:['Medio','Medio','Auditoría interna o auditor externo'],iso:['Alto','Alto','Dirección general y responsable de seguridad'],kpi:['Bajo','Bajo','Dirección general']};
+const CTLE={kyc:[1000,3000,0],oea:[2000,8000,0],p7:[500,1500,0],llen:[6000,20000,1],prec:[1000,5000,1],scan:[30000,100000,1],foto:[500,2000,0],ptrans:[500,1500,0],gps:[5000,25000,1],desv:[5000,20000,0],casco:[30000,80000,1],lib:[10000,30000,0],acc:[10000,30000,0],transp:[1000,3000,0],vac:[5000,15000,1],aviso:[500,1500,0],ver:[3000,10000,1],min:[5000,20000,0],log:[5000,20000,0],rot:[5000,15000,0],den:[1000,3000,0],form:[1500,4000,1],intim:[1000,3000,0],resp:[1000,3000,0],ar:[1500,5000,1],hall:[500,2000,0],coord:[0,1000,0],aud:[3000,8000,1],iso:[30000,60000,0],kpi:[500,2000,0]};
+const fmtE=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+function rangoE(id){const c=CTLE[id];return c?`${fmtE(c[0])}–${fmtE(c[1])} €${c[2]?' al año':''}`:'—'}
+function presupuesto(ids){const a=[0,0],b=[0,0];ids.forEach(id=>{const c=CTLE[id];if(!c)return;const t=c[2]?b:a;t[0]+=c[0];t[1]+=c[1]});return{ini:a,anual:b}}
+function presTxt(p){const q=[];if(p.ini[1])q.push(`una inversión inicial de ${fmtE(p.ini[0])} a ${fmtE(p.ini[1])} €`);if(p.anual[1])q.push(`un coste recurrente de ${fmtE(p.anual[0])} a ${fmtE(p.anual[1])} € al año`);return lst(q)||'sin coste significativo'}
+function budgetBox(e,g){const hs=[0,1,2].map(h=>({h,ids:g.filter((x,i)=>horizon(e,x,i)===h).map(x=>x.id)})).filter(o=>o.ids.length);
+  return `<div class="box"><b>Presupuesto orientativo de la hoja de ruta</b><ul>${hs.map(o=>`<li>Horizonte ${HZ[o.h]} (${o.ids.length} ${o.ids.length===1?'medida':'medidas'}): ${presTxt(presupuesto(o.ids))}.</li>`).join('')}<li><b>Total: ${presTxt(presupuesto(g.map(x=>x.id)))}.</b></li></ul><p class="m" style="margin:0">${COSTE_DEF}</p></div>`}
+const COSTE_DEF='Horquillas orientativas para un operador mediano, con proveedores externos y equipos; no incluyen el tiempo del personal propio. Sirven para priorizar y preparar el presupuesto: confírmalas con ofertas de proveedores antes de comprometerlas.';
+const TXTK=['resumen','contexto','escenarios','conclusiones'],TXTN={resumen:'resumen ejecutivo',contexto:'contexto de la amenaza',escenarios:'interpretación de los escenarios',conclusiones:'conclusiones'};
+const SLN=['bajo','moderado','alto','crítico'],ART={origen:'el',carga:'el',transb:'los',cliente:'la',destino:'el'};
+const n1=x=>(Math.round(x*10)/10).toLocaleString('es-ES'),n2=x=>(Math.round(x*100)/100).toLocaleString('es-ES');
+const lst=a=>a.length<2?(a[0]||''):a.slice(0,-1).join(', ')+' y '+a.at(-1);
+const lcf=s=>s?s.charAt(0).toLowerCase()+s.slice(1):s;
+function respOf(e,id){const p=(e.plan||{})[id]||{};return p.resp?{t:p.resp,sug:false}:{t:(CTLX[id]||[,,'Por designar'])[2],sug:true}}
+function costeOf(e,id){const p=(e.plan||{})[id]||{};return{t:rangoE(id)+(p.coste?' · '+p.coste:''),sug:true}}
+function autoTxt(e,k){
+  const r=calc(e),SC=scenarios(e),g=gapsOf(e),lv=LEV[r.lv][0].toLowerCase(),f=e.fac||{};
+  const top5=g.slice(0,5),after5=top5.length?Math.round(top5.at(-1).after):r.R,afterAll=g.length?Math.round(g.at(-1).after):r.R;
+  const byRR=[...SC].sort((a,b)=>b.rr-a.rr||b.ri-a.ri),byRI=[...SC].sort((a,b)=>b.ri-a.ri);
+  const o=id=>optOf(FACT.find(x=>x.id===id),f[id]);
+  const alerts=ALERTS.filter(a=>(e.alerts||[]).includes(a[0])).map(a=>lcf(a[1]));
+  const envio=e.ref?`el envío «${e.ref}»`:'el envío evaluado';
+  const rx=window.RutasLink&&RutasLink.scoreFor?RutasLink.scoreFor(e):null;
+  if(k==='resumen'){
+    const facs=FACT.map(x=>({x,o:optOf(x,f[x.id])})).filter(y=>y.o[1]>0).sort((a,b)=>b.o[1]-a.o[1]).slice(0,2);
+    const weak=r.layers.filter(x=>x.n).sort((a,b)=>a.cov-b.cov).slice(0,2);
+    const keyMiss=g.filter(x=>x.c.key).slice(0,3).map(x=>lcf(x.c.t));
+    const p=[`El riesgo residual de que ${envio}${e.ruta?` (${e.ruta})`:''} sea utilizado por organizaciones criminales para el tráfico de drogas es de ${r.R} sobre 100, nivel ${lv}. La amenaza es de ${r.A} sobre 100, sobre todo por ${lst([...facs.map(y=>ART[y.x.id]+' '+lcf(y.x.label)+' ('+lcf(y.o[0])+')'),...(alerts.length?[(alerts.length===1?'una señal':alerts.length+' señales')+' de alerta en la reserva']:[])])}. Los controles del operador cubren el ${Math.round(r.cov*100)} % de lo necesario.`];
+    p.push(`Las capas más débiles son ${lst(weak.map(x=>lcf(x.L.name)+' ('+Math.round(x.cov*100)+' %)'))}. Los escenarios más graves con los controles actuales son ${lst(byRR.slice(0,2).map(x=>`${x.id}, ${lcf(x.n)} (${x.rr} sobre 25, nivel ${SLN[SLEV(x.rr)]})`))}.${keyMiss.length?` Faltan o están incompletos controles clave como ${lst(keyMiss)}.`:''}`);
+    let p3=g.length?`La dirección debe designar un responsable y un presupuesto para cada una de las medidas prioritarias que siguen y decidir ${r.lv>=2?'en qué condiciones acepta nuevos envíos de este perfil mientras se implantan':'el calendario de implantación'}.`:'El operador aplica todos los controles evaluados. La prioridad es mantenerlos, verificarlos con evidencias y auditarlos cada año.';
+    if(rx){const otros=rx.altos.filter(z=>z!=='crimen').map(z=>({geo:'geopolítico',pira:'de piratería',seguro:'de seguro',oper:'operativo'})[z]);p3+=` La ruta marítima («${rx.ruta.nombre}») tiene un riesgo de ${n1(rx.score)} sobre 5, nivel ${RutasCore.NIVEL[rx.nivel].toLowerCase()}${otros.length?`, con riesgo alto ${lst(otros)}`:''}.`}
+    p.push(p3);return p.join('\n\n');
+  }
+  if(k==='contexto'){
+    const tr=+(f.transb||0);
+    const p=[`El envío sale de ${e.puerto||'el puerto de origen'}, cuyo riesgo de penetración del crimen organizado se ha valorado como ${lcf(o('origen')[0])}, y llega a un puerto ${o('destino')[1]>=8?'prioritario para las redes de narcotráfico':'secundario para las redes de narcotráfico'}. La carga (${lcf(o('carga')[0])}) ${o('carga')[1]>=15?'es de las preferidas por las redes: perecedera, de gran volumen y con menos inspecciones para no retrasarla, lo que permite esconder la droga dentro del producto':'tiene para las redes un atractivo menor que la fruta o el pescado refrigerados'}. ${tr===1?'La ruta incluye un transbordo, una oportunidad más para abrir el contenedor.':tr?'La ruta incluye dos o más transbordos: cada uno es una oportunidad más para abrir el contenedor.':'La ruta es directa, sin transbordos.'}`];
+    p.push(`${alerts.length?`En la reserva se han detectado ${alerts.length===1?'una señal':alerts.length+' señales'} de alerta: ${lst(alerts)}. Son indicios habituales de empresas pantalla y de envíos preparados para el narcotráfico.`:'No se han detectado señales de alerta en la reserva.'} ${['Es un cliente nuevo, con menos de 6 meses de relación con el operador.','El cliente tiene entre 6 meses y 2 años de relación con el operador.','El cliente tiene más de 2 años de historial limpio con el operador.'][+(f.cliente||0)]||''}`);
+    p.push(`Con este perfil, los métodos que las redes tienen más a mano, según su riesgo inherente, son ${lst(byRI.slice(0,3).map(x=>`${lcf(x.n)} (${x.id}, ${x.ri} sobre 25)`))}.${rx?' La situación de los puntos de paso de la ruta y los incidentes recientes, con sus fuentes, se detallan a continuación.':''}`);
+    return p.join('\n\n');
+  }
+  if(k==='escenarios'){
+    const ca=SC.filter(x=>SLEV(x.rr)>=2),w=byRR[0];
+    const best=[...SC].sort((a,b)=>(b.ri-b.rr)-(a.ri-a.rr))[0];
+    const p=[`De los ${SC.length} escenarios analizados, ${ca.length===0?'ninguno queda':ca.length===1?'uno queda':ca.length+' quedan'} en nivel alto o crítico con los controles actuales${ca.length?': '+lst(ca.map(x=>`${x.id} (${x.rr})`)):''}.`];
+    if(w)p.push(`El más grave es ${w.id}, ${lcf(w.n)}, con ${w.rr} sobre 25. ${w.miss.length?`Le faltan ${w.miss.length} de sus ${w.c.length} controles, entre ellos ${lst(w.miss.slice(0,3).map(c=>lcf(CTL[c].t)))}.`:'Tiene todos sus controles aplicados.'}${w.rr===w.ri?' Los controles actuales apenas lo reducen.':''}`);
+    if(best&&best.ri>best.rr)p.push(`Donde más protegen los controles actuales es en ${best.id}, ${lcf(best.n)}, que baja de ${best.ri} a ${best.rr}. Las matrices comparan la situación sin controles (izquierda) y con los actuales (derecha): los escenarios en las casillas rojas y naranjas son los que deben tratarse primero, y las medidas de la sección 6 están ordenadas para reducirlos.`);
+    return p.join('\n\n');
+  }
+  if(k==='conclusiones'){
+    const h0=g.filter((x,i)=>horizon(e,x,i)===0).map(x=>lcf(x.c.t));
+    const siNV=Object.keys(CTL).filter(c=>e.ctl[c]==='si'&&!(e.ev[c]&&e.ev[c].t&&e.ev[c].t!=='decl'));
+    const p=[[`El riesgo es bajo y aceptable para el operador: la prioridad es mantener los controles y comprobarlos con evidencias.`,`El riesgo es moderado y tolerable para el operador, siempre que las medidas inmediatas se apliquen en el plazo previsto.`,`Con un riesgo residual de ${r.R} sobre 100, nivel alto, el riesgo no es aceptable con los controles actuales para envíos de este perfil.`,`Con un riesgo residual de ${r.R} sobre 100, nivel crítico, no es aceptable seguir aceptando envíos de este perfil con los controles actuales.`][r.lv]];
+    if(h0.length)p.push(r.lv>=2?`Se recomienda aceptar nuevos envíos de este tipo solo si, mientras tanto, se aplican como mínimo estas medidas: ${lst(h0)}.`:`Se recomienda aplicar en los próximos 30 días: ${lst(h0)}.`);
+    p.push(`${g.length?`Con las cinco medidas prioritarias, el riesgo bajaría a ${after5}. `:''}Se recomienda repetir la evaluación cuando estén implantadas y, en todo caso, en un plazo máximo de 6 meses o ante un cambio de cliente, de ruta o un incidente.${siNV.length?` Antes, conviene verificar en una visita ${siNV.length===1?'el control':'los '+siNV.length+' controles'} que el operador declara aplicar sin prueba.`:''}`);
+    return p.join('\n\n');
+  }
+  return '';
+}
+function txtSrc(e,k){if(((e.enc||{})['txt_'+k]||'').trim())return 'manual';if(((e.ai&&e.ai.rep)||{})[k])return 'ia';return 'auto'}
+function txtHtml(e,k){const s=txtSrc(e,k);return mdHtml(s==='manual'?e.enc['txt_'+k]:s==='ia'?e.ai.rep[k]:autoTxt(e,k))}
+function calcTrace(e){
+  const r=calc(e),g=gapsOf(e),fac=e.fac||{},ws=r.layers.filter(x=>x.n).reduce((s,x)=>s+P.w[x.L.id],0);
+  const sum=g.reduce((s,x)=>s+x.d,0),fin=g.length?g.at(-1).after:r.raw;
+  return `<h2>Cálculo de esta evaluación</h2><table><tr><th>Paso</th><th>Operación</th><th>Resultado</th></tr>
+<tr><td>Amenaza</td><td>${FACT.map(f=>optOf(f,fac[f.id])[1]).join(' + ')} (factores) + ${(e.alerts||[]).length} × ${ALERT_PTS} (señales de alerta), máximo 100</td><td>${r.A}</td></tr>
+<tr><td>Cobertura</td><td>(${r.layers.filter(x=>x.n).map(x=>`${P.w[x.L.id]} × ${n2(x.cov)}`).join(' + ')}) ÷ ${ws}</td><td>${n2(r.cov)} (${Math.round(r.cov*100)} %)</td></tr>
+<tr><td>Vulnerabilidad</td><td>100 × (1 − ${n2(P.eff)} × ${n2(r.cov)})</td><td>${n1(r.V)}</td></tr>
+<tr><td>Riesgo residual</td><td>${r.A} × ${n1(r.V)} ÷ 100 × ${n2(r.I)}</td><td>${n1(r.raw)} → <b>${r.R}</b></td></tr></table>
+<p>La cobertura de cada capa es la media de sus controles aplicables (Sí = 1, Parcial = ${n2(P.partial)}, No = 0), como figura en la tabla «Cobertura por capa» de la sección 4.</p>
+<p><b>Por qué el efecto de las medidas no se cuenta dos veces.</b> La columna «Reducción» de la sección 6 mide cada medida por separado, aplicándola sola sobre la situación actual, para ordenarlas por eficacia: esas cifras no se suman. La columna «Riesgo tras aplicarla» vuelve a calcular el modelo completo con esa medida y todas las anteriores ya aplicadas. Así, cada control cuenta una sola vez en la cobertura de su capa y la cobertura nunca supera el 100 %. Por eso la suma de las reducciones individuales (${n1(sum)} puntos) es mayor que la bajada real, de ${r.R} a ${Math.round(fin)}. Un mismo control puede proteger frente a varios escenarios (por ejemplo, la verificación de antecedentes del personal en S1 y S6), pero en el riesgo global solo cuenta una vez.</p>`;
+}
+$('b-autotxt').addEventListener('click',()=>{let n=0;TXTK.forEach(k=>{if(!((cur.enc['txt_'+k]||'').trim())){const s=txtSrc(cur,k)==='ia'?cur.ai.rep[k]:autoTxt(cur,k);cur.enc['txt_'+k]=s;n++}});document.querySelectorAll('#txtcard [data-e]').forEach(el=>{el.value=cur.enc[el.dataset.e]??''});$('autotxtmsg').textContent=n?`Propuestos ${n} textos. Revísalos y corrígelos: son tuyos.`:'Los cuatro textos ya tienen contenido.';if(n){markDirty();renderAll()}});
+$('txtcard').addEventListener('input',onForm);
+function consultReport(e){
+  const r=calc(e),SC=scenarios(e),g=gapsOf(e),en=e.enc,ai=(e.ai&&e.ai.rep)||{};
+  const lvName=LEV[r.lv][0];const col=['#2f7d55','#b07900','#d0601a','#b52f27'];
+  const fecha=fmtDate(e.fecha)||fmtDate(today());const refI=`ERP-${(e.fecha||today()).replace(/-/g,'')}-${e.id.slice(-4).toUpperCase()}`;
+  const pill=(t,lv)=>`<span class="pill" style="background:${col[lv]}">${esc(t)}</span>`;
+  const evTxt=k=>{const v=e.ev[k]||{};return `${v.t?esc(EVL[v.t]):'<span class="m">Sin evidencia</span>'}${v.n?`<br><span class="m">${esc(v.n)}</span>`:''}`};
+  const siV=Object.keys(CTL).filter(k=>e.ctl[k]==='si'&&e.ev[k]&&e.ev[k].t&&e.ev[k].t!=='decl');
+  const siNV=Object.keys(CTL).filter(k=>e.ctl[k]==='si'&&!(e.ev[k]&&e.ev[k].t&&e.ev[k].t!=='decl'));
+  const top5=g.slice(0,5);
+  const scSorted=[...SC].sort((a,b)=>b.rr-a.rr);
+  const met=en.metodos.map(m=>(METODOS.find(x=>x[0]===m)||[0,m])[1]).join(', ')||'No indicado';
+  const fs=[...new Set(g.slice(0,12).flatMap(x=>fichasForCtl(x.id).map(f=>f.id)))].map(fichaById).filter(Boolean);
+  const sec=(n,t)=>`<h1 class="sec"><span>${n}</span> ${esc(t)}</h1>`;
+  const css=`@page{size:A4;margin:20mm 17mm 22mm;@bottom-left{content:"${(en.clasif||'').replace(/["\\]/g,'')} · ${refI}";font:8pt Arial,sans-serif;color:#7a8a90}@bottom-right{content:"Página " counter(page) " de " counter(pages);font:8pt Arial,sans-serif;color:#7a8a90}}
+@page:first{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}body{font:10.5pt/1.5 "Segoe UI",Calibri,Arial,sans-serif;color:#1b2a30;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.wrap{max-width:820px;margin:0 auto;padding:28px 24px}@media print{.wrap{padding:0;max-width:none}}
+.cover{min-height:92vh;display:flex;flex-direction:column;justify-content:space-between;border-left:14px solid #0e3b4a;padding:40px 0 30px 34px;page-break-after:always}
+.cover .k{color:#0e3b4a;font-weight:700;letter-spacing:.06em;font-size:10pt}.cover h1{font-size:28pt;line-height:1.1;margin:14px 0 8px;color:#0e3b4a}.cover h2{font-weight:400;font-size:14pt;margin:0 0 30px;color:#33474f}
+.cover table td{border:0;padding:3px 14px 3px 0;font-size:10.5pt}.cover .cls{display:inline-block;border:2px solid #b52f27;color:#b52f27;font-weight:700;padding:4px 12px;letter-spacing:.08em}
+.score{display:flex;gap:18px;align-items:center;margin:16px 0}.score b{font-size:40pt;line-height:1;color:#0e3b4a}
+h1.sec{font-size:17pt;color:#0e3b4a;border-bottom:3px solid #ffc400;padding-bottom:5px;margin:0 0 12px;page-break-before:always}h1.sec span{color:#b07900}
+h2{font-size:12.5pt;color:#0e3b4a;margin:18px 0 6px}h3{font-size:11pt;margin:14px 0 4px;color:#0e3b4a}
+p{margin:6px 0}ul,ol{margin:4px 0 8px;padding-left:20px}li{margin:2px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.5pt;page-break-inside:auto}tr{page-break-inside:avoid}
+th{background:#0e3b4a;color:#fff;text-align:left;padding:6px 7px;font-weight:600}td{border-bottom:1px solid #d5dde0;padding:6px 7px;vertical-align:top}
+.m{color:#5a6b72}.pill{display:inline-block;color:#fff;border-radius:999px;padding:1px 9px;font-size:9pt;font-weight:700;white-space:nowrap}
+.box{background:#f3f6f7;border-left:4px solid #0e3b4a;padding:10px 14px;margin:10px 0}.warn{background:#fff6dc;border-left:4px solid #ffc400;padding:10px 14px;margin:10px 0}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0}.kp div{background:#f3f6f7;padding:10px;border-radius:6px}.kp small{display:block;color:#5a6b72;font-size:8.5pt}.kp b{font-size:16pt;color:#0e3b4a}
+.toc li{margin:3px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+h2,h3{page-break-after:avoid}`;
+  const H=[];
+  H.push(`<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(refI)} · Evaluación de riesgos · ${esc(en.cliente||e.op)}</title><style>${css}</style></head><body><div class="wrap">`);
+  // Portada
+  H.push(`<section class="cover"><div><div class="k">INFORME DE CONSULTORÍA · SEGURIDAD DE LA CADENA DE SUMINISTRO</div><h1>Evaluación de riesgos de seguridad del envío y del operador</h1><h2>${esc(e.ruta||'')}${e.ref?' · '+esc(e.ref):''}</h2>
+<table><tr><td class="m">Cliente</td><td><b>${esc(en.cliente||e.op)}</b>${en.sector?' · '+esc(en.sector):''}</td></tr><tr><td class="m">Operador evaluado</td><td>${esc(e.op)} (${esc(e.tipo)})</td></tr><tr><td class="m">Consultor</td><td>${esc(en.consultor||'—')}</td></tr><tr><td class="m">Fecha del informe</td><td>${esc(fecha)}</td></tr><tr><td class="m">Referencia</td><td>${esc(refI)} · versión ${esc(en.version)}</td></tr></table></div>
+<div><div class="score"><b>${r.R}</b><div>Riesgo residual sobre 100<br>${pill('Nivel '+lvName.toLowerCase(),r.lv)}</div></div><span class="cls">${esc((en.clasif||'').toUpperCase())}</span><p class="m" style="margin-top:12px;font-size:9pt">Este documento contiene información sensible sobre vulnerabilidades de seguridad. Su distribución está limitada a las personas autorizadas por el cliente.</p></div></section>`);
+  // Control documento + índice
+  H.push(`<h2 style="margin-top:0">Control del documento</h2><table><tr><th>Versión</th><th>Fecha</th><th>Autor</th><th>Descripción</th></tr><tr><td>${esc(en.version)}</td><td>${esc(fecha)}</td><td>${esc(en.consultor||'—')}</td><td>Emisión del informe</td></tr></table>
+<table><tr><th>Distribución</th><th>Clasificación</th></tr><tr><td>${esc(en.cliente||e.op)}: dirección y responsable de seguridad</td><td>${esc(en.clasif)}</td></tr></table>
+<h2>Índice</h2><ol class="toc"><li>Resumen ejecutivo</li><li>Alcance, objetivos y metodología</li><li>Contexto de la amenaza</li><li>Evaluación del riesgo</li><li>Hallazgos</li><li>Recomendaciones y hoja de ruta</li><li>Indicadores de seguimiento</li><li>Conclusiones</li><li>Anexos: A. Lista de verificación y evidencias · B. Metodología de cálculo · C. Normativa de referencia · D. Glosario · E. Limitaciones y responsabilidad</li></ol>`);
+  // 1 Resumen ejecutivo
+  H.push(sec('1.','Resumen ejecutivo'));
+  H.push(`<div class="kp"><div><small>Riesgo residual</small><b>${r.R}</b> ${pill(lvName,r.lv)}</div><div><small>Amenaza del envío</small><b>${r.A}</b></div><div><small>Controles cubiertos</small><b>${Math.round(r.cov*100)} %</b></div><div><small>Escenarios críticos o altos</small><b>${SC.filter(x=>SLEV(x.rr)>=2).length} de ${SC.length}</b></div></div>`);
+  H.push(txtHtml(e,'resumen'));
+  H.push(`<h2>Actuaciones prioritarias</h2><table><tr><th>#</th><th>Medida</th><th>Reducción</th><th>Horizonte</th><th>Responsable de implantarla</th><th>Coste</th></tr>${top5.map((x,i)=>{const rp=respOf(e,x.id),co=costeOf(e,x.id);return `<tr><td>${i+1}</td><td>${esc(x.c.t)}</td><td>−${x.d.toFixed(1).replace('.',',')} pts</td><td>${HZ[horizon(e,x,i)]}</td><td>${esc(rp.t)}${rp.sug?' <span class="m">(sugerido)</span>':''}</td><td>${esc(co.t)}${co.sug?' <span class="m">(orientativo)</span>':''}</td></tr>`}).join('')}</table><p>Presupuesto orientativo de estas cinco medidas: ${presTxt(presupuesto(top5.map(x=>x.id)))} (detalle en la sección 6).</p>
+<p>Aplicando estas cinco medidas, el riesgo residual pasaría de <b>${r.R}</b> a <b>${top5.length?Math.round(top5.at(-1).after):r.R}</b>; aplicando todas las recomendadas, a <b>${g.length?Math.round(g.at(-1).after):r.R}</b>.</p>`);
+  // 2 Alcance
+  H.push(sec('2.','Alcance, objetivos y metodología'));
+  H.push(`<h2>Objetivo</h2><p>Determinar el nivel de riesgo de que el envío y los procesos del operador sean utilizados por organizaciones criminales para el tráfico de drogas, identificar las vulnerabilidades y proponer medidas proporcionadas y priorizadas para reducirlo.</p>
+<h2>Alcance</h2><p>${esc(en.alcance||'No indicado.')}</p>
+<table><tr><th>Operador evaluado</th><th>Ruta</th><th>Puerto de origen</th><th>Envío</th></tr><tr><td>${esc(e.op)} (${esc(e.tipo)})</td><td>${esc(e.ruta)}</td><td>${esc(e.puerto)}</td><td>${esc(e.ref)}</td></tr></table>
+<h2>Metodología</h2><p>La evaluación sigue el proceso de gestión del riesgo de la norma ISO 31000 (contexto, identificación, análisis, valoración y tratamiento) y el enfoque por escenarios de amenaza de la norma ISO 28001 para la seguridad de la cadena de suministro. Se han verificado ${Object.keys(CTL).length} controles agrupados en cinco capas (origen, tránsito, destino, amenaza interna, y gobierno y respuesta), con referencia al Código PBIP, la ISO 28000, el programa OEA y las recomendaciones de Europol para los puertos de la UE. El cálculo se detalla en el anexo B.</p>
+<table><tr><th>Fuente de información</th><th>Detalle</th></tr><tr><td>Métodos empleados</td><td>${esc(met)}</td></tr><tr><td>Trabajo de campo</td><td>${esc(fmtDate(en.visita)||'No indicado')}</td></tr><tr><td>Personas entrevistadas</td><td>${esc(en.entrevistados||'—')}</td></tr><tr><td>Documentos revisados</td><td>${esc(en.documentos||'—')}</td></tr></table>
+<h2>Grado de verificación</h2><p>De los controles que el operador aplica, <b>${siV.length}</b> se han verificado con evidencia (observación directa, documento o entrevista) y <b>${siNV.length}</b> solo han sido declarados. ${P.conserv?'Por criterio conservador, los controles declarados sin evidencia se han valorado como parciales.':'Los controles declarados se han valorado según la declaración del operador; se recomienda verificarlos.'}</p>
+<h2>Limitaciones</h2><p>${esc(en.limitaciones||'No se han declarado limitaciones específicas.')}</p>`);
+  // 3 Contexto
+  H.push(sec('3.','Contexto de la amenaza'));
+  H.push(txtHtml(e,'contexto'));
+  H.push(`<h2>Factores de amenaza del envío</h2><table><tr><th>Factor</th><th>Valoración</th><th>Puntos</th></tr>${FACT.map(f=>{const o=optOf(f,e.fac[f.id]);return `<tr><td>${esc(f.label)}</td><td>${esc(o[0])}</td><td>+${o[1]}</td></tr>`}).join('')}<tr><td>Señales de alerta</td><td>${e.alerts.length?ALERTS.filter(a=>e.alerts.includes(a[0])).map(a=>esc(a[1])).join('<br>'):'Ninguna'}</td><td>+${e.alerts.length*ALERT_PTS}</td></tr><tr><td><b>Amenaza total</b></td><td>Máximo 100</td><td><b>${r.A}</b></td></tr></table>`);
+  if(window.RutasLink)H.push(RutasLink.reportSection(e));
+  // 4 Evaluación
+  H.push(sec('4.','Evaluación del riesgo'));
+  H.push(`<p>El riesgo residual global es <b>${r.R} sobre 100 (nivel ${lvName.toLowerCase()})</b>: una amenaza de ${r.A} combinada con una vulnerabilidad de ${Math.round(r.V)} (cobertura de controles del ${Math.round(r.cov*100)} %) y un impacto de ×${String(r.I).replace('.',',')}.</p>
+<h2>Cobertura por capa</h2><table><tr><th>Capa</th><th>Peso</th><th>Cobertura</th><th>Controles en «Sí»</th></tr>${r.layers.map(x=>`<tr><td>${esc(x.L.name)}</td><td>${P.w[x.L.id]} %</td><td>${x.n?Math.round(x.cov*100)+' %':'No aplica'}</td><td>${x.yes} de ${x.n}</td></tr>`).join('')}</table>
+<h2>Registro de escenarios de riesgo</h2><p>Probabilidad e impacto en escala de 1 a 5. Riesgo = probabilidad × impacto (1 a 25): bajo de 1 a 4, moderado de 5 a 9, alto de 10 a 14 y crítico de 15 a 25.</p>
+<table><tr><th>Escenario</th><th>Inherente</th><th>Residual</th><th>Controles que faltan</th></tr>${scSorted.map(x=>`<tr><td><b>${x.id}</b> ${esc(x.n)}<br><span class="m">${esc(x.d)}</span></td><td>${x.Li}×${x.I} = ${pill(x.ri,SLEV(x.ri))}</td><td>${x.Lr}×${x.I} = ${pill(x.rr,SLEV(x.rr))}</td><td>${x.miss.length?x.miss.map(c=>esc(CTL[c].t)).join('; '):'Ninguno'}</td></tr>`).join('')}</table>
+<div class="two"><div><h3>Riesgo inherente (sin controles)</h3>${heatSvg(SC,'i')}</div><div><h3>Riesgo residual (con los controles actuales)</h3>${heatSvg(SC,'r')}</div></div>`);
+  H.push(txtHtml(e,'escenarios'));
+  // 5 Hallazgos
+  H.push(sec('5.','Hallazgos'));
+  H.push(`<p>Se consideran hallazgos los controles que el operador no aplica o aplica de forma parcial. Para cada uno se indica la evidencia obtenida, los escenarios a los que expone y la referencia normativa.</p>`);
+  LAYERS.forEach(L=>{const items=L.items.filter(c=>e.ctl[c.id]==='no'||e.ctl[c.id]==='parcial');const x=r.layers.find(y=>y.L===L);
+    H.push(`<h2>${esc(L.name)} · cobertura ${x.n?Math.round(x.cov*100)+' %':'no aplica'}</h2>`);
+    if(!items.length){H.push('<p>Sin hallazgos en esta capa.</p>');return}
+    H.push(`<table><tr><th>Control</th><th>Estado</th><th>Evidencia</th><th>Expone a</th><th>Referencia</th></tr>${items.map(c=>`<tr><td>${esc(c.t)}${c.key?' <b>(clave)</b>':''}</td><td>${e.ctl[c.id]==='no'?pill('No',3):pill('Parcial',1)}</td><td>${evTxt(c.id)}</td><td>${SCN.filter(s=>s.c.includes(c.id)).map(s=>s.id).join(', ')||'—'}</td><td>${esc(c.n)}</td></tr>`).join('')}</table>`)});
+  H.push(`<h2>Fortalezas verificadas</h2>${siV.length?`<ul>${siV.map(k=>`<li>${esc(CTL[k].t)}: ${esc(EVL[e.ev[k].t])}${e.ev[k].n?' — '+esc(e.ev[k].n):''}</li>`).join('')}</ul>`:'<p>No se ha verificado con evidencia ninguno de los controles que el operador declara aplicar.</p>'}
+${siNV.length?`<div class="warn"><b>Controles declarados, no verificados.</b> ${siNV.map(k=>esc(CTL[k].t)).join('; ')}. Se recomienda comprobarlos en una próxima visita.</div>`:''}`);
+  // 6 Recomendaciones
+  H.push(sec('6.','Recomendaciones y hoja de ruta'));
+  H.push(`<p>Las medidas se ordenan por su efecto en el riesgo, dando prioridad a los controles clave. La columna «Reducción» indica los puntos de riesgo residual que elimina cada medida por sí sola; «Riesgo tras aplicarla», el riesgo acumulado aplicando las medidas en orden (anexo B).</p><p><b>Responsabilidades.</b> Cada medida tiene un responsable de implantarla en la organización del cliente. El responsable de seguridad del cliente supervisa el conjunto del plan y da cuenta a la dirección cada trimestre con los indicadores de la sección 7. El consultor acompaña la implantación y verifica las evidencias en la reevaluación. Donde figura «(sugerido)», el puesto es una propuesta que el cliente debe confirmar con nombre y apellidos.</p><p class="m">Coste: horquilla orientativa en euros (anexo y presupuesto al final de esta sección). Esfuerzo: carga de trabajo interna y tiempo de implantación.</p>`);
+  [0,1,2].forEach(h=>{const rows=g.map((x,i)=>({x,i})).filter(o=>horizon(e,o.x,o.i)===h);if(!rows.length)return;
+    H.push(`<h2>Horizonte ${HZ[h]}</h2><table><tr><th>#</th><th>Medida</th><th>Reducción</th><th>Riesgo tras aplicarla</th><th>Responsable de implantarla</th><th>Coste</th><th>Esfuerzo</th><th>Referencia</th></tr>${rows.map(({x,i})=>{const rp=respOf(e,x.id),co=costeOf(e,x.id);return `<tr><td>${i+1}</td><td>${esc(x.c.t)}${x.c.key?' <b>(clave)</b>':''}</td><td>−${x.d.toFixed(1).replace('.',',')}</td><td>${Math.round(x.after)}</td><td>${esc(rp.t)}${rp.sug?' <span class="m">(sugerido)</span>':''}</td><td>${esc(co.t)}${co.sug?' <span class="m">(orientativo)</span>':''}</td><td>${esc((CTLX[x.id]||[,'—'])[1])}</td><td>${esc(x.c.n)}</td></tr>`}).join('')}</table>`)});
+  if(g.length)H.push(budgetBox(e,g));
+  H.push(`<div class="box">Con la hoja de ruta completa, el riesgo residual bajaría de <b>${r.R}</b> a <b>${g.length?Math.round(g.at(-1).after):r.R}</b>. El riesgo no puede eliminarse del todo: la eficacia máxima atribuida a los controles es del ${Math.round(P.eff*100)} %.</div>`);
+  if(ai.plan)H.push(`<h2>Guía de implantación de las medidas prioritarias</h2>${mdHtml(ai.plan)}`);
+  // 7 KPI
+  H.push(sec('7.','Indicadores de seguimiento'));
+  H.push(`<p>Se proponen indicadores para medir la implantación de las medidas y su eficacia. Se recomienda revisarlos trimestralmente y repetir esta evaluación al cabo de 6 a 12 meses o ante cualquier cambio de cliente, ruta o incidente.</p><table><tr><th>Medida</th><th>Indicador</th><th>Frecuencia</th></tr>${g.slice(0,10).map(x=>`<tr><td>${esc(x.c.t)}</td><td>${esc(KPI[x.id]||'')}</td><td>${x.c.layer.id==='g'?'Anual':'Mensual'}</td></tr>`).join('')}</table>`);
+  // 8 Conclusiones
+  H.push(sec('8.','Conclusiones'));
+  H.push(txtHtml(e,'conclusiones'));
+  // Anexos
+  H.push(sec('A.','Anexo A · Lista de verificación y evidencias'));
+  LAYERS.forEach(L=>{H.push(`<h2>${esc(L.name)}</h2><table><tr><th>Control</th><th>Estado</th><th>Evidencia y observaciones</th></tr>${L.items.map(c=>`<tr><td>${esc(c.t)}${c.key?' <b>(clave)</b>':''}</td><td>${stLabel(e.ctl[c.id])}</td><td>${evTxt(c.id)}</td></tr>`).join('')}</table>`)});
+  H.push(sec('B.','Anexo B · Metodología de cálculo'));
+  H.push(`<p><b>Riesgo residual</b> = Amenaza × Vulnerabilidad ÷ 100 × Impacto, con un máximo de 100.</p><p><b>Vulnerabilidad</b> = 100 × (1 − ${String(P.eff).replace('.',',')} × Cobertura). <b>Cobertura</b> = media ponderada de las capas (${LAYERS.map(L=>L.name+' '+P.w[L.id]+' %').join(', ')}); dentro de cada capa, Sí = 1, Parcial = ${String(P.partial).replace('.',',')}, No = 0 y No aplica no cuenta${P.conserv?'; con criterio conservador, un «Sí» sin evidencia verificada cuenta como Parcial':''}.</p>
+<p><b>Amenaza</b>: suma de los puntos de los factores del envío y de ${ALERT_PTS} puntos por cada señal de alerta (sección 3), con un máximo de 100. <b>Impacto</b>: ×0,85 (consecuencias moderadas), ×1 (graves) o ×1,15 (muy graves).</p>
+<p><b>Niveles</b>: bajo por debajo de ${P.thr[0]}, moderado desde ${P.thr[0]}, alto desde ${P.thr[1]} y crítico desde ${P.thr[2]}.</p>
+<p><b>Escenarios</b>: la probabilidad (1 a 5) resulta de la amenaza específica del escenario, ponderando los factores que le afectan, multiplicada por la vulnerabilidad del escenario según sus controles. El impacto (1 a 5) parte de un valor base por escenario ajustado por las consecuencias para el operador.</p>
+<table><tr><th>Escenario</th><th>Factores de amenaza</th><th>Controles</th><th>Impacto base</th></tr>${SCN.map(x=>`<tr><td>${x.id} ${esc(x.n)}</td><td>${Object.entries(x.w).map(([k,w])=>`${k} ${Math.round(w*100)} %`).join(', ')}</td><td>${x.c.map(c=>esc(CTL[c].t)).join('; ')}</td><td>${x.imp}</td></tr>`).join('')}</table>
+<p><b>Prioridad de las medidas</b>: reducción del riesgo residual que produce cada medida, multiplicada por ${String(P.boost).replace('.',',')} si es un control clave.</p>`);
+  H.push(calcTrace(e));
+  H.push(sec('C.','Anexo C · Normativa de referencia'));
+  H.push(fs.length?`<table><tr><th>Norma</th><th>A quién obliga</th><th>Cómo citarla</th></tr>${fs.map(f=>`<tr><td>${/^https:\/\//.test(f.url)?`<a href="${esc(f.url)}">${esc(f.titulo)}</a>`:esc(f.titulo)}</td><td>${esc(f.obliga)}</td><td>${esc(f.citar)}</td></tr>`).join('')}</table>`:'<p>—</p>');
+  H.push(sec('D.','Anexo D · Glosario'));
+  H.push(`<table><tr><th>Término</th><th>Significado</th></tr>${[['Amenaza','Atractivo del envío para las redes criminales antes de aplicar medidas.'],['Vulnerabilidad','Facilidad para aprovechar el envío con los controles existentes.'],['Riesgo residual','Riesgo que permanece tras los controles.'],['Escenario de riesgo','Forma concreta en que la amenaza puede materializarse.'],['Gancho ciego (rip-on/rip-off)','Introducción de droga en un contenedor legal sin conocimiento del exportador y su extracción en destino.'],['Código PBIP','Código internacional de protección de buques e instalaciones portuarias.'],['OEA','Operador Económico Autorizado, certificación aduanera de la UE.'],['ISO 28000','Norma de sistemas de gestión de la seguridad de la cadena de suministro.'],['ISO 17712','Norma de precintos mecánicos para contenedores.']].map(t=>`<tr><td>${esc(t[0])}</td><td>${esc(t[1])}</td></tr>`).join('')}</table>`);
+  H.push(sec('E.','Anexo E · Limitaciones y responsabilidad'));
+  H.push(`<p>Este informe refleja la situación observada en la fecha indicada y se basa en la información facilitada por el cliente y en fuentes abiertas. No constituye una auditoría de certificación ni garantiza la ausencia de actividades ilícitas. Las valoraciones de riesgo son estimaciones obtenidas con un modelo explícito (anexo B) y deben revisarse si cambian el cliente, la ruta, los procesos o el entorno de amenaza.</p>
+<p>${TXTK.some(k=>txtSrc(e,k)==='ia')?'Las partes narrativas de este informe se han elaborado con ayuda de una herramienta de inteligencia artificial y han sido revisadas por el consultor responsable, que asume su contenido.':'Las partes narrativas de este informe se han redactado a partir de los datos de la evaluación y han sido revisadas por el consultor responsable, que asume su contenido.'} Las referencias normativas son orientativas y deben contrastarse con el texto oficial vigente. Los costes y responsables marcados como orientativos o sugeridos son propuestas que el cliente debe confirmar.</p>
+<p>La información contenida es ${esc((en.clasif||'').toLowerCase())} y está destinada exclusivamente al cliente. Su difusión a terceros requiere autorización expresa.</p>
+<p style="margin-top:40px">${esc(en.consultor||'Consultor responsable')}<br><span class="m">${esc(fecha)}</span></p></div></body></html>`);
+  return H.join('\n');
+}
+const REPSEC=[
+ ['resumen','resumen ejecutivo',`Redacta el RESUMEN EJECUTIVO para la dirección del cliente: 3 párrafos breves. 1) Conclusión principal con el nivel de riesgo y su causa. 2) Las 2-3 vulnerabilidades que más pesan, con el escenario que habilitan. 3) Qué debe decidir la dirección y qué se gana aplicando las medidas prioritarias (usa las cifras de reducción del riesgo). Tono de consultoría: directo, sin relleno, trato de usted. Máximo 280 palabras. No uses títulos.`],
+ ['contexto','contexto de la amenaza',`Redacta la sección CONTEXTO DE LA AMENAZA. Usa la herramienta buscar_normativa (busca, por ejemplo, «Ecuador Guayaquil cocaína contenedores», «Algeciras incautaciones», «corrupción puertos Europol», «European Ports Alliance») y cita entre corchetes la fuente de cada dato. Estructura: un párrafo sobre la amenaza en el origen, uno sobre el destino, uno sobre cómo operan las redes (métodos de contaminación y extracción, corrupción) y uno sobre el marco de respuesta pública y privada. Solo datos que estén en la biblioteca o en los datos de la evaluación; no inventes cifras. Máximo 450 palabras. Puedes usar «## » para subtítulos.`],
+ ['escenarios','análisis de escenarios',`Redacta el ANÁLISIS DE LOS ESCENARIOS DE RIESGO: comenta los 3 escenarios con mayor riesgo residual (cómo se materializarían en este envío concreto, qué controles fallan según las evidencias y qué indicios lo harían visible) y menciona brevemente los demás. Cita la norma aplicable entre corchetes cuando proceda. Máximo 400 palabras. Puedes usar «## » para subtítulos.`],
+ ['plan','guía de implantación',`Para cada una de las 5 medidas prioritarias, una sección «## N. Nombre» con viñetas: pasos concretos (3-4), responsable sugerido (puesto), esfuerzo y coste orientativo (bajo, medio o alto, sin cifras inventadas), evidencia que demostrará que está implantada y la norma que la respalda entre corchetes. Máximo 600 palabras.`],
+ ['conclusiones','conclusiones',`Redacta las CONCLUSIONES: 2-3 párrafos que respondan a «¿es aceptable el riesgo de este envío para el operador y qué debe hacer?». Incluye una recomendación explícita sobre si conviene aceptar envíos de este tipo mientras no se apliquen las medidas inmediatas, y cuándo repetir la evaluación. Máximo 250 palabras. No uses títulos.`]
+];
+function repData(e=cur){
+  const SC=scenarios(e);
+  return summary(e)+'\n\nENCARGO: cliente '+(e.enc.cliente||'-')+'; alcance: '+(e.enc.alcance||'-')+'; métodos: '+(e.enc.metodos.join(', ')||'-')+'; entrevistados: '+(e.enc.entrevistados||'-')+'; documentos: '+(e.enc.documentos||'-')+'; limitaciones: '+(e.enc.limitaciones||'-')+
+  '\n\nEVIDENCIAS POR CONTROL: '+Object.keys(CTL).filter(k=>e.ev[k]&&(e.ev[k].t||e.ev[k].n)).map(k=>`${CTL[k].t} [${stLabel(e.ctl[k])}; ${EVL[e.ev[k].t]||'sin tipo'}]: ${e.ev[k].n||''}`).join(' | ')+
+  '\n\nESCENARIOS (inherente → residual, escala 1-25): '+SC.map(x=>`${x.id} ${x.n}: ${x.ri} → ${x.rr}; controles que faltan: ${x.miss.map(c=>CTL[c].t).join(', ')||'ninguno'}`).join(' | ')+normContext(gapsOf(e).slice(0,5).map(x=>x.id));
+}
+$('b-rep').addEventListener('click',async()=>{
+  if(busy)return;if(!S){$('repprog').textContent='La IA no está disponible en esta vista: el informe se generará con las partes de datos, sin texto redactado.';return}
+  const errs=qaCheck().filter(x=>x[0]==='e');
+  if(errs.length&&!askTwice('rep','')){$('repprog').textContent=`Hay ${errs.length} datos obligatorios sin completar. Complétalos o pulsa otra vez para redactar de todos modos.`;return}
+  setBusy(true);
+  await ensureChunks();const data=repData();const rep={};const src=[];
+  try{
+    for(let i=0;i<REPSEC.length;i++){const [k,lab,ins]=REPSEC[i];$('repprog').textContent=`Redactando ${i+1} de ${REPSEC.length}: ${lab}…`;toolLog=[];
+      const r=await sampleKB(`${SYS}\n\nEstás redactando un informe de consultoría profesional que el cliente pagará. Exigencia máxima: precisión, datos concretos de la evaluación, evidencias, nada genérico ni de relleno. Español de España, formal.\n\nDATOS DE LA EVALUACIÓN\n${data}\n\nTAREA\n${ins}`,{cache:false,modelTier:'complex'});
+      rep[k]=r.text;src.push(...toolLog)}
+    rep.at=new Date().toISOString();rep.R=calc(cur).R;cur.ai.rep=rep;cur.ai.repSrc=srcList(src);markDirty();
+    $('repprog').textContent='Informe redactado. Revísalo en la vista previa y descárgalo. Recuerda guardar la evaluación.';showPrev();
+  }catch(e){$('repprog').textContent=aiErr(e)}
+  setBusy(false);const pm=$('repprog').textContent;renderQA();if(/Informe redactado|No se pudo|permiso|Demasiadas/.test(pm))$('repprog').textContent=pm;
+});
+function showPrev(){const box=$('repprevbox');box.replaceChildren();const f=document.createElement('iframe');f.className='prev';f.title='Vista previa del informe';f.setAttribute('sandbox','');f.srcdoc=consultReport(cur);box.appendChild(f)}
+$('b-repprev').addEventListener('click',showPrev);
+$('b-repdl').addEventListener('click',()=>download(`informe-consultoria-${slug(cur.enc.cliente||cur.op)}-${(cur.fecha||today())}.html`,consultReport(cur),$('repprog')));
+
+/* ---------- navegación ---------- */
+const VIEWS=['evaluar','plan','ia','cartera','normativa','modelo','ayuda'];
+const curView=()=>{const h=location.hash.slice(1);return VIEWS.includes(h)?h:'evaluar'};
+let keepScroll=false;
+function route(){
+  if(window.RutasLink)RutasLink.handleHash();
+  const v=curView();
+  VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+  document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  $('mbar').style.display=v==='evaluar'?'':'none';
+  if(v==='plan')renderPlan();if(v==='ia')renderAI();if(v==='cartera')renderCartera();if(v==='modelo')renderModelo();if(v==='normativa')renderNormativa();
+  if(!keepScroll)window.scrollTo(0,0);keepScroll=false;
+}
+window.addEventListener('hashchange',route);
+$('mlink').addEventListener('click',ev=>{ev.preventDefault();document.querySelector('aside.res').scrollIntoView({behavior:'smooth'})});
+
+/* ---------- arranque ---------- */
+const draft=LS.get('evr.draft');
+cur=draft&&draft.fac?normalize(draft):EX();
+if(window.RutasLink)RutasLink.init({get cur(){return cur},calc:e=>calc(e),isDirty:()=>dirty,markDirty:()=>markDirty(),renderAll:()=>renderAll(),fill:()=>fill(),openEval:e=>openEval(e),blank:()=>blank()});
+fill();renderAll();route();
+$('dirty').textContent=draft?'Borrador recuperado':'Ejemplo cargado';
+setBusy(false);
+(async()=>{
+  const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+  loadKB();
+  const [db,dl,s]=await Promise.all([use('db'),use('downloads'),use('sample')]);
+  DL=dl;S=s;
+  $('aistate').textContent=S?'Elige qué quieres que haga la IA. La primera vez la página te pedirá permiso.':'Versión local: las funciones de IA están en la versión de Claude. Aquí tienes el informe de consultoría (partes de datos) y la ficha técnica.';
+  $('fillstate').textContent=S?'':'La IA no está disponible en esta vista.';
+  setBusy(false);
+  document.querySelectorAll('#b-html,#b-csv,#b-json,#b-plancsv').forEach(b=>{if(!DL)b.title='Las descargas no están disponibles en esta vista'});
+  if(db){
+    try{
+      const snap=await withTimeout(db.collection('evaluaciones').get(),10000);
+      DB=db;mode='db';cartera=snap.docs.map(d=>d.data()).filter(e=>e&&e.fac);
+      const ps=await withTimeout(db.doc('ajustes/modelo').get(),10000);
+      if(ps.exists){const d=ps.data();P={...clone(P0),...d,w:{...P0.w,...(d.w||{})}}}
+      const local=LS.get('evr.cartera');
+      if(Array.isArray(local)&&local.length&&!cartera.length){for(const e of local){try{await persistEval(normalize(e))}catch(x){}}}
+      $('status').textContent=`Datos guardados en tu base de datos privada · ${cartera.length} evaluaciones`;
+    }catch(e){DB=null;mode='local'}
+  }
+  if(mode==='local'){cartera=(LS.get('evr.cartera')||[]).filter(e=>e&&e.fac);const lp=LS.get('evr.params');if(lp&&lp.w)P={...clone(P0),...lp};$('status').textContent=`Datos guardados solo en este navegador · ${cartera.length} evaluaciones · haz copias de seguridad desde «4. Cartera»`}
+  await loadMyDocsMeta();KBX=null;if(curView()==='normativa')renderNormativa();
+  markClean();
+  if(draft&&!cartera.some(e=>e.id===cur.id)){dirty=true;$('dirty').textContent='Borrador sin guardar'}else if(!draft)$('dirty').textContent='Ejemplo cargado';
+  renderAll();route();
+})();
+}
+</script>
+</body>
+</html>
