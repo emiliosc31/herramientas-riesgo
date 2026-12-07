@@ -1,0 +1,2 @@
+Esta carpeta la actualiza cada mañana una tarea programada de Claude con los datos del Panel de riesgo de rutas.
+No edites estos archivos a mano: se sobrescriben.
