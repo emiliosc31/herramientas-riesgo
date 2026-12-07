@@ -1,0 +1,520 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manual del panel de rutas</title><style>body{font:16px/1.6 'Segoe UI',system-ui,sans-serif;color:#1b2733;max-width:860px;margin:auto;padding:24px 20px 60px}
+h1{font-size:30px;color:#0d2236}h2{margin-top:36px;color:#0d2236;border-bottom:2px solid #f2c230;padding-bottom:4px}h3{color:#24506f}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}th,td{border:1px solid #cfd8e0;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef3f7}
+code{background:#eef3f7;padding:1px 4px;border-radius:3px}.nota{background:#fff6d6;border-left:4px solid #f2c230;padding:10px 14px;margin:14px 0}
+nav{font-size:14px;margin-bottom:10px}a{color:#1d5f8f}@media print{nav,.nota{display:none}}</style></head><body><nav><a href="../Abrir%20herramientas.html">← Todas las herramientas</a></nav><div class="nota">Estás en la <b>versión local</b>, que funciona sin Claude. Las funciones de inteligencia artificial que describe este manual solo están en la versión de Claude (carpeta «Versión en Claude (con IA)»). Todo lo demás funciona igual.</div><h1>Manual de uso · Panel de riesgo de rutas hacia Algeciras</h1>
+<p>Borrador a 3 de diciembre de 2026. Mismo esquema que el manual del Evaluador de riesgo portuario.</p>
+<h2>1. Qué es y para qué sirve</h2>
+<p>El Panel de riesgo de rutas dice por dónde es más seguro llevar una carga hasta Algeciras y qué hacer para proteger la ruta elegida. Mira lo que pasa <strong>fuera</strong> del envío: guerras, piratería, seguros, tiempos de tránsito y crimen organizado en los puertos de paso.</p>
+<p>Está pensado para el consultor que asesora a empresas que importan o mueven mercancía por Algeciras. Cubre seis corredores:</p>
+<table>
+<thead>
+<tr>
+<th>Corredor</th>
+<th>Origen de referencia</th>
+<th>Rutas que compara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asia oriental → Algeciras</td>
+<td>Shanghái (Yokohama: unas 700 mn más)</td>
+<td>Por Suez · por el Cabo de Buena Esperanza</td>
+</tr>
+<tr>
+<td>Golfo Pérsico y Península Arábiga → Algeciras</td>
+<td>Jebel Ali, Salalah, Yeda</td>
+<td>Ormuz + Suez · Ormuz + Cabo · desde Omán · desde puertos saudíes del Mar Rojo</td>
+</tr>
+<tr>
+<td>Sudamérica atlántica → Algeciras</td>
+<td>Santos</td>
+<td>Atlántico directo</td>
+</tr>
+<tr>
+<td>Sudamérica pacífica y Caribe → Algeciras</td>
+<td>Guayaquil, Cartagena</td>
+<td>Panamá · Magallanes · Caribe directo</td>
+</tr>
+<tr>
+<td>Norte de África → Algeciras</td>
+<td>Tánger Med</td>
+<td>Ferry ro-ro (camión) · contenedor en buque de enlace</td>
+</tr>
+<tr>
+<td>África occidental → Algeciras</td>
+<td>Tema, Abiyán, Lomé, Dakar</td>
+<td>Directo por la costa atlántica · con transbordo en Tánger Med</td>
+</tr>
+</tbody>
+</table>
+<p>Con él puedes:</p>
+<ul>
+<li>Saber en un minuto qué puntos de paso están en nivel alto o crítico y por qué.</li>
+<li>Comparar las rutas de un corredor según el perfil concreto de tu cliente.</li>
+<li>Ver la ficha de cada ruta: sus puntos de paso, sus riesgos y los días que cuesta.</li>
+<li>Obtener las medidas recomendadas para los riesgos altos de la ruta.</li>
+<li>Consultar los incidentes recientes de la ruta, con su fuente.</li>
+<li>Entregar un informe de riesgo de ruta, con una valoración redactada con IA si la quieres.</li>
+<li>Llevar una cartera de clientes en seguimiento que te avisa cuando su ruta empeora.</li>
+<li>Emitir un boletín de situación para tus clientes o para el seguimiento mensual.</li>
+<li>Consultar el archivo de informes diarios, semanales y mensuales.</li>
+</ul>
+<h2>2. Cómo trabaja junto al Evaluador</h2>
+<p>Las dos herramientas se complementan y no se solapan:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Panel de riesgo de rutas</th>
+<th>Evaluador de riesgo portuario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pregunta que responde</td>
+<td>¿Por dónde va la carga y qué riesgos tiene el camino?</td>
+<td>¿Qué controles necesita el operador para que la carga llegue limpia?</td>
+</tr>
+<tr>
+<td>Mira</td>
+<td>El entorno: conflictos, piratería, seguros, tiempos, puertos de paso</td>
+<td>El envío y la empresa: 30 controles en 5 capas</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Puntuación de la ruta (1 a 5) y medidas de ruta</td>
+<td>Riesgo residual (0 a 100) y plan de acción</td>
+</tr>
+</tbody>
+</table>
+<p>Comparten los mismos datos de rutas y la misma fórmula, así que la cifra de una ruta es la misma en las dos. Están conectadas en los dos sentidos:</p>
+<ol>
+<li><strong>Del panel al Evaluador.</strong> En la ficha de una ruta, «Evaluar un envío por esta ruta» abre el Evaluador con una evaluación nueva: la ruta, el puerto de origen y una propuesta de riesgo del puerto de origen ya rellenados.</li>
+<li><strong>Del Evaluador al panel.</strong> En el Evaluador, «Ver y comparar en el panel de rutas» abre el panel en esa ruta y lleva consigo el riesgo residual medido. Ese riesgo sustituye la estimación de crimen organizado del corredor.</li>
+</ol>
+<p>Así, el crimen organizado de la ruta deja de ser una estimación genérica y pasa a ser lo que mediste en ese envío concreto.</p>
+<h2>3. Conceptos</h2>
+<p><strong>Punto de paso.</strong> Cada lugar por el que pasa una ruta y que puede afectarla: estrechos (Ormuz, Bab el-Mandeb, Malaca), canales (Suez, Panamá), zonas de piratería (Golfo de Adén, Golfo de Guinea), puertos de origen y el propio puerto de Algeciras. Hay 14, entre ellos Tánger Med, el cruce del Estrecho y los puertos de África occidental.</p>
+<p><strong>Nivel de un punto de paso.</strong> Es una alerta de cuatro niveles: <strong>Bajo</strong>, <strong>Vigilancia</strong>, <strong>Alto</strong> y <strong>Crítico</strong>. Cada ficha explica el motivo con su fuente y su fecha.</p>
+<p><strong>Los cinco riesgos de una ruta.</strong> Cada ruta se puntúa de 1 (bajo) a 5 (muy alto) en:</p>
+<table>
+<thead>
+<tr>
+<th>Riesgo</th>
+<th>Qué mide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geopolítico</td>
+<td>Conflictos armados y ataques a buques o puertos (Ormuz, hutíes en el Mar Rojo)</td>
+</tr>
+<tr>
+<td>Piratería</td>
+<td>Abordajes, secuestros y robo armado (Golfo de Adén, Singapur)</td>
+</tr>
+<tr>
+<td>Crimen organizado</td>
+<td>Contaminación de la carga con droga en origen o en destino</td>
+</tr>
+<tr>
+<td>Seguro</td>
+<td>Coste y disponibilidad del seguro de riesgo de guerra</td>
+</tr>
+<tr>
+<td>Operativo</td>
+<td>Días de más, mal tiempo, restricciones de canales</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Puntuación de la ruta.</strong> Combina la media ponderada de los cinco riesgos y el peor de ellos, para que un solo riesgo muy alto no quede diluido:</p>
+<p><code>latex
+\text{Puntuación} = \frac{\text{media ponderada} + \text{peor riesgo}}{2}</code></p>
+<table>
+<thead>
+<tr>
+<th>Puntuación</th>
+<th>Nivel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menos de 2</td>
+<td>Bajo</td>
+</tr>
+<tr>
+<td>De 2 a menos de 3</td>
+<td>Moderado</td>
+</tr>
+<tr>
+<td>De 3 a menos de 3,8</td>
+<td>Alto</td>
+</tr>
+<tr>
+<td>3,8 o más</td>
+<td>Crítico</td>
+</tr>
+</tbody>
+</table>
+<p>Los nombres de los niveles son los mismos que en el Evaluador.</p>
+<p><strong>Perfil del cliente.</strong> Cuatro casillas que suben un punto el riesgo que afecta a ese cliente:</p>
+<table>
+<thead>
+<tr>
+<th>Casilla</th>
+<th>Qué sube</th>
+<th>Dónde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vínculos saudíes, israelíes u occidentales</td>
+<td>Geopolítico</td>
+<td>Rutas por Bab el-Mandeb o puertos saudíes</td>
+</tr>
+<tr>
+<td>Buque lento o de bajo francobordo</td>
+<td>Piratería</td>
+<td>Rutas por el Golfo de Adén o Malaca</td>
+</tr>
+<tr>
+<td>Proveedor en origen sin verificar</td>
+<td>Crimen organizado</td>
+<td>Todas (salvo si hay riesgo medido con el Evaluador)</td>
+</tr>
+<tr>
+<td>Carga de alto valor</td>
+<td>Seguro</td>
+<td>Rutas con seguro ya en 3 o más</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Riesgo medido con el Evaluador.</strong> Si escribes el riesgo residual del Evaluador (0 a 100), el crimen organizado de las rutas del corredor pasa a ser:</p>
+<table>
+<thead>
+<tr>
+<th>Riesgo del Evaluador</th>
+<th>Crimen organizado en el panel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menos de 20</td>
+<td>1</td>
+</tr>
+<tr>
+<td>De 20 a 39</td>
+<td>2</td>
+</tr>
+<tr>
+<td>De 40 a 59</td>
+<td>3</td>
+</tr>
+<tr>
+<td>De 60 a 79</td>
+<td>4</td>
+</tr>
+<tr>
+<td>80 o más</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Primeros pasos</h2>
+<p>Abre el panel desde su enlace y guárdalo en favoritos. La cabecera dice la fecha de los datos: se revisan cada día.</p>
+<ul>
+<li><strong>Arriba a la izquierda</strong>: el hallazgo del día (cuántos puntos de paso están en alto o crítico) y las tres últimas novedades.</li>
+<li><strong>Arriba a la derecha</strong>: el mapa de las rutas, con el mar en azul y la tierra en beige. Cada punto tiene el color de su nivel; tócalo para ir a su ficha. El recuadro amarillo amplía el Estrecho, donde Algeciras, Tánger Med y el cruce están a pocos kilómetros. Pulsa <strong>«Abrir el mapa interactivo en grande»</strong>, o haz doble clic en el mapa, para verlo a pantalla completa (sección 6).</li>
+<li><strong>La barra de secciones</strong>: Informes, Pasos, Comparar rutas, Medidas, Incidentes, Informe, Clientes, Boletín y Ayuda.</li>
+</ul>
+<p>El panel recuerda en tu navegador el último corredor, el perfil y los pesos que usaste. La primera vez que pidas la valoración con IA, descargues un informe o guardes un cliente, la página te pedirá permiso. La versión de tu ordenador (carpeta «Herramientas de la consultora») funciona sin Claude y sin internet, pero no tiene IA y sus datos no se actualizan solos (sección 16).</p>
+<h2>5. Los informes diario, semanal y mensual</h2>
+<p>La primera sección del panel, <strong>Informes de situación</strong>, es tu archivo de inteligencia:</p>
+<table>
+<thead>
+<tr>
+<th>Informe</th>
+<th>Cuándo se publica</th>
+<th>Qué cubre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diario</td>
+<td>Cada día</td>
+<td>Lo ocurrido desde el anterior, cambios de nivel y qué vigilar hoy</td>
+</tr>
+<tr>
+<td>Semanal</td>
+<td>Los lunes</td>
+<td>La semana anterior: qué ha pasado, qué significa para las rutas hacia Algeciras y recomendaciones</td>
+</tr>
+<tr>
+<td>Mensual</td>
+<td>El día 1</td>
+<td>El mes anterior: situación general, situación por corredor, piratería, crimen organizado y perspectivas</td>
+</tr>
+</tbody>
+</table>
+<p>Elige el tipo con los botones (entre paréntesis, cuántos hay) y la fecha en el desplegable. Cada informe muestra:</p>
+<ul>
+<li>La síntesis y, si la hay, una <strong>alerta</strong> destacada.</li>
+<li>Las secciones del análisis.</li>
+<li>Las rutas de menor y mayor riesgo de cada corredor <strong>en esa fecha</strong>.</li>
+<li>Los incidentes del periodo, con su fuente y su código de fiabilidad.</li>
+<li>Si es antiguo, lo que ha cambiado desde entonces.</li>
+<li><strong>Tus clientes afectados</strong>: los que tienen en su ruta un punto con incidentes o cambios en ese informe. Solo lo ves tú y no sale al descargar.</li>
+</ul>
+<p><strong>Descargar este informe</strong> genera un archivo con tu firma (la del boletín), listo para pasar a PDF. <strong>Copiar texto</strong> lo deja en el portapapeles.</p>
+<p>Los informes se conservan así: los diarios, 60 días; los semanales, dos años; los mensuales, siempre. Los redacta la tarea programada con fuentes abiertas: léelos antes de difundirlos.</p>
+<h2>6. El estado de los puntos de paso</h2>
+<p>Cada ficha muestra el nivel, el tipo de riesgo, un resumen de la situación y dos enlaces:</p>
+<ul>
+<li><strong>Buques en vivo</strong> abre el mapa gratuito de MarineTraffic centrado en ese punto, para ver el tráfico real en ese momento.</li>
+<li><strong>La fuente</strong> (UKMTO, Lloyd's List Intelligence, ReCAAP, Ministerio del Interior…) con su fecha, para comprobarla o citarla, y su <strong>código de fiabilidad</strong> (ver el apartado 14).</li>
+</ul>
+<p>Las fichas están ordenadas de más a menos grave.</p>
+<h3>El mapa interactivo a pantalla completa</h3>
+<p>Se abre dentro del propio panel con <strong>«Abrir el mapa interactivo en grande»</strong>. Se cierra con <strong>«✕ Cerrar el mapa»</strong> o con la tecla Esc.</p>
+<ul>
+<li><strong>Moverte</strong>: arrastra para desplazarte; acerca y aleja con la rueda del ratón, pellizcando en una pantalla táctil o con los botones + y −. ⤢ vuelve a la vista completa y <strong>Estrecho</strong> te lleva a Algeciras, Tánger Med y el cruce. Cuando están demasiado juntos, esos tres puntos se agrupan en un círculo con un 3: púlsalo para acercarte.</li>
+<li><strong>Filtrar</strong>: elige un corredor arriba a la izquierda, o una ruta de la lista (ordenada de menor a mayor riesgo). La ruta elegida se dibuja en amarillo y el mapa se centra en ella.</li>
+<li><strong>Ver el detalle</strong>: pasa el ratón por un punto de paso, un incidente (rombo), una ruta o un buque para ver un resumen; púlsalo para abrir su ficha a la derecha. La de un punto de paso trae su situación, la fuente, los incidentes, las rutas que pasan por él y el enlace a sus buques en MarineTraffic. La de una ruta trae su puntuación, los cinco riesgos y los botones para hacer el informe en el panel o evaluar un envío.</li>
+<li><strong>Capas</strong>: enciende o apaga rutas, puntos de paso, incidentes, buques, zonas vigiladas y nombres.</li>
+<li><strong>Buques en vivo</strong>: aparecen en la versión de tu ordenador cuando la vigilancia AIS está en marcha (sección 15). Cada buque es un triángulo que apunta a su rumbo; los que declaran Algeciras como destino van en amarillo. El recuadro «Buques en vivo» muestra cuántos hay, cuándo se actualizó y las últimas alertas: pulsa una para ir al buque.</li>
+</ul>
+<h2>7. Comparar rutas</h2>
+<ol>
+<li><strong>Elige el corredor</strong> del cliente con los botones.</li>
+<li><strong>Marca su perfil</strong> en las cuatro casillas.</li>
+<li><strong>Ajusta los pesos</strong> si el cliente prioriza algo (por ejemplo, Operativo en 4 si los plazos le importan mucho). «Pesos por defecto» vuelve a 3-2-3-2-1.</li>
+<li><strong>Si ya evaluaste el envío</strong>, escribe el riesgo del Evaluador.</li>
+<li><strong>Lee la tabla</strong>: las rutas salen de menor a mayor riesgo. La mejor de cada puerto de origen lleva la etiqueta «menor riesgo desde…»: una ruta solo es alternativa de otra si sale del mismo puerto. La columna Días indica entre paréntesis cuántos días de más cuesta frente a la más rápida.</li>
+<li><strong>Toca una ruta</strong> para abrir su ficha.</li>
+</ol>
+<p>La ficha de la ruta muestra:</p>
+<ul>
+<li>El recorrido, punto a punto, con el nivel de cada uno.</li>
+<li>La puntuación grande y su nivel, y la barra de cada uno de los cinco riesgos.</li>
+<li>La distancia, los días de navegación teórica y, si no es la mejor desde su puerto de origen, cuál es la de menor riesgo desde ese mismo puerto.</li>
+<li>Los ajustes aplicados por el perfil del cliente.</li>
+<li>Dos botones: <strong>Evaluar un envío por esta ruta</strong> (abre el Evaluador) y <strong>Buques en vivo en el punto más crítico</strong>.</li>
+</ul>
+<p>Si el crimen organizado pesa en la ruta y aún no lo has medido, un aviso te recomienda hacerlo con el Evaluador.</p>
+<h2>8. Medidas recomendadas</h2>
+<p>La sección muestra las medidas para los riesgos altos (3 o más) de la ruta elegida, cada una con su responsable:</p>
+<ul>
+<li><strong>Geopolítico</strong>: revisar la propiedad del buque y de la carga, cláusulas BIMCO de guerra y desvío, seguimiento de UKMTO, JMIC y el Joint War Committee.</li>
+<li><strong>Piratería</strong>: Best Management Practices, registro en MSCHOA, seguridad armada, vigilancia nocturna en Singapur.</li>
+<li><strong>Seguro</strong>: cláusulas Institute War y Strikes para la carga, previsión del sobrecoste de guerra.</li>
+<li><strong>Operativo</strong>: colchón de existencias y plazos, plan para la estación seca de Panamá y para los temporales del Estrecho.</li>
+</ul>
+<p>El crimen organizado no tiene medidas propias en el panel: la tarjeta azul remite al Evaluador, que revisa los 30 controles del operador y prioriza los que más reducen el riesgo. Así no hay dos listas distintas.</p>
+<h2>9. Incidentes recientes</h2>
+<p>Por defecto ves <strong>los de esta ruta</strong>: los ocurridos en sus puntos de paso. Puedes ver <strong>Todos</strong> o filtrar por tipo (Geopolítico, Piratería, Robo armado, Crimen organizado, Seguros). Cada incidente lleva fecha, zona, una línea de detalle y el enlace a su fuente.</p>
+<h2>10. El informe para el cliente</h2>
+<p>El informe se redacta solo con la ruta, el perfil y los pesos elegidos. Incluye:</p>
+<ul>
+<li><strong>Resumen</strong>: la ruta, la distancia y el tiempo de navegación teórico (sin escalas, esperas ni operaciones portuarias) y la puntuación.</li>
+<li><strong>Cómo se calcula la puntuación</strong>: una tabla con el valor, el peso y el producto de cada riesgo, la media ponderada, el peor riesgo y la operación completa. Así el cliente puede comprobar la cifra.</li>
+<li><strong>Escala de valoración</strong> del 1 al 5 y la justificación de cada riesgo alto, con su fuente, su fecha y su código de fiabilidad.</li>
+<li><strong>Tramos de la ruta</strong>: salida, navegación, cada punto de paso y llegada a Algeciras, con los riesgos que vigilar en cada uno y los que afectan a toda la ruta.</li>
+<li><strong>Puntos operativos que confirmar con la naviera</strong>, según los pasos de la ruta (por ejemplo, en Panamá: reserva de tránsito, calado, itinerario, coste del retraso y plan alternativo).</li>
+<li><strong>Alternativas desde el mismo puerto de origen</strong>: tabla con puntuación, distancia, días, riesgos altos y puntos de paso. Las rutas desde otros puertos solo aparecen como «cambiar el puerto de carga».</li>
+<li><strong>Incidentes</strong>: el periodo observado, cuántos hay en cada tramo y la lista con su fuente y fiabilidad.</li>
+<li><strong>Medidas</strong>: las de los riesgos altos y siete de seguimiento y continuidad, cada una con su responsable.</li>
+<li>
+<p>Las fuentes y la nota sobre el alcance de las puntuaciones.</p>
+</li>
+<li>
+<p>Puedes <strong>editar el texto</strong> antes de usarlo.</p>
+</li>
+<li><strong>Copiar informe</strong> lo deja en el portapapeles.</li>
+<li><strong>Descargar informe (.html)</strong> genera un archivo con formato. Para el PDF, ábrelo en el navegador y usa Imprimir → Guardar como PDF.</li>
+<li><strong>Añadir valoración con IA</strong> redacta una conclusión, qué vigilar, una recomendación sobre la ruta y los próximos pasos. Trabaja solo con los datos del informe. Revísala siempre: si cambias de ruta, el panel te avisa de que la valoración es de otra.</li>
+</ul>
+<h2>11. Trabajo conjunto con el Evaluador, paso a paso</h2>
+<p><strong>Empezar por la ruta (lo habitual):</strong></p>
+<ol>
+<li>En el panel, elige corredor, perfil y ruta.</li>
+<li>Pulsa «Evaluar un envío por esta ruta». Se abre el Evaluador con una evaluación nueva.</li>
+<li>Revisa lo que viene rellenado: la ruta, el puerto de origen y el riesgo del puerto de origen propuesto (por ejemplo, Guayaquil en «Muy alto»). Contrástalo con fuentes abiertas.</li>
+<li>Completa la evaluación como siempre y guárdala.</li>
+<li>Pulsa «Ver y comparar en el panel de rutas»: el panel recibe el riesgo medido y recalcula las rutas.</li>
+</ol>
+<p><strong>Si tenías otra evaluación a medias</strong>, el Evaluador no la borra. Te pregunta si quieres aplicar la ruta a esa evaluación, guardarla antes y empezar otra, o ignorarlo.</p>
+<p><strong>Empezar por el Evaluador:</strong> en el paso 1 elige la ruta en «Ruta marítima (del Panel de riesgo de rutas)». La ruta no cambia la cifra de riesgo de contaminación.</p>
+<p><strong>Qué aparece en el Evaluador:</strong></p>
+<ul>
+<li>En el paso 1, la ficha de la ruta con su puntuación y sus puntos de paso.</li>
+<li>En el resultado, el bloque «Riesgo de la ruta marítima». Si la ruta tiene otros riesgos altos (guerra, piratería, seguro), te lo advierte, porque la cifra de 0 a 100 no los recoge.</li>
+<li>En el informe de consultoría, una sección «Riesgo de la ruta marítima» dentro del contexto de la amenaza, con los puntos de paso, los incidentes y las medidas de ruta.</li>
+<li>En la IA, los datos de la ruta, para que el diagnóstico y el informe los tengan en cuenta.</li>
+<li>En la cartera exportada (.csv), dos columnas nuevas: la ruta del panel y su puntuación.</li>
+</ul>
+<h2>12. Clientes en seguimiento</h2>
+<p>Es la herramienta de un servicio de seguimiento continuo. Guardas la situación de cada cliente y el panel te avisa cuando empeora.</p>
+<p><strong>Dar de alta un cliente:</strong></p>
+<ol>
+<li>En el comparador, elige su corredor, su ruta (tócala en la tabla), su perfil, los pesos y, si lo tienes, su riesgo medido con el Evaluador.</li>
+<li>En «Clientes en seguimiento», escribe su nombre o una referencia y pulsa el botón, que dice qué ruta vas a guardar.</li>
+</ol>
+<p><strong>Lo que ves de cada cliente:</strong> su puntuación actual con sus datos, el cambio desde tu última revisión, los puntos de paso de su ruta que han subido o bajado de nivel y, si su ruta ha empeorado, la etiqueta <strong>Ha empeorado</strong>. Los clientes con cambios a peor salen primero.</p>
+<p><strong>Botones:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Botón</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Abrir</td>
+<td>Carga en el comparador la ruta, el perfil, los pesos y el riesgo del cliente; el informe lleva su nombre</td>
+</tr>
+<tr>
+<td>Marcar revisado</td>
+<td>Toma la situación de hoy como referencia para los próximos avisos</td>
+</tr>
+<tr>
+<td>Quitar</td>
+<td>Lo borra (pide confirmación con un segundo toque)</td>
+</tr>
+<tr>
+<td>Evaluar</td>
+<td>Abre el Evaluador con la ruta del cliente</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dónde se guardan:</strong> en tu espacio privado de la aplicación. Nadie más los ve, aunque compartas el panel. Si lo abres sin sesión, se guardan solo en ese navegador. Si guardas un cliente con un nombre que ya existe, se actualiza.</p>
+<h2>13. Boletín de situación</h2>
+<p>Un documento con todo el estado de las rutas, listo para enviar. Incluye:</p>
+<ul>
+<li>La síntesis del día y, si lo pides, un <strong>resumen ejecutivo con IA</strong> (situación general, qué ha cambiado, recomendaciones por corredor y qué vigilar).</li>
+<li>Las novedades.</li>
+<li>El estado de los 14 puntos de paso, con su fuente y su código de fiabilidad.</li>
+<li>Las rutas de cada corredor, ordenadas de menor a mayor riesgo, con los pesos por defecto.</li>
+<li>Los incidentes de los últimos 60 días.</li>
+<li>Si marcas <strong>Incluir mis clientes (solo uso interno)</strong>, una tabla con tus clientes y si han empeorado. No marques esta casilla en un boletín que vaya a salir de tu consultora.</li>
+<li>Una nota de método y de fiabilidad.</li>
+</ul>
+<p>Escribe tu nombre o el de tu consultora en <strong>Firma del boletín</strong> (se recuerda). <strong>Descargar boletín</strong> genera el archivo; para el PDF, ábrelo y usa Imprimir → Guardar como PDF. <strong>Copiar resumen</strong> deja el texto en el portapapeles.</p>
+<p>Un uso posible: un boletín mensual como servicio de seguimiento, con una llamada de 15 minutos para comentar los cambios que afectan a cada cliente.</p>
+<h2>14. Fiabilidad de cada dato</h2>
+<p>Cada punto de paso e incidente lleva un código del sistema del Almirantazgo, el que usa la OTAN para valorar la información:</p>
+<table>
+<thead>
+<tr>
+<th>Letra: la fuente</th>
+<th>Número: la información</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Completamente fiable (la autoridad que emite el dato: Interior, Agencia Tributaria, Autoridad del Canal de Panamá, UKMTO, ReCAAP, FMI)</td>
+<td>1 · Confirmada por otras fuentes</td>
+</tr>
+<tr>
+<td>B · Normalmente fiable (análisis especializado: Lloyd's List Intelligence, GI-TOC, prensa marítima)</td>
+<td>2 · Probablemente cierta</td>
+</tr>
+<tr>
+<td>C · Bastante fiable (prensa general o regional)</td>
+<td>3 · Posiblemente cierta (por ejemplo, una reivindicación de los hutíes)</td>
+</tr>
+</tbody>
+</table>
+<p>Las escalas completas llegan hasta F y 6 («no se puede valorar»). En el panel, pasa el dedo o el ratón por el código para leer su significado. Valora fuente e información por separado: una fuente muy fiable puede dar una información aún sin confirmar.</p>
+<p>Por qué importa: un informe que dice de qué se fía y cuánto se defiende mejor ante el cliente, y te distingue de quien solo resume noticias.</p>
+<h2>15. Vigilancia de buques con AIS (opcional)</h2>
+<p>Además de los enlaces a MarineTraffic, tienes en la carpeta «Vigilancia AIS» un programa que vigila gratis los buques de carga en las zonas de las rutas. La fuente es <strong>Open Waters AIS</strong>: aisstream.io, la que se usaba antes, cierra el 31 de diciembre de 2026. El programa avisa cuando un buque declara Algeciras como destino, cuando entra en una zona de riesgo alto o crítico y cuando deja de emitir en una de esas zonas, y pinta los buques en el mapa interactivo, que se actualiza solo cada minuto.</p>
+<ol>
+<li><strong>Una sola vez</strong>: instala Python desde python.org marcando «Add python.exe to PATH».</li>
+<li>Doble clic en <strong>«Iniciar vigilancia AIS»</strong>. La primera vez abre la página de Open Waters para crear tu token personal gratuito (sin cuenta) y te pide el token y tu correo, que el servicio exige para identificar la aplicación. Los guarda y no vuelve a pedirlos.</li>
+<li>Se abre el panel: pulsa «Abrir el mapa interactivo en grande». Deja abierta la ventana negra mientras quieras vigilar.</li>
+<li>Para probarlo sin token, usa <strong>«Probar con datos de ejemplo»</strong>.</li>
+</ol>
+<p>Límites: la cobertura es terrestre, sobre todo costera, así que en alta mar hay huecos y un buque que «deja de emitir» puede estar solo fuera de cobertura. Con el token personal puedes vigilar hasta 400 grados cuadrados (las 13 zonas actuales suman unos 105). El token personal es gratuito para uso personal, como la preparación, el TFM o las muestras. Para trabajar con clientes, Open Waters exige un plan de pago o aportar un receptor AIS propio; la alternativa es un proveedor de pago como VesselFinder. Para alta mar hace falta AIS por satélite, que es de pago.</p>
+<h2>16. De dónde salen los datos y cuándo se actualizan</h2>
+<p>Cada día a las 7:31 (hora de Madrid), una tarea programada se ejecuta en los servidores de Claude, aunque tu ordenador esté apagado. Revisa los avisos de UKMTO, MSCHOA, el IMB, ReCAAP y fuentes abiertas de prensa especializada y oficial, también en los puertos de origen y en los canales. Si hay cambios, actualiza los niveles, los incidentes y las novedades, y el panel y el Evaluador los ven a la vez. Con esos datos redacta el informe diario y, los lunes y el día 1, el semanal y el mensual. Al terminar te llega un aviso al móvil. Cada dato lleva su fuente y su fecha. La tarea actualiza la versión en Claude: la copia de tu carpeta conserva los datos del día en que se copió.</p>
+<p>Las puntuaciones de los cinco riesgos de cada ruta son una valoración razonada a partir de esas fuentes, no una cifra oficial.</p>
+<h2>17. Caso práctico: plátano de Guayaquil a Algeciras</h2>
+<p><strong>La situación.</strong> Un importador recibe contenedores refrigerados de plátano de Guayaquil por el Canal de Panamá.</p>
+<p><strong>1. Sin medir el envío.</strong> En «Sudamérica pacífica y Caribe», la ruta por Panamá sale con <strong>3,6 · Alto</strong>: el crimen organizado está en 5 porque Guayaquil es el principal punto de salida de cocaína hacia Europa. El Caribe directo (desde Cartagena) sale moderada, pero no es una opción real para una carga ecuatoriana. Magallanes no ayuda: duplica la distancia y el riesgo de crimen organizado depende del origen, no del camino.</p>
+<p><strong>2. Midiendo el envío.</strong> Desde la ficha, «Evaluar un envío por esta ruta». En el Evaluador, el envío del ejemplo da <strong>63 (crítico)</strong>. De vuelta al panel, el crimen organizado pasa a 4 y la ruta baja a <strong>3,0 · Moderado</strong>, al límite de alto.</p>
+<p><strong>3. Con las medidas.</strong> Aplicando las cinco primeras medidas del plan del Evaluador, el riesgo baja a 48. El crimen organizado de la ruta pasa a 3 y la ruta queda en <strong>2,3 · Moderado</strong>.</p>
+<p><strong>4. La recomendación.</strong> Mantener la ruta por Panamá, aplicar el plan de acción del Evaluador y reservar con antelación las plazas de tránsito entre diciembre y abril. El informe del panel y el del Evaluador se entregan juntos.</p>
+<p><strong>Otro ejemplo, Asia.</strong> Para un cliente con vínculos occidentales, Shanghái–Algeciras por Suez sale <strong>4,1 · Crítico</strong> y por el Cabo <strong>2,2 · Moderado</strong>, con unos 9 días más. La recomendación es el Cabo mientras siga el conflicto entre los hutíes y Arabia Saudí.</p>
+<h2>18. Límites y buenas prácticas</h2>
+<ul>
+<li>El panel no sustituye a los avisos oficiales de UKMTO, MSCHOA, JMIC o ReCAAP ni al corredor de seguros.</li>
+<li>Las distancias son aproximadas y los días se calculan a 17 nudos.</li>
+<li>Revisa la fecha de los datos antes de entregar un informe.</li>
+<li>Usa el riesgo medido con el Evaluador siempre que puedas: la estimación del corredor es genérica.</li>
+<li>Guarda la valoración con IA solo después de leerla.</li>
+</ul>
+<h2>19. Preguntas frecuentes</h2>
+<p><strong>¿Por qué una ruta con un solo riesgo alto sale alta?</strong> Porque la puntuación tiene en cuenta el peor riesgo, no solo la media. Un riesgo muy alto no se compensa con otros bajos.</p>
+<p><strong>¿Por qué el crimen organizado de una ruta cambia al venir del Evaluador?</strong> Porque deja de ser la estimación del corredor y pasa a ser lo que mediste en ese envío.</p>
+<p><strong>¿Puedo cambiar las puntuaciones de una ruta?</strong> Sí, pidiéndoselo a Claude: están en los datos y se documenta el motivo.</p>
+<p><strong>¿Por qué no veo los buques en la versión de Claude?</strong> Las páginas publicadas no pueden conectarse a servicios externos. Los buques en vivo se ven en el mapa interactivo de la versión de tu ordenador, con la vigilancia AIS en marcha; en la de Claude, cada punto de paso enlaza a sus buques en MarineTraffic.</p>
+<p><strong>¿Se guarda lo que hago en el panel?</strong> El corredor, el perfil y los pesos se recuerdan en tu navegador. Los clientes en seguimiento, en tu espacio privado. Las evaluaciones, en el Evaluador.</p>
+<p><strong>¿Por qué el ferry de Tánger Med sale con «menos de 1 día»?</strong> Porque el cruce es de unas 20 millas. En ese corredor pesan el crimen organizado (hachís en camiones) y los temporales, no la distancia.</p>
+<p><strong>¿Cómo compruebo la puntuación de una ruta?</strong> En el informe de ruta, la sección «Cómo se calcula la puntuación» muestra la operación completa. Por ejemplo, en la ruta por Panamá: (3 + 2 + 15 + 2 + 2) ÷ 11 = 2,18 de media ponderada; el peor riesgo es 5; (2,18 + 5) ÷ 2 = 3,6.</p>
+<h2>20. Glosario</h2>
+<table>
+<thead>
+<tr>
+<th>Término</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AIS</td>
+<td>Sistema de identificación automática: los buques emiten su posición, rumbo y destino</td>
+</tr>
+<tr>
+<td>Código del Almirantazgo</td>
+<td>Sistema de la OTAN (STANAG 2511) para valorar la fiabilidad de la fuente (A-F) y la credibilidad de la información (1-6)</td>
+</tr>
+<tr>
+<td>Ro-ro</td>
+<td>Buque en el que la carga entra y sale rodando: camiones y remolques</td>
+</tr>
+<tr>
+<td>BMP</td>
+<td>Best Management Practices: guía del sector para protegerse de la piratería</td>
+</tr>
+<tr>
+<td>JMIC</td>
+<td>Centro conjunto de información marítima para el Golfo, el Mar Rojo y el Golfo de Adén</td>
+</tr>
+<tr>
+<td>Joint War Committee</td>
+<td>Comité de Lloyd's que declara las zonas de riesgo de guerra para el seguro</td>
+</tr>
+<tr>
+<td>MSCHOA</td>
+<td>Centro de seguridad marítima de la operación Atalanta de la UE</td>
+</tr>
+<tr>
+<td>mn</td>
+<td>Milla náutica (1.852 metros)</td>
+</tr>
+<tr>
+<td>P&amp;I</td>
+<td>Clubes de protección e indemnización: aseguran la responsabilidad del armador</td>
+</tr>
+<tr>
+<td>ReCAAP</td>
+<td>Centro de información sobre piratería y robo armado en Asia</td>
+</tr>
+<tr>
+<td>UKMTO</td>
+<td>Centro británico de operaciones de comercio marítimo: recibe incidentes y emite avisos</td>
+</tr>
+</tbody>
+</table></body></html>

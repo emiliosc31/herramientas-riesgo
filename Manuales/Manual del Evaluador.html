@@ -1,0 +1,1137 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manual del Evaluador</title><style>body{font:16px/1.6 'Segoe UI',system-ui,sans-serif;color:#1b2733;max-width:860px;margin:auto;padding:24px 20px 60px}
+h1{font-size:30px;color:#0d2236}h2{margin-top:36px;color:#0d2236;border-bottom:2px solid #f2c230;padding-bottom:4px}h3{color:#24506f}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}th,td{border:1px solid #cfd8e0;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef3f7}
+code{background:#eef3f7;padding:1px 4px;border-radius:3px}.nota{background:#fff6d6;border-left:4px solid #f2c230;padding:10px 14px;margin:14px 0}
+nav{font-size:14px;margin-bottom:10px}a{color:#1d5f8f}@media print{nav,.nota{display:none}}</style></head><body><nav><a href="../Abrir%20herramientas.html">← Todas las herramientas</a></nav><div class="nota">Estás en la <b>versión local</b>, que funciona sin Claude. Las funciones de inteligencia artificial que describe este manual solo están en la versión de Claude (carpeta «Versión en Claude (con IA)»). Todo lo demás funciona igual.</div><h1>Manual de uso · Evaluador de riesgo portuario</h1>
+<p>Dec 2, 2026 · @Emilio</p>
+<h2>1. Qué es y para qué sirve</h2>
+<p>El Evaluador de riesgo portuario es una aplicación web que mide, en una escala de 0 a 100, el riesgo de que un envío marítimo sea utilizado por el crimen organizado para introducir droga, y te dice qué medidas de seguridad faltan para reducirlo.</p>
+<p>Está pensada para el corredor Guayaquil–Algeciras, el caso de estudio de tu Trabajo Fin de Máster, pero sirve para cualquier ruta de contenedores. Es la versión práctica del capítulo 6 del TFM, la propuesta de modelo de gestión de la seguridad para un operador de la ruta.</p>
+<p>Con ella puedes:</p>
+<ul>
+<li>Evaluar un envío concreto: rellenas sus datos y los controles que aplica el operador, y la aplicación calcula el riesgo al momento.</li>
+<li>Ver dónde están los huecos: qué controles faltan y cuántos puntos de riesgo quitaría cada uno.</li>
+<li>Preparar un plan de acción: ordena las medidas por prioridad y simula cuánto bajaría el riesgo si las aplicas.</li>
+<li>Pedir ayuda a la inteligencia artificial: rellena el formulario a partir de un texto, redacta el diagnóstico y el informe para el cliente, y responde a tus preguntas.</li>
+<li>Guardar y comparar evaluaciones en una cartera, y descargarlas.</li>
+<li>Ajustar el modelo: cambiar los pesos y la fórmula para calibrarlos con lo que te digan los expertos.</li>
+<li>Consultar la normativa: 32 fichas de normas ISO, leyes, estándares e informes, un buscador y la posibilidad de subir tus propios documentos, que la IA usa para citar la norma aplicable.</li>
+<li>Emitir un informe de consultoría completo, con portada, evidencias, escenarios de riesgo, hoja de ruta y anexos, listo para convertir en PDF y entregar a un cliente.</li>
+</ul>
+<p>Tiene dos usos. En el TFM, es la herramienta que demuestra que el modelo funciona y que permite aplicarlo a varios casos. En tu futura actividad como consultor, es la base de un servicio de diagnóstico de seguridad para navieras, terminales, transitarios e importadores.</p>
+<p>No necesitas instalar nada ni saber de informática. Se abre en el navegador desde el enlace de Claude y funciona igual en el ordenador, la tableta o el móvil.</p>
+<h2>2. Conceptos básicos</h2>
+<p>La aplicación calcula el riesgo combinando tres ideas: lo atractivo que es el envío para las redes (amenaza), lo fácil que se lo pone el operador (vulnerabilidad) y lo grave que sería que pasara (impacto). No hace falta saber matemáticas para usarla, pero sí entender estas ideas para leer bien el resultado y defenderlo ante el tribunal.</p>
+<p>&#91;embedded content: Cómo se calcula el riesgo · 3 entradas, 1 resultado]</p>
+<p>Lo que rellenas en los pasos 2 y 3 se convierte en tres cifras, y las tres se combinan en el riesgo residual. Solo los controles dependen del operador: son lo único que puede mejorar para bajar el riesgo.</p>
+<p><strong>Amenaza (de 0 a 100).</strong> Mide lo expuesto que está el envío antes de aplicar ninguna medida. Sube con un puerto de origen peligroso, una carga que las redes prefieren (fruta refrigerada, por ejemplo), los transbordos, un cliente nuevo, un puerto de destino prioritario y las señales de alerta. La rellenas en el paso 2.</p>
+<p><strong>Controles.</strong> Son las 30 medidas de seguridad que puede aplicar el operador, desde verificar al cliente hasta tener un canal de denuncia. Para cada una indicas si la aplica (Sí), a medias (Parcial), no la aplica (No) o no tiene sentido para ese operador (N/A). Los rellenas en el paso 3.</p>
+<p><strong>Capas.</strong> Los 30 controles se agrupan en cinco capas que siguen el recorrido del contenedor y la organización del operador. Cada capa tiene un peso en el cálculo:</p>
+<table>
+<thead>
+<tr>
+<th>Capa</th>
+<th>Peso</th>
+<th>Qué cubre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Origen</td>
+<td>30 %</td>
+<td>El puerto de carga, donde se introduce la droga en la mayoría de los casos</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>25 %</td>
+<td>Empleados captados por las redes, por dinero o bajo amenaza</td>
+</tr>
+<tr>
+<td>Destino</td>
+<td>20 %</td>
+<td>Algeciras o el puerto final, donde se intenta sacar la droga</td>
+</tr>
+<tr>
+<td>Tránsito</td>
+<td>15 %</td>
+<td>El viaje y los puertos intermedios</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>10 %</td>
+<td>Quién manda, cómo se revisa y qué se hace si algo falla</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cobertura de controles (de 0 % a 100 %).</strong> Es la media ponderada de las cinco capas. Dentro de cada capa, un «Sí» vale 1, un «Parcial» vale 0,5, un «No» vale 0 y un «N/A» no cuenta.</p>
+<p><strong>Vulnerabilidad (de 20 a 100).</strong> Mide lo fácil que es aprovechar el envío con los controles que hay. Con todos los controles en «No» vale 100; con todos en «Sí» baja a 20, porque ningún sistema de seguridad elimina el riesgo del todo.</p>
+<p><strong>Impacto.</strong> Multiplica el resultado según lo grave que sería encontrar droga para ese operador: × 0,85 si las consecuencias son moderadas, × 1 si son graves y × 1,15 si son muy graves.</p>
+<p><strong>Riesgo residual (de 0 a 100).</strong> Es la cifra grande del panel de resultado: el riesgo que queda después de los controles. Se calcula así:</p>
+<p><code>latex
+\text{Riesgo residual} = \frac{\text{Amenaza} \times \text{Vulnerabilidad}}{100} \times \text{Impacto}</code></p>
+<p><code>latex
+\text{Vulnerabilidad} = 100 \times (1 - 0{,}8 \times \text{Cobertura})</code></p>
+<p>El resultado se clasifica en cuatro niveles:</p>
+<table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Riesgo residual</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bajo</td>
+<td>Menos de 20</td>
+<td>Mantener los controles y revisar si cambia el cliente o la ruta</td>
+</tr>
+<tr>
+<td>Moderado</td>
+<td>De 20 a 39</td>
+<td>Mejorar los controles con un plan a medio plazo</td>
+</tr>
+<tr>
+<td>Alto</td>
+<td>De 40 a 59</td>
+<td>Actuar en los próximos meses sobre las medidas prioritarias</td>
+</tr>
+<tr>
+<td>Crítico</td>
+<td>60 o más</td>
+<td>Actuar de inmediato; valorar no aceptar el envío hasta corregir los huecos</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Control clave.</strong> Seis controles llevan la etiqueta amarilla «clave»: verificación del cliente, supervisión del llenado, precinto de alta seguridad, liberación digital del contenedor, verificación del personal y acceso mínimo a los datos. Son los imprescindibles en esta ruta. No cambian el riesgo, pero su prioridad en el plan de acción se multiplica por 1,25 para que aparezcan antes.</p>
+<p>Todos estos valores (pesos, 0,8, 0,5, 1,25 y umbrales) son los valores de fábrica. Puedes cambiarlos en la pestaña «6. Modelo» (sección 10).</p>
+<h2>3. Primeros pasos</h2>
+<p>Abre la aplicación desde este enlace: <a href="../Evaluador/index.html">Evaluador de riesgo portuario</a>. Guárdalo en los favoritos del navegador. También la encontrarás en tu lista de artefactos de Claude.</p>
+<p>La primera vez se abre con un ejemplo cargado: un envío ficticio de dos contenedores refrigerados de plátano de Guayaquil a Algeciras, con riesgo 63 (crítico). Sirve para que veas la aplicación funcionando antes de meter tus propios datos.</p>
+<h3>Lo que ves al entrar</h3>
+<ul>
+<li><strong>Cabecera azul.</strong> El título, una frase que explica para qué sirve y, debajo, la <strong>línea de estado</strong>. Esa línea te dice dónde se guardan tus datos y cuántas evaluaciones tienes.</li>
+<li><strong>Pestañas.</strong> Siete secciones, numeradas en el orden en que se usan normalmente.</li>
+<li><strong>Contenido.</strong> En la pestaña «1. Evaluar», el formulario a la izquierda y el panel de resultado a la derecha. En el móvil, el panel aparece debajo del formulario y una barra de color fija en la parte inferior te muestra el riesgo en todo momento.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Pestaña</th>
+<th>Para qué sirve</th>
+<th>Sección del manual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Evaluar</td>
+<td>Rellenar el envío y los controles, y ver el riesgo al momento</td>
+<td>4 y 5</td>
+</tr>
+<tr>
+<td>2. Plan de acción</td>
+<td>Ordenar las medidas que faltan, asignarlas y simular su efecto</td>
+<td>7</td>
+</tr>
+<tr>
+<td>3. Informe con IA</td>
+<td>Diagnóstico, informe para el cliente, plan detallado y preguntas</td>
+<td>6</td>
+</tr>
+<tr>
+<td>4. Cartera</td>
+<td>Ver, comparar, abrir, duplicar y borrar evaluaciones guardadas; exportarlas</td>
+<td>8</td>
+</tr>
+<tr>
+<td>5. Normativa</td>
+<td>Biblioteca de normas: fichas, buscador, preguntas a la IA y tus propios documentos</td>
+<td>9</td>
+</tr>
+<tr>
+<td>6. Modelo</td>
+<td>Cambiar los pesos y la fórmula</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Ayuda</td>
+<td>Resumen en cinco pasos, glosario y enlace a este manual</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>Dónde se guardan tus datos</h3>
+<p>La línea de estado puede decir dos cosas:</p>
+<ul>
+<li><strong>«Datos guardados en tu base de datos privada».</strong> Es lo normal. Tus evaluaciones quedan guardadas en la nube de Claude, ligadas a esta aplicación. Las ves desde cualquier ordenador o móvil donde abras el enlace con tu cuenta. Solo pueden verlas tú y las personas a las que des permiso de edición.</li>
+<li><strong>«Datos guardados solo en este navegador».</strong> Pasa si la base de datos no está disponible en ese momento. Todo funciona igual, pero las evaluaciones solo existen en ese navegador. Haz una copia de seguridad (sección 8) antes de cerrar.</li>
+</ul>
+<p>Además, la aplicación guarda automáticamente en tu navegador un <strong>borrador</strong> de la evaluación que tienes abierta. Si cierras la pestaña sin guardar, al volver verás «Borrador sin guardar» y no habrás perdido nada.</p>
+<h3>El permiso de la inteligencia artificial</h3>
+<p>La primera vez que pulses un botón de IA, Claude te pedirá permiso para que la página la use. Acéptalo. Si lo rechazas por error, vuelve a pulsar el botón y te lo pedirá de nuevo. Las descargas también pueden pedir una confirmación la primera vez.</p>
+<h3>Antes de tu primera evaluación real</h3>
+<ol>
+<li>Mira el ejemplo con calma: pulsa los botones <strong>?</strong> para leer qué significa cada dato.</li>
+<li>Cambia algún control de «No» a «Sí» y observa cómo baja la cifra.</li>
+<li>Pulsa <strong>Nueva en blanco</strong> cuando quieras empezar con tus propios datos.</li>
+</ol>
+<h2>4. Evaluar un envío paso a paso</h2>
+<p>Una evaluación completa lleva entre 10 y 20 minutos si tienes la información a mano. Todo se hace en la pestaña «1. Evaluar», de arriba abajo, y el resultado de la derecha se actualiza con cada clic.</p>
+<h3>Antes de empezar: los tres botones de arriba</h3>
+<ul>
+<li><strong>Nueva en blanco.</strong> Vacía el formulario para empezar una evaluación nueva. Todos los controles quedan en «No».</li>
+<li><strong>Cargar ejemplo.</strong> Vuelve a cargar el envío ficticio de plátano.</li>
+<li><strong>Guardar en la cartera.</strong> Guarda la evaluación. Si ya estaba guardada, la actualiza.</li>
+</ul>
+<p>Si tienes cambios sin guardar y pulsas «Nueva en blanco» o «Cargar ejemplo», la aplicación te avisa y te pide que pulses otra vez para confirmar. Así no pierdes trabajo por un clic involuntario. A la derecha del título verás siempre el estado: «Cambios sin guardar», «Guardada» o «Borrador sin guardar».</p>
+<h3>Atajo: rellenar con IA a partir de un texto</h3>
+<p>Si tienes un correo de reserva, una nota de una reunión o una descripción del envío, pégalo en el recuadro «Rellenar con IA a partir de un texto» y pulsa <strong>Proponer valores</strong>. La IA lee el texto y te muestra una tabla con lo que ha entendido. Tú decides qué aplicar (sección 6).</p>
+<h3>Paso 0 · Encargo</h3>
+<p>Recoge los datos del trabajo que te han encargado: cliente, actividad, consultor responsable, fecha del trabajo de campo, clasificación y versión del informe, el <strong>alcance</strong> (qué se evalúa y qué no), <strong>cómo has obtenido la información</strong> (visita, entrevistas, revisión documental, cuestionario, fuentes abiertas), los puestos entrevistados, los documentos revisados y las <strong>limitaciones</strong>.</p>
+<p>No cambian el cálculo, pero son obligatorios para emitir el informe de consultoría: un informe profesional dice para quién es, qué se ha evaluado, cómo y con qué límites. Escribe puestos, no nombres de personas. Declarar las limitaciones (por ejemplo, «no se visitó el puerto de origen») te protege si después hay un incidente.</p>
+<h3>Paso 1 · Datos del envío</h3>
+<p>Rellena los campos que identifican la evaluación: operador evaluado, tipo de operador, ruta, puerto de origen, referencia del envío, fecha y quién evalúa. Añade en «Notas» cualquier dato útil, como un transbordo previsto o lo que te contó el cliente.</p>
+<p>Estos datos no cambian el cálculo, pero son muy importantes: la IA los usa para redactar los informes y te permiten encontrar la evaluación en la cartera.</p>
+<h3>Ruta marítima del Panel de riesgo de rutas</h3>
+<p>Al final del paso 1, en «Ruta marítima (del Panel de riesgo de rutas)», elige la ruta del envío. La ficha muestra su riesgo de 1 a 5, sus puntos de paso y el tiempo de navegación, y el informe de consultoría incluirá el riesgo geopolítico, de piratería, de seguros y operativo de la ruta. La ruta no cambia la cifra de riesgo de contaminación: el panel, en cambio, usa tu cifra como riesgo de crimen organizado de la ruta.</p>
+<ul>
+<li><strong>Elige una ruta que salga del puerto de origen del envío.</strong> Si eliges, por ejemplo, «Caribe directo» (sale de Cartagena) para un envío de Guayaquil, aparece un aviso con las rutas que sí salen de tu origen, y el control de calidad lo marca como fallo.</li>
+<li>Desde el panel, «Evaluar un envío por esta ruta» abre una evaluación nueva con la ruta y el riesgo del puerto de origen ya propuestos. Si tenías otra a medias, el Evaluador te pregunta antes de tocarla.</li>
+<li>En el resultado, el bloque «Riesgo de la ruta marítima» te avisa si la ruta tiene otros riesgos altos que la cifra de 0 a 100 no recoge.</li>
+</ul>
+<h3>Paso 2 · Amenaza del envío</h3>
+<p>Elige una opción en cada desplegable. Entre paréntesis aparecen los puntos que suma cada opción.</p>
+<table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Opciones y puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riesgo del puerto de origen</td>
+<td>Bajo +5 · Medio +15 · Alto +25 · Muy alto +35</td>
+</tr>
+<tr>
+<td>Tipo de carga</td>
+<td>Fruta refrigerada +20 · Pescado o marisco congelado +18 · Café, cacao o flores +15 · Contenedor vacío +12 · Carga general +8 · Maquinaria o vehículos +5</td>
+</tr>
+<tr>
+<td>Transbordos en la ruta</td>
+<td>Ninguno +0 · Uno +6 · Dos o más +12</td>
+</tr>
+<tr>
+<td>Antigüedad del cliente</td>
+<td>Nuevo +12 · Entre 6 meses y 2 años +6 · Más de 2 años con historial limpio +2</td>
+</tr>
+<tr>
+<td>Puerto de destino</td>
+<td>Prioritario para las redes +8 · Secundario +4</td>
+</tr>
+<tr>
+<td>Consecuencias para el operador</td>
+<td>Moderadas ×0,85 · Graves ×1 · Muy graves ×1,15</td>
+</tr>
+</tbody>
+</table>
+<p>Luego marca las <strong>señales de alerta</strong> que se den. Cada una suma 5 puntos. Son las ocho señales clásicas de una empresa pantalla o de un envío preparado: pago por un tercero, cambios de última hora, consignatario sin historial, ruta sin lógica comercial, flete caro para mercancía barata, datos de contacto genéricos, prisa o petición de evitar inspecciones, y peso que no cuadra.</p>
+<p>Para decidir el riesgo del puerto de origen no te lo inventes: apóyate en fuentes abiertas como el Índice Global de Crimen Organizado de GI-TOC, los informes de Europol y de la Agencia de la UE sobre Drogas (EUDA) o los de la Organización Mundial de Aduanas. Anota la fuente en «Notas»: el tribunal y los clientes te la pedirán.</p>
+<h3>Paso 3 · Controles del operador</h3>
+<p>Es la parte más larga y la más importante. Para cada uno de los 30 controles, pulsa una de las cuatro opciones:</p>
+<table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Cuándo usarla</th>
+<th>Valor en el cálculo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sí</td>
+<td>El operador lo aplica siempre y lo puede demostrar</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Parcial</td>
+<td>Lo aplica a veces, solo a algunos envíos o sin registros</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>No</td>
+<td>No lo aplica</td>
+<td>0</td>
+</tr>
+<tr>
+<td>N/A</td>
+<td>No tiene sentido para este operador (por ejemplo, un importador no controla los accesos a la terminal)</td>
+<td>No cuenta</td>
+</tr>
+</tbody>
+</table>
+<p>Tres consejos para marcar bien:</p>
+<ol>
+<li><strong>Marca la realidad, no el manual.</strong> Que un procedimiento exista en papel no basta. Si nadie lo cumple, es «No» o, como mucho, «Parcial».</li>
+<li><strong>Pide pruebas.</strong> Un registro, una foto, un contrato. Si no hay pruebas, marca «Parcial».</li>
+<li><strong>Usa N/A con prudencia.</strong> Cada N/A saca ese control del cálculo. Si lo usas de más, la cobertura parecerá mejor de lo que es.</li>
+</ol>
+<p><strong>Anota la evidencia de cada control.</strong> Debajo de cada uno hay un desplegable y un campo de texto. En el desplegable indica cómo lo sabes: <em>Observado in situ</em>, <em>Documento revisado</em>, <em>Entrevista</em> o <em>Declarado sin prueba</em>. En el texto escribe qué viste, qué documento o quién te lo dijo (por puesto). Por ejemplo: «Documento revisado: contrato con el proveedor de precintos ISO 17712 clase H».</p>
+<p>La evidencia es lo que distingue un informe profesional de una opinión. En el informe, los «Sí» sin evidencia aparecen como «declarado, no verificado» y los hallazgos sin observación son fáciles de discutir por el cliente. El control de calidad te avisa de ambos casos.</p>
+<p>Pulsa el botón <strong>?</strong> junto a cada control para leer qué es, por qué importa y su norma de referencia. Desde esa misma explicación puedes pulsar <strong>Pregúntale a la IA por este control</strong> para obtener una explicación más completa.</p>
+<p>En la cabecera de cada capa verás cuántos controles tienes en «Sí» (por ejemplo, «3 de 7 en Sí»).</p>
+<h3>Al terminar</h3>
+<p>Revisa el panel de resultado (sección 5) y pulsa <strong>Guardar en la cartera</strong>. Verás el mensaje «Guardada en la cartera» y la línea de estado sumará una evaluación.</p>
+<h2>5. Cómo leer los resultados</h2>
+<p>El panel de resultado tiene seis bloques, de arriba abajo. Léelos en este orden: primero la cifra, luego por qué sale esa cifra y, al final, qué hacer.</p>
+<h3>1. La cifra y el nivel</h3>
+<p>La placa de color, que imita la puerta de un contenedor, muestra el <strong>riesgo residual</strong> de 0 a 100 y su nivel. El color cambia con el nivel: verde (bajo), ocre (moderado), naranja (alto) y rojo (crítico). En el móvil, la barra inferior repite la cifra; pulsa «Ver resultado» para bajar al panel.</p>
+<h3>2. Los cuatro indicadores</h3>
+<ul>
+<li><strong>Amenaza.</strong> Lo que suman los datos del paso 2, con un máximo de 100.</li>
+<li><strong>Vulnerabilidad.</strong> De 20 a 100. Cuanto más baja, mejor protegido está el envío.</li>
+<li><strong>Controles cubiertos.</strong> El porcentaje de cobertura de las cinco capas.</li>
+<li><strong>Impacto.</strong> El multiplicador elegido (×0,85, ×1 o ×1,15).</li>
+</ul>
+<p>Con estos cuatro números puedes explicar cualquier resultado. Por ejemplo: «El riesgo es 63 porque la amenaza es muy alta (91) y el operador solo cubre el 39 % de los controles».</p>
+<h3>3. La matriz «Dónde está el envío»</h3>
+<p>Es un cuadro de 5 × 5 casillas. El eje horizontal es la amenaza y el vertical, la vulnerabilidad. El punto negro marca la posición del envío. Los colores de fondo indican el nivel de riesgo de cada zona (sin contar el impacto).</p>
+<p>La matriz te dice qué tipo de problema tienes:</p>
+<ul>
+<li><strong>Arriba a la derecha:</strong> amenaza alta y controles débiles. Es la peor situación.</li>
+<li><strong>Abajo a la derecha:</strong> amenaza alta pero buenos controles. El operador está haciendo bien su trabajo en un entorno difícil.</li>
+<li><strong>Arriba a la izquierda:</strong> amenaza baja pero controles débiles. Hoy no pasa nada, pero el operador está expuesto si cambia el cliente o la ruta.</li>
+</ul>
+<p>El operador solo puede mover el punto hacia abajo, mejorando sus controles. La amenaza depende del entorno, aunque también puede bajarla eligiendo clientes y rutas.</p>
+<h3>Escenarios de riesgo</h3>
+<p>Debajo de la matriz ves siete <strong>escenarios</strong>: las formas concretas en que la amenaza puede materializarse en este envío, como pide la norma ISO 28001.</p>
+<table>
+<thead>
+<tr>
+<th>Escenario</th>
+<th>Qué describe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>Droga introducida en la mercancía en origen</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>Gancho ciego (rip-on) en el puerto de origen</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>Manipulación durante el tránsito o en un transbordo</td>
+</tr>
+<tr>
+<td>S4</td>
+<td>Droga oculta en el buque (casco o tomas de agua)</td>
+</tr>
+<tr>
+<td>S5</td>
+<td>Extracción en destino (rip-off, fraude en la recogida)</td>
+</tr>
+<tr>
+<td>S6</td>
+<td>Colaboración interna y fuga de información</td>
+</tr>
+<tr>
+<td>S7</td>
+<td>Respuesta deficiente ante un hallazgo</td>
+</tr>
+</tbody>
+</table>
+<p>Cada escenario tiene una <strong>probabilidad</strong> de 1 a 5 (los datos de amenaza que le afectan, reducidos por sus controles) y un <strong>impacto</strong> de 1 a 5. El número de color es probabilidad × impacto, de 1 a 25: bajo de 1 a 4, moderado de 5 a 9, alto de 10 a 14 y crítico de 15 a 25. En el ejemplo, el peor es S6 (20, crítico): confirma que la amenaza interna es el gran hueco.</p>
+<p>La cifra global y los escenarios se complementan: la cifra resume, los escenarios explican <strong>cómo</strong> podría ocurrir. En una presentación al cliente, empieza por la cifra y explica con los dos o tres peores escenarios.</p>
+<h3>4. Cobertura por capa</h3>
+<p>Una barra por capa con su porcentaje de cobertura. Te dice dónde está el problema. Si una capa está entera en N/A, aparece «N/A».</p>
+<p>Si la capa de <strong>amenaza interna</strong> tiene menos del 50 %, aparece un aviso amarillo: «Hueco en amenaza interna». Es la hipótesis central de tu TFM: un empleado captado por las redes puede anular el resto de medidas. Si el riesgo es bajo, verás en su lugar un aviso verde de que todo está en orden.</p>
+<h3>5. Las 5 medidas que más reducen el riesgo</h3>
+<p>La lista de las cinco medidas que más convendría aplicar. Cada una indica:</p>
+<ul>
+<li><strong>Los puntos que quita</strong> (en rojo, por ejemplo «−3,1 pts»). Es lo que bajaría el riesgo si ese control pasara a «Sí», con todo lo demás igual.</li>
+<li><strong>La capa y su estado actual</strong> («ahora No» o «ahora Parcial»).</li>
+<li><strong>La etiqueta «clave»</strong>, si es uno de los seis controles imprescindibles.</li>
+</ul>
+<p>El orden combina los puntos que quita cada medida y su importancia: un control clave sube en la lista aunque quite algo menos. Por eso a veces una medida que quita 2,9 puntos aparece antes que otra que quita 3,1.</p>
+<p>Debajo tienes dos botones: <strong>Ver el plan completo</strong> te lleva a «2. Plan de acción» y <strong>Pedir informe a la IA</strong>, a «3. Informe con IA».</p>
+<h2>6. La inteligencia artificial</h2>
+<p>La IA de la aplicación es Claude, que actúa como un consultor sénior de seguridad de la cadena de suministro marítima. Trabaja solo con los datos de la evaluación que tienes abierta: no busca en internet ni ve tus otras evaluaciones. Puede hacer cinco cosas.</p>
+<table>
+<thead>
+<tr>
+<th>Función</th>
+<th>Dónde está</th>
+<th>Qué obtienes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rellenar desde un texto</td>
+<td>«1. Evaluar», arriba</td>
+<td>Una propuesta de valores para el formulario</td>
+</tr>
+<tr>
+<td>Diagnóstico técnico</td>
+<td>«3. Informe con IA»</td>
+<td>Nivel de riesgo explicado, cómo podrían aprovechar el envío las redes, 5 recomendaciones e indicadores</td>
+</tr>
+<tr>
+<td>Informe ejecutivo</td>
+<td>«3. Informe con IA»</td>
+<td>Un informe formal para la dirección de la empresa evaluada</td>
+</tr>
+<tr>
+<td>Plan de implantación</td>
+<td>«3. Informe con IA»</td>
+<td>Pasos, responsable, coste orientativo y errores habituales de las 5 primeras medidas</td>
+</tr>
+<tr>
+<td>Preguntas</td>
+<td>«3. Informe con IA» y botón en cada control</td>
+<td>Respuestas breves sobre este envío</td>
+</tr>
+</tbody>
+</table>
+<p>Todas estas funciones consultan la <strong>biblioteca de normativa</strong> (sección 9). Antes de recomendar una medida, la IA busca en las fichas y en los documentos que hayas subido, y cita la fuente entre corchetes, por ejemplo [ISO 28000, apartado 8] o [Reglamento (UE) 952/2013, art. 39]. Debajo de cada texto aparecen las <strong>fuentes consultadas</strong> como botones: púlsalos para abrir la ficha o el fragmento y comprobar la cita.</p>
+<h3>Informe de consultoría completo</h3>
+<p>Es el entregable para el cliente y está en el primer recuadro de «3. Informe con IA». Tiene portada con la cifra y la clasificación, control del documento, índice y estas secciones: 1 Resumen ejecutivo, 2 Alcance, objetivos y metodología, 3 Contexto de la amenaza, 4 Evaluación del riesgo (con el registro de escenarios y las matrices de riesgo inherente y residual), 5 Hallazgos con sus evidencias, 6 Recomendaciones y hoja de ruta por horizontes (0–30, 30–90 y 90–365 días), 7 Indicadores de seguimiento, 8 Conclusiones y los anexos A a E (lista de verificación con evidencias, metodología de cálculo, normativa, glosario y limitaciones).</p>
+<p>Cómo se usa:</p>
+<ol>
+<li>Mira la lista <strong>Control de calidad antes de emitir</strong>. Lo marcado como «Falta» es obligatorio (cliente, consultor, alcance, métodos, operador y ruta); lo marcado como «Revisa» son debilidades que el cliente podría señalar.</li>
+<li>Pulsa <strong>Redactar el informe de consultoría</strong>. La IA redacta cinco partes una tras otra (resumen ejecutivo, contexto de la amenaza, análisis de escenarios, guía de implantación y conclusiones), consultando la biblioteca de normativa. Tarda unos minutos; verás el progreso. Si faltan datos obligatorios, te pide pulsar otra vez para redactar de todos modos.</li>
+<li>Pulsa <strong>Ver vista previa</strong> y léelo entero.</li>
+<li>Pulsa <strong>Descargar informe (.html)</strong>, ábrelo en el navegador y usa Imprimir → Guardar como PDF, con tamaño A4 y «Gráficos de fondo» activado. Cada página lleva al pie la clasificación, la referencia y «Página X de Y».</li>
+<li>Guarda la evaluación: los textos redactados se guardan con ella.</li>
+</ol>
+<p>El resto del informe (tablas, cifras, matrices, hallazgos y hoja de ruta) sale directamente de tus datos, así que se actualiza solo si cambias la evaluación. Los textos de la IA no: si cambias datos, el control de calidad te pedirá redactarlos de nuevo. El recuadro «Descargar ficha técnica (.html)» del informe ejecutivo sigue disponible para un resumen breve.</p>
+<h3>Textos del informe, con IA o sin ella</h3>
+<p>Los cuatro apartados que la dirección lee primero (resumen ejecutivo, contexto de la amenaza, interpretación de los escenarios y conclusiones) nunca salen vacíos. En «3. Informes», el recuadro <strong>Textos del informe</strong> tiene un campo para cada uno:</p>
+<ul>
+<li>Si escribes tu texto, el informe usa el tuyo.</li>
+<li>Si no, usa el de la IA (versión de Claude) y, si tampoco hay, un <strong>texto automático</strong> redactado a partir de los datos: nivel de riesgo y sus causas, capas débiles, escenarios más graves, decisión que debe tomar la dirección, aceptabilidad del riesgo y cuándo reevaluar.</li>
+<li><strong>Proponer textos</strong> rellena los campos vacíos con ese texto automático para que lo corrijas y lo completes con tu criterio. El control de calidad te recuerda los apartados que siguen con texto automático.</li>
+</ul>
+<h3>Lo que comprueba el control de calidad</h3>
+<p>Además de los datos obligatorios, marca como <strong>fallo</strong>: una fecha de trabajo de campo posterior a la fecha del informe o en el futuro, y una ruta del panel que no sale del puerto de origen. Marca como <strong>revisión</strong>: datos de rutas posteriores a la fecha del informe (pon la de emisión), el consultor como responsable de una medida (quien implanta es el cliente; tú acompañas y verificas) y los apartados con texto automático. Los fallos aparecen primero.</p>
+<h3>Cálculo, costes y responsables en el informe</h3>
+<ul>
+<li>El <strong>anexo B</strong> incluye el cálculo de esa evaluación paso a paso (amenaza, cobertura, vulnerabilidad y riesgo residual) y explica por qué el efecto de las medidas no se cuenta dos veces: la «Reducción» de cada medida se mide sola, y el «Riesgo tras aplicarla» recalcula el modelo con las anteriores ya aplicadas.</li>
+<li>Cada medida lleva un <strong>coste orientativo en euros</strong> (horquilla de implantación y, si es recurrente, al año) y su <strong>esfuerzo</strong>. Debajo de las cinco prioritarias y al final de la hoja de ruta aparece el <strong>presupuesto</strong> por plazo y total, separando inversión inicial y coste anual. Son órdenes de magnitud para un operador mediano: confírmalos con ofertas de proveedores.</li>
+<li>Cada medida lleva un <strong>responsable sugerido</strong> (puesto) hasta que escribas uno en el plan. Un párrafo explica quién implanta, quién supervisa (el responsable de seguridad del cliente) y qué hace el consultor.</li>
+</ul>
+<h3>Rellenar desde un texto</h3>
+<ol>
+<li>Pega el texto en el recuadro: un correo de reserva, notas de una visita o una descripción del cliente. Cuanto más concreto, mejor.</li>
+<li>Pulsa <strong>Proponer valores</strong>. En unos segundos aparece una tabla con cada campo que la IA ha entendido y el valor que propone.</li>
+<li>Desmarca las filas que no quieras aplicar.</li>
+<li>Pulsa <strong>Aplicar los marcados</strong>. El formulario se rellena y el riesgo se recalcula.</li>
+</ol>
+<p>Si falta información importante o algo es ambiguo, la IA lo dice en un recuadro amarillo («Datos que faltan o son dudosos»). Las señales de alerta propuestas se añaden a las que ya tenías marcadas; no borran ninguna. La IA solo propone controles cuando el texto dice expresamente si se aplican.</p>
+<h3>Diagnóstico, informe ejecutivo y plan de implantación</h3>
+<p>Pulsa el botón de cada recuadro: <strong>Generar diagnóstico</strong>, <strong>Redactar informe</strong> o <strong>Desarrollar el plan</strong>. El texto aparece poco a poco mientras la IA escribe, y tarda entre 20 segundos y un minuto. Mientras trabaja, los demás botones de IA se desactivan.</p>
+<p>Estos textos se guardan con la evaluación cuando pulsas «Guardar en la cartera». Si después cambias los datos, aparece un aviso naranja: «Generado cuando el riesgo era 63. Los datos han cambiado: vuelve a generarlo». Así nunca entregas un informe desfasado.</p>
+<p>Cada recuadro tiene un botón <strong>Copiar</strong> para pegar el texto en un correo o en un documento. Y el informe ejecutivo tiene además <strong>Descargar informe completo (.html)</strong>: un archivo que se abre en cualquier navegador con todos los datos, los controles, el plan y los tres textos de la IA. Para convertirlo en PDF, ábrelo y usa la opción Imprimir → Guardar como PDF de tu navegador.</p>
+<h3>Preguntas sobre el envío</h3>
+<p>Escribe tu pregunta en el recuadro y pulsa <strong>Preguntar</strong>. Ejemplos útiles:</p>
+<ul>
+<li>«¿Qué harías primero si solo tuvieras presupuesto para una medida?»</li>
+<li>«¿Cómo le explico al cliente que su riesgo es crítico sin que se ofenda?»</li>
+<li>«¿Qué pruebas debería pedir para marcar la verificación del personal como Sí?»</li>
+<li>«¿Qué dice la ISO 28000 sobre la revisión por la dirección?»</li>
+</ul>
+<p>La IA recuerda las últimas preguntas de la conversación. La conversación se guarda con la evaluación; pulsa <strong>Borrar conversación</strong> para empezar de cero.</p>
+<p>También puedes preguntar desde el formulario: abre la explicación de cualquier control con <strong>?</strong> y pulsa <strong>Pregúntale a la IA por este control</strong>. La aplicación te lleva a «3. Informe con IA» y la IA explica para qué sirve, cómo se implanta, qué coste supone y qué errores son habituales.</p>
+<h3>Lo que la IA no hace</h3>
+<ul>
+<li>No inventa cifras ni casos reales: se le ha pedido expresamente que no lo haga y que diga cuando le falta información.</li>
+<li>No cambia el cálculo del riesgo. La cifra la calcula siempre la fórmula, nunca la IA.</li>
+<li>No sustituye tu criterio. <strong>Lee siempre lo que escribe antes de entregarlo a nadie</strong>, y corrige lo que no se ajuste a lo que sabes del cliente.</li>
+</ul>
+<h2>7. Plan de acción y simulación</h2>
+<p>La pestaña «2. Plan de acción» convierte los huecos de la evaluación en un plan de trabajo: todas las medidas pendientes, ordenadas por prioridad, con cuánto baja el riesgo cada una. Es lo que entregarías a un cliente para decirle por dónde empezar.</p>
+<h3>Las cuatro cifras de arriba</h3>
+<ul>
+<li><strong>Riesgo actual.</strong> El mismo que en el panel de resultado.</li>
+<li><strong>Medidas pendientes.</strong> Los controles que están en «No» o «Parcial».</li>
+<li><strong>Con las 5 primeras.</strong> El riesgo si se aplicaran las cinco primeras medidas.</li>
+<li><strong>Con todas.</strong> El riesgo mínimo que se puede alcanzar con los 30 controles en «Sí».</li>
+</ul>
+<h3>La gráfica y el simulador</h3>
+<p>La gráfica muestra cómo baja el riesgo a medida que se aplican las medidas en el orden de la tabla. Las bandas de color de fondo son los cuatro niveles: así ves en qué medida se pasa de crítico a alto o de alto a moderado.</p>
+<p>Debajo está el <strong>simulador</strong>: arrastra el control deslizante para elegir cuántas medidas aplicar. La línea discontinua amarilla marca el punto en la gráfica y una frase te dice el resultado, por ejemplo: «Aplicando las 5 primeras medidas, el riesgo bajaría de 63 a 48 (nivel Alto)». Es la forma más rápida de responder a la pregunta de cualquier cliente: «¿Cuántas cosas tengo que hacer para salir del rojo?».</p>
+<h3>La tabla de medidas</h3>
+<p>Cada fila es una medida pendiente:</p>
+<table>
+<thead>
+<tr>
+<th>Columna</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>#</td>
+<td>Orden de prioridad</td>
+</tr>
+<tr>
+<td>Medida</td>
+<td>El control, su capa y su estado actual; con la etiqueta «clave» si lo es</td>
+</tr>
+<tr>
+<td>Reduce</td>
+<td>Puntos de riesgo que quita esa medida sola, con todo lo demás igual</td>
+</tr>
+<tr>
+<td>Riesgo tras aplicarla</td>
+<td>El riesgo acumulado si se aplican esa medida y todas las anteriores</td>
+</tr>
+<tr>
+<td>Responsable</td>
+<td>Quién se encarga (escríbelo tú, por ejemplo «Jefe de seguridad»)</td>
+</tr>
+<tr>
+<td>Plazo</td>
+<td>Inmediato, 3 meses, 6 meses o 12 meses</td>
+</tr>
+<tr>
+<td>Coste</td>
+<td>Bajo, medio o alto</td>
+</tr>
+<tr>
+<td>Estado</td>
+<td>Pendiente, en curso o hecho</td>
+</tr>
+</tbody>
+</table>
+<p>Lo que escribes en Responsable, Plazo, Coste y Estado se guarda con la evaluación al pulsar «Guardar en la cartera» (en «1. Evaluar»). También aparece en el informe descargable y la IA lo tiene en cuenta en sus textos.</p>
+<p>Cuando una medida se haya aplicado de verdad, no basta con poner «Hecho» en el plan: vuelve a «1. Evaluar» y cambia ese control a «Sí». Así el riesgo se recalcula y la medida desaparece de la lista de pendientes.</p>
+<p>Debajo del desplegable de Coste verás la horquilla orientativa en euros de cada medida (por ejemplo, «≈ 6.000–20.000 € al año»). Es la que aparece en el informe mientras no elijas tú un coste.</p>
+<h3>Descargar el plan</h3>
+<p>El botón <strong>Descargar plan (.csv)</strong> genera un archivo que se abre con Excel, Numbers o Google Sheets, con todas las columnas de la tabla. Úsalo para hacer el seguimiento con el cliente o para incluir la tabla en el TFM.</p>
+<h3>Desarrollar el plan con la IA</h3>
+<p>Si quieres más detalle sobre cómo implantar cada medida, ve a «3. Informe con IA» y pulsa <strong>Desarrollar el plan</strong> (sección 6). La IA describe los pasos, el responsable, el coste orientativo y los errores habituales de las cinco primeras medidas.</p>
+<h2>8. Cartera de evaluaciones</h2>
+<p>La pestaña «4. Cartera» reúne todas las evaluaciones que has guardado. Sirve para comparar envíos u operadores, ver qué controles fallan más a menudo y, en el TFM, presentar los resultados de varios casos a la vez.</p>
+<h3>Lo que muestra</h3>
+<ul>
+<li><strong>Cuatro cifras:</strong> número de evaluaciones, riesgo medio, cuántas están en nivel alto o crítico y cuántas en crítico.</li>
+<li><strong>Riesgo de cada evaluación:</strong> una barra por evaluación, de mayor a menor riesgo, coloreada por nivel (aparecen las 15 primeras).</li>
+<li><strong>Controles que más faltan:</strong> los ocho controles que con más frecuencia no están en «Sí», con el porcentaje de evaluaciones en que faltan. Si un control falta en casi todas, es un hueco del sector, no de un operador concreto: un hallazgo excelente para las conclusiones del TFM.</li>
+<li><strong>Tabla de evaluaciones guardadas:</strong> fecha, operador, ruta y envío, amenaza, cobertura, riesgo y nivel, de la más reciente a la más antigua.</li>
+</ul>
+<p>Todas las cifras se recalculan con los ajustes actuales del modelo. Si cambias un peso en «6. Modelo», toda la cartera se actualiza al momento.</p>
+<h3>Buscar, abrir, duplicar y borrar</h3>
+<ul>
+<li><strong>Buscar.</strong> Escribe en el recuadro de búsqueda parte del nombre del operador, la ruta, el puerto o la referencia.</li>
+<li><strong>Abrir.</strong> Carga la evaluación en «1. Evaluar» para revisarla o cambiarla. Si tenías otra con cambios sin guardar, te pide que pulses otra vez para confirmar.</li>
+<li><strong>Duplicar.</strong> Crea una copia con la fecha de hoy y «(copia)» en la referencia. Es la forma más rápida de evaluar un segundo envío del mismo operador, o de repetir la evaluación al cabo de unos meses para ver si ha mejorado. Recuerda pulsar «Guardar en la cartera».</li>
+<li><strong>Borrar.</strong> Pulsa «Borrar» y después «¿Seguro? Pulsa otra vez». El borrado no se puede deshacer.</li>
+</ul>
+<h3>Exportar e importar</h3>
+<table>
+<thead>
+<tr>
+<th>Botón</th>
+<th>Qué descarga</th>
+<th>Para qué sirve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Descargar cartera (.csv)</td>
+<td>Una fila por evaluación, con todos los indicadores y la cobertura de cada capa</td>
+<td>Analizar los datos en Excel o hacer gráficas para el TFM</td>
+</tr>
+<tr>
+<td>Copia de seguridad (.json)</td>
+<td>Todas las evaluaciones completas y los ajustes del modelo</td>
+<td>Guardar una copia fuera de la aplicación</td>
+</tr>
+<tr>
+<td>Importar copia (.json)</td>
+<td>Carga las evaluaciones de una copia de seguridad hecha antes (los ajustes del modelo no se importan)</td>
+<td>Recuperar datos o pasarlos de un navegador a otro</td>
+</tr>
+</tbody>
+</table>
+<p>Haz una copia de seguridad cada vez que termines una tanda de evaluaciones y guárdala junto a tus archivos del TFM. Al importar, las evaluaciones con el mismo identificador se sustituyen y las nuevas se añaden; no se borra nada de lo que ya tienes.</p>
+<p>Los archivos .csv usan punto y coma como separador, que es lo que espera Excel en español: se abren con doble clic y cada dato queda en su columna.</p>
+<h2>9. Biblioteca de normativa</h2>
+<p>La pestaña «5. Normativa» es el «cerebro» de la aplicación: reúne 32 fichas sobre las normas que afectan a la seguridad de la ruta y te permite añadir tus propios documentos. La IA la consulta antes de escribir y cita la fuente, y cada uno de los 30 controles está enlazado con sus normas.</p>
+<h3>Qué contiene</h3>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normas ISO</td>
+<td>ISO 28000, ISO 28001, ISO 31000, ISO 17712, ISO/IEC 27001, ISO 18788</td>
+</tr>
+<tr>
+<td>Protección marítima y portuaria</td>
+<td>Código PBIP, Reglamento 725/2004, Directiva 2005/65, RD 1617/2007, ADR 1.10</td>
+</tr>
+<tr>
+<td>Aduanas y comercio seguro</td>
+<td>OEA y Código Aduanero de la Unión, Marco SAFE de la OMA</td>
+</tr>
+<tr>
+<td>Seguridad privada</td>
+<td>Ley 5/2014, Reglamento de Seguridad Privada, Órdenes INT de 2011</td>
+</tr>
+<tr>
+<td>Infraestructuras críticas y seguridad nacional</td>
+<td>Ley 8/2011, Directiva CER, Ley de Seguridad Nacional</td>
+</tr>
+<tr>
+<td>Datos, ciberseguridad y personas</td>
+<td>Directiva NIS2, RGPD y LOPDGDD, Ley 2/2023, Ley de PRL</td>
+</tr>
+<tr>
+<td>Estándares del sector</td>
+<td>TAPA FSR y TSR, BASC y C-TPAT, Montreux e ICoC</td>
+</tr>
+<tr>
+<td>Informes y estrategias de referencia</td>
+<td>Europol 2023, EUDA 2025, EU-SOCTA 2025, European Ports Alliance, contexto de Ecuador y del Campo de Gibraltar</td>
+</tr>
+</tbody>
+</table>
+<h3>Las fichas</h3>
+<p>Cada ficha explica, con palabras sencillas: qué es la norma, a quién obliga, lo esencial que exige, con qué controles del Evaluador se relaciona, cómo citarla y dónde está el texto oficial. Pulsa una tarjeta para abrirla.</p>
+<p>Las etiquetas de color te dicen qué puedes hacer con el texto completo:</p>
+<ul>
+<li><strong>Texto oficial enlazado</strong> (verde): leyes y normas públicas. El enlace lleva al texto oficial en el BOE, EUR-Lex o el organismo que la publica.</li>
+<li><strong>Texto protegido</strong> (ocre): normas con derechos de autor, como las ISO, TAPA o BASC. La ficha es un resumen propio; el texto completo solo lo tienes si lo has comprado. Súbelo tú (ver más abajo).</li>
+<li><strong>Fuente pública enlazada</strong> (azul): informes y datos públicos resumidos.</li>
+</ul>
+<p>Las fichas son resúmenes orientativos. Antes de citar una norma en el TFM o en un informe, comprueba siempre el texto oficial.</p>
+<h3>Desde cada control</h3>
+<p>En «1. Evaluar», al pulsar <strong>?</strong> junto a un control, aparece la línea <strong>Normas relacionadas</strong> con botones. Púlsalos para abrir la ficha. Y desde la ficha, los botones de <strong>Controles del Evaluador relacionados</strong> te devuelven al control en el formulario.</p>
+<h3>Buscar</h3>
+<p>Escribe palabras clave en el buscador y pulsa <strong>Buscar</strong>: por ejemplo «precinto», «OEA personal» o «NIS2 notificación». Aparecen los fragmentos más relevantes de las fichas y de tus documentos, con las palabras resaltadas. Pulsa <strong>Abrir la ficha</strong> o <strong>Leer el fragmento</strong> para verlo entero.</p>
+<h3>Pregunta a la biblioteca</h3>
+<p>Escribe una pregunta en lenguaje normal, por ejemplo «¿Qué exige el OEA sobre el personal en puestos sensibles?», y pulsa <strong>Preguntar</strong>. La IA busca en la biblioteca, responde citando la fuente y muestra debajo las fuentes consultadas. Es muy útil para redactar el marco normativo del TFM.</p>
+<h3>Subir tus documentos</h3>
+<p>Así metes en la biblioteca el texto completo de tus normas, leyes y guías, por ejemplo los PDF de tu carpeta «Normativa» del ordenador:</p>
+<ol>
+<li>En «Mis documentos», pulsa <strong>Archivo</strong> y elige un PDF, un .txt o un .md (máximo 60 MB).</li>
+<li>Revisa el <strong>Título</strong> (se rellena con el nombre del archivo) y elige la <strong>Categoría</strong>.</li>
+<li>Pulsa <strong>Añadir a la biblioteca</strong>. La aplicación lee el texto página a página y lo divide en fragmentos. Un documento de 100 páginas tarda unos segundos.</li>
+<li>El documento aparece en la tabla, con sus páginas y fragmentos. Desde ese momento, el buscador y la IA lo usan, y citan la página.</li>
+</ol>
+<p>Sube los documentos de uno en uno. Con <strong>Leer</strong> puedes recorrer sus fragmentos y con <strong>Quitar</strong> (y después «¿Seguro?») lo eliminas de la biblioteca.</p>
+<p>Tres cosas importantes:</p>
+<ul>
+<li><strong>El PDF tiene que tener texto.</strong> Si es un escaneo (una imagen), la aplicación no puede leerlo y te avisa. Prueba a seleccionar texto en el PDF: si puedes, funciona.</li>
+<li><strong>Licencias.</strong> Las normas ISO y UNE se compran con una licencia de uso personal. Puedes subirlas para tu uso, pero no des permiso de edición de esta aplicación a otras personas, porque podrían leerlas.</li>
+<li><strong>Copias de seguridad.</strong> Los documentos se guardan en tu base de datos privada, pero no entran en la copia de seguridad (.json) de la cartera. Conserva los originales en tu ordenador.</li>
+</ul>
+<h3>Por qué las ISO no vienen completas</h3>
+<p>El texto de las normas ISO, UNE, TAPA o BASC tiene derechos de autor y no se puede incluir en la aplicación. Por eso cada una tiene una ficha propia y el botón para subir tu copia. Las leyes y reglamentos sí son públicos: su ficha enlaza al texto oficial, y también puedes subir el PDF del BOE o de EUR-Lex para que la IA cite artículos concretos.</p>
+<h2>10. Ajustar el modelo y justificarlo en el TFM</h2>
+<p>Los pesos y parámetros de fábrica son una propuesta razonada, pero no son una verdad científica. La pestaña «6. Modelo» te permite cambiarlos, y el tribunal te preguntará por qué elegiste esos valores. Esta sección explica cómo cambiarlos y cómo defenderlos.</p>
+<h3>Qué puedes cambiar</h3>
+<table>
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>Valor de fábrica</th>
+<th>Qué hace si lo subes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peso de cada capa</td>
+<td>Origen 30, Amenaza interna 25, Destino 20, Tránsito 15, Gobierno 10</td>
+<td>Esa capa cuenta más en la cobertura. Los cinco deben sumar 100</td>
+</tr>
+<tr>
+<td>Eficacia máxima de los controles</td>
+<td>0,8</td>
+<td>Los controles reducen más el riesgo. Con 1, un operador perfecto llegaría a riesgo 0</td>
+</tr>
+<tr>
+<td>Valor de un control «Parcial»</td>
+<td>0,5</td>
+<td>Un «Parcial» se parece más a un «Sí»</td>
+</tr>
+<tr>
+<td>Multiplicador de los controles clave</td>
+<td>1,25</td>
+<td>Los controles clave suben más en el plan de acción. No cambia el riesgo</td>
+</tr>
+<tr>
+<td>Umbrales de los niveles</td>
+<td>Moderado desde 20, alto desde 40, crítico desde 60</td>
+<td>Hace falta más riesgo para llegar a ese nivel</td>
+</tr>
+</tbody>
+</table>
+<p>Los puntos de amenaza de cada opción del paso 2 no se pueden cambiar, pero aparecen en la tabla de la derecha para que los tengas a la vista y los cites en el TFM.</p>
+<p>Hay dos ajustes más. El <strong>criterio conservador</strong> (casilla bajo los parámetros) hace que un «Sí» sin evidencia verificada, o solo declarado, cuente como «Parcial»: es la opción más rigurosa para un informe que vas a firmar, y en el ejemplo sube el riesgo de 63 a 67. A la derecha, la tabla <strong>Escenarios de riesgo</strong> muestra qué datos de amenaza y qué controles intervienen en cada escenario y su impacto base: cítala en la metodología del TFM.</p>
+<h3>Cómo cambiar los ajustes</h3>
+<ol>
+<li>Cambia los valores en los recuadros. Debajo de los pesos verás la suma; debe ser exactamente 100.</li>
+<li>Pulsa <strong>Guardar ajustes</strong>. Si los pesos no suman 100 o los umbrales no van de menor a mayor, la aplicación te lo dice y no guarda.</li>
+<li>Todas las evaluaciones, la abierta y las de la cartera, se recalculan al momento.</li>
+<li>Para volver a empezar, pulsa <strong>Restaurar valores de fábrica</strong>.</li>
+</ol>
+<p>Los ajustes se guardan en tu base de datos y se aplican desde cualquier dispositivo.</p>
+<h3>Cómo justificar los valores ante el tribunal</h3>
+<p>La pregunta «¿por qué el origen pesa un 30 % y no un 20 %?» es casi segura. Tienes tres argumentos, y lo ideal es usar los tres:</p>
+<ol>
+<li><strong>Las fuentes.</strong> Los pesos de fábrica siguen lo que dicen las fuentes de tu dossier: la droga se introduce sobre todo en origen (EUDA, Organización Mundial de Aduanas), la corrupción del personal es el facilitador clave (Europol, 2023 y EU-SOCTA 2025) y el destino es donde se extrae. Cita cada fuente junto al peso que justifica.</li>
+<li><strong>La validación con expertos.</strong> En las 3 a 5 entrevistas con profesionales de seguridad portuaria, enséñales los pesos y pídeles que los corrijan. Si coinciden, el modelo queda validado. Si no, ajusta los pesos a la media de sus respuestas y explícalo en la metodología. Es una versión sencilla del método Delphi, muy defendible en un TFM.</li>
+<li><strong>El análisis de sensibilidad.</strong> Cambia cada peso arriba y abajo (por ejemplo, el origen de 30 a 20 y a 40), recalcula la cartera y comprueba si cambia el nivel de las evaluaciones o el orden de las medidas. Si las conclusiones se mantienen, el modelo es robusto aunque los pesos exactos sean discutibles. Es el argumento más potente.</li>
+</ol>
+<p>Para el análisis de sensibilidad: descarga la cartera en .csv con los valores de fábrica, cambia un peso, guárdalo, vuelve a descargar la cartera y compara los dos archivos en Excel. Al terminar, restaura los valores de fábrica o los que hayas validado.</p>
+<h3>Documenta la versión que usas</h3>
+<p>Incluye en un anexo del TFM los valores exactos con los que calculaste los resultados. El informe descargable (.html) los recoge al final, en la nota metodológica. Si cambias los ajustes después de entregar un informe a un cliente, el informe ya entregado no cambia, pero la cartera sí.</p>
+<h2>11. Caso práctico de principio a fin</h2>
+<p>Este caso usa el ejemplo que trae la aplicación, así que puedes seguirlo pantalla a pantalla. Pulsa <strong>Cargar ejemplo</strong> en «1. Evaluar» y verás exactamente las mismas cifras. La empresa y el envío son ficticios.</p>
+<h3>La situación</h3>
+<p>La Naviera Atlántico Sur recibe una reserva de un exportador de Guayaquil dado de alta hace tres meses: dos contenedores refrigerados de plátano con destino Algeciras y transbordo en Panamá. El cliente ha cambiado el consignatario a última hora y se comunica desde un correo gratuito. La naviera te pide que evalúes el envío.</p>
+<h3>1. La amenaza: 91 sobre 100</h3>
+<table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Opción elegida</th>
+<th>Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Puerto de origen</td>
+<td>Muy alto (Guayaquil)</td>
+<td>+35</td>
+</tr>
+<tr>
+<td>Tipo de carga</td>
+<td>Fruta refrigerada</td>
+<td>+20</td>
+</tr>
+<tr>
+<td>Transbordos</td>
+<td>Uno</td>
+<td>+6</td>
+</tr>
+<tr>
+<td>Antigüedad del cliente</td>
+<td>Nuevo, menos de 6 meses</td>
+<td>+12</td>
+</tr>
+<tr>
+<td>Puerto de destino</td>
+<td>Prioritario (Algeciras)</td>
+<td>+8</td>
+</tr>
+<tr>
+<td>Señales de alerta</td>
+<td>Cambios de última hora y contacto genérico</td>
+<td>+10</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>91</strong></td>
+</tr>
+</tbody>
+</table>
+<p>El impacto se deja en «Graves» (×1).</p>
+<h3>2. Los controles: solo el 39 % cubierto</h3>
+<p>Tras hablar con el responsable de seguridad de la naviera, marcas los 30 controles. Ejemplos de lo que encuentras: el precinto es de alta seguridad (Sí), pero nadie supervisa el llenado en origen (No); se verifica al cliente solo a veces (Parcial); el contenedor se libera en Algeciras con un código PIN (No); el personal de reservas ve todos los datos de todos los envíos (No).</p>
+<p>La cobertura por capa queda así: origen 50 %, tránsito 38 %, destino 30 %, amenaza interna 29 % y gobierno 50 %. En total, 39 %.</p>
+<h3>3. El resultado: 63, nivel crítico</h3>
+<p>Con una cobertura del 39 %, la vulnerabilidad es 69. El riesgo residual es 91 × 69 ÷ 100 × 1 = 63: <strong>nivel crítico</strong>. En la matriz, el punto está arriba a la derecha.</p>
+<p>Aparece el aviso amarillo de <strong>hueco en amenaza interna</strong>, porque esa capa solo tiene un 29 % de cobertura.</p>
+<p>Las cinco medidas que más reducen el riesgo son:</p>
+<ol>
+<li>Supervisión del llenado por personal de confianza (clave, −3,1 puntos).</li>
+<li>Liberación del contenedor con autenticación digital, sin código PIN (clave, −2,9).</li>
+<li>Acceso mínimo a los datos de reservas y ubicación de contenedores (clave, −2,6).</li>
+<li>Exportador o socio con certificación OEA, BASC o C-TPAT (−3,1).</li>
+<li>Escaneo o inspección no intrusiva en origen (−3,1).</li>
+</ol>
+<p>Fíjate en que las tres primeras son controles clave: por eso adelantan a otras que quitan los mismos puntos o algo más.</p>
+<h3>4. El plan: de 63 a 48 con cinco medidas</h3>
+<p>En «2. Plan de acción» ves que hay 21 medidas pendientes. Con las cinco primeras, el riesgo baja a 48 (alto); con todas, a 18 (bajo). Mueves el simulador y compruebas que hacen falta ocho medidas para bajar de 40 y salir del nivel alto (con la octava queda en 39).</p>
+<p>Rellenas la tabla: la supervisión del llenado, para el agente de la naviera en Guayaquil, plazo inmediato y coste medio; la liberación digital, para el jefe de operaciones en Algeciras, plazo de 3 meses y coste medio; y así con las demás.</p>
+<h3>5. El informe</h3>
+<p>En «3. Informe con IA» pulsas <strong>Generar diagnóstico</strong> para tu análisis y <strong>Redactar informe</strong> para la dirección de la naviera. Los revisas, corriges lo necesario y pulsas <strong>Descargar informe completo (.html)</strong>. Lo abres en el navegador, lo guardas como PDF y se lo envías al cliente.</p>
+<p>Vuelves a «1. Evaluar» y pulsas <strong>Guardar en la cartera</strong>.</p>
+<h3>6. Seis meses después</h3>
+<p>La naviera ha implantado la liberación digital. En «4. Cartera» pulsas <strong>Duplicar</strong> sobre la evaluación, cambias la fecha y pones ese control en «Sí». El riesgo baja de 63 a 60. Sigue siendo crítico, así que la naviera sabe que debe seguir con las demás medidas, empezando por la supervisión del llenado y el acceso a los datos. Guardas la nueva evaluación y la cartera muestra la evolución.</p>
+<h3>Cómo usar este caso en el TFM</h3>
+<p>Repite el mismo proceso con 3 a 5 casos tipo (una naviera, una terminal, un transitario y un importador, por ejemplo), construidos con fuentes abiertas y lo que te cuenten los expertos en las entrevistas. La cartera te dará los controles que más faltan en el conjunto: si la amenaza interna aparece en todos, has confirmado tu hipótesis con datos.</p>
+<h2>12. Uso responsable</h2>
+<p>La aplicación es una herramienta de apoyo a la decisión. Usada con cuidado te da credibilidad; usada a la ligera puede dañar la del TFM o la tuya como consultor.</p>
+<h3>Lo que el resultado es y lo que no es</h3>
+<ul>
+<li><strong>Es</strong> una estimación ordenada y repetible, basada en los datos que tú introduces y en un modelo que puedes explicar paso a paso.</li>
+<li><strong>No es</strong> una auditoría certificada ni una prueba de que un envío lleve droga. Un riesgo crítico significa que el envío es vulnerable, no que esté contaminado.</li>
+<li><strong>Depende de la calidad de los datos.</strong> Si los controles se marcan con optimismo, el riesgo saldrá bajo y será falso. Marca la realidad y pide pruebas.</li>
+</ul>
+<p>Dilo así en el TFM y en los informes a clientes. Los informes descargables ya incluyen esta advertencia en la nota final.</p>
+<h3>Solo fuentes abiertas</h3>
+<p><strong>Usa solo fuentes abiertas</strong> (Europol, EUDA, ONUDD, Organización Mundial de Aduanas, GI-TOC, Ministerio del Interior, autoridades portuarias) y lo que te cuenten los entrevistados con su permiso. No introduzcas información reservada ni confidencial, ni siquiera como ejemplo anónimo.</p>
+<h3>Datos personales y confidenciales</h3>
+<ul>
+<li>No escribas nombres de personas ni datos personales en ningún campo. Usa puestos («Jefe de seguridad») en lugar de nombres.</li>
+<li>Si evalúas a una empresa real, pide su permiso y acuerda la confidencialidad antes. En el TFM, usa casos tipo o anonimiza los nombres.</li>
+<li>No compartas el enlace de la aplicación con permiso de edición con nadie que no deba ver tus evaluaciones.</li>
+</ul>
+<h3>La inteligencia artificial</h3>
+<p>La guía docente de Metodología del máster pide un uso ético y responsable de la IA. Para cumplirlo:</p>
+<ol>
+<li><strong>Decláralo.</strong> Indica en la metodología del TFM que usaste una herramienta propia con IA (Claude, de Anthropic) para redactar borradores de diagnósticos e informes, y que los revisaste.</li>
+<li><strong>Revísalo siempre.</strong> La IA puede equivocarse o expresar algo con más seguridad de la que merece. Comprueba cada recomendación y cada referencia a una norma.</li>
+<li><strong>No copies sin más.</strong> Los textos de la IA son borradores. Lo que entregues al tribunal o a un cliente debe ser tuyo.</li>
+<li><strong>La cifra no es de la IA.</strong> Explica que el riesgo lo calcula una fórmula transparente, no la IA. Es un punto a favor del modelo: cualquiera puede comprobar el cálculo.</li>
+</ol>
+<h2>13. Preguntas frecuentes y solución de problemas</h2>
+<h3>Sobre el cálculo</h3>
+<p><strong>¿Por qué el riesgo no baja a 0 aunque marque todos los controles en «Sí»?</strong> Porque la eficacia máxima de los controles es 0,8: ningún sistema de seguridad elimina el riesgo del todo. Con todo en «Sí», la vulnerabilidad baja a 20 y el riesgo queda en una quinta parte de la amenaza. Puedes cambiarlo en «6. Modelo».</p>
+<p><strong>He cambiado un control y la cifra no se mueve.</strong> Comprueba que la opción elegida aparece coloreada (verde, ocre, rojo o gris). Si el control estaba en «N/A» y lo pasas a «Sí» en una capa donde todo lo demás ya está en «Sí», la cobertura de esa capa no cambia. También puede ser un cambio muy pequeño que no llega a mover el número redondeado.</p>
+<p><strong>Una medida que quita menos puntos aparece antes en la lista.</strong> Es normal: es un control clave y su prioridad se multiplica por 1,25 (sección 5).</p>
+<p><strong>He cambiado los pesos y han cambiado todas las evaluaciones de la cartera.</strong> Es lo previsto: la cartera se calcula siempre con los ajustes actuales. Si quieres conservar los resultados anteriores, descarga la cartera en .csv antes de cambiar los ajustes.</p>
+<p><strong>He puesto «Hecho» en el plan pero el riesgo sigue igual.</strong> El estado del plan es solo para el seguimiento. Para que el riesgo baje, cambia el control a «Sí» en «1. Evaluar».</p>
+<h3>Sobre la inteligencia artificial</h3>
+<p><strong>Pone «La IA no está disponible en esta vista».</strong> Abre la aplicación desde su enlace propio con tu cuenta de Claude iniciada. En algunas vistas previas la IA no está disponible. El cálculo, el plan y la cartera funcionan igual sin ella.</p>
+<p><strong>Pone «No se ha dado permiso para usar la IA en esta página».</strong> Vuelve a pulsar el botón y acepta el aviso de permiso que aparece.</p>
+<p><strong>Pone «Demasiadas consultas seguidas».</strong> Espera un minuto y vuelve a intentarlo.</p>
+<p><strong>La IA no devuelve datos legibles al rellenar desde un texto.</strong> Prueba con un texto más claro y concreto, con frases completas. Si sigue fallando, rellena el formulario a mano.</p>
+<p><strong>Aparece un aviso naranja bajo un texto de la IA.</strong> Los datos han cambiado desde que se generó. Vuelve a pulsar el botón para actualizarlo.</p>
+<h3>Sobre los datos</h3>
+<p><strong>No veo mis evaluaciones en otro ordenador o en el móvil.</strong> Mira la línea de estado. Si pone «Datos guardados solo en este navegador», las evaluaciones no están en la base de datos: en el primer navegador, descarga la copia de seguridad; en el segundo, impórtala. Comprueba también que has iniciado sesión con la misma cuenta de Claude.</p>
+<p><strong>He borrado una evaluación por error.</strong> El borrado no se puede deshacer dentro de la aplicación. Si tienes una copia de seguridad, impórtala y la recuperarás.</p>
+<p><strong>Pone «No queda espacio en la base de datos».</strong> Es muy improbable, porque el límite es de miles de evaluaciones. Si ocurre, haz una copia de seguridad y borra las evaluaciones antiguas.</p>
+<p><strong>He cerrado sin guardar.</strong> Al volver verás «Borrador sin guardar»: la aplicación lo recupera automáticamente. Pulsa «Guardar en la cartera».</p>
+<h3>Sobre descargas y compartir</h3>
+<p><strong>La descarga no funciona.</strong> Acepta la confirmación que aparece. Si pone que las descargas no están disponibles en esta vista, usa los botones <strong>Copiar</strong>.</p>
+<p><strong>¿Cómo saco un PDF?</strong> Descarga el informe completo (.html), ábrelo con doble clic y usa Imprimir → Guardar como PDF de tu navegador.</p>
+<p><strong>¿Puedo enseñársela a la profesora Durán o a un cliente?</strong> Sí, desde el menú Compartir de Claude. Quien tenga solo permiso de lectura verá la aplicación y podrá probarla, pero no verá tu cartera ni podrá guardar. Solo quien tenga permiso de edición ve y cambia las evaluaciones guardadas, así que no se lo des a nadie que no deba verlas.</p>
+<p><strong>¿Funciona en el móvil?</strong> Sí. El formulario ocupa toda la pantalla y una barra de color abajo te muestra el riesgo. Para evaluaciones largas es más cómodo el ordenador.</p>
+<p><strong>Quiero cambiar algo de la aplicación.</strong> Pídeselo a Claude en esta misma conversación: añadir un control, cambiar un texto o crear un nuevo tipo de informe.</p>
+<h2>14. Glosario y referencia de los controles</h2>
+<h3>Glosario</h3>
+<table>
+<thead>
+<tr>
+<th>Término</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amenaza</td>
+<td>Lo atractivo que es un envío para las redes criminales antes de aplicar ninguna medida. De 0 a 100</td>
+</tr>
+<tr>
+<td>Análisis de sensibilidad</td>
+<td>Comprobar si las conclusiones cambian al variar los pesos del modelo. Si no cambian, el modelo es robusto</td>
+</tr>
+<tr>
+<td>BASC</td>
+<td>Business Alliance for Secure Commerce: certificación de seguridad del comercio muy extendida en Latinoamérica</td>
+</tr>
+<tr>
+<td>Capa</td>
+<td>Cada uno de los cinco grupos de controles: origen, tránsito, destino, amenaza interna, y gobierno y respuesta</td>
+</tr>
+<tr>
+<td>Cartera</td>
+<td>El conjunto de evaluaciones guardadas en la aplicación</td>
+</tr>
+<tr>
+<td>Cobertura de controles</td>
+<td>Porcentaje de las medidas de seguridad que aplica el operador, ponderado por capas</td>
+</tr>
+<tr>
+<td>Código PBIP</td>
+<td>Código internacional para la protección de los buques y de las instalaciones portuarias (ISPS en inglés). Obligatorio en los puertos</td>
+</tr>
+<tr>
+<td>Contaminación del contenedor</td>
+<td>Introducir droga en un contenedor de mercancía legal</td>
+</tr>
+<tr>
+<td>Control clave</td>
+<td>Uno de los seis controles imprescindibles en esta ruta; su prioridad en el plan se multiplica</td>
+</tr>
+<tr>
+<td>C-TPAT</td>
+<td>Programa de seguridad de la cadena de suministro de la Aduana de Estados Unidos</td>
+</tr>
+<tr>
+<td>Empresa pantalla</td>
+<td>Empresa creada o usada para aparentar un comercio legal y ocultar el envío de droga</td>
+</tr>
+<tr>
+<td>EUDA</td>
+<td>Agencia de la Unión Europea sobre Drogas, antes llamada Observatorio Europeo de las Drogas y las Toxicomanías</td>
+</tr>
+<tr>
+<td>European Ports Alliance</td>
+<td>Alianza público-privada de la UE, creada en 2024, contra el narcotráfico y la infiltración criminal en los puertos</td>
+</tr>
+<tr>
+<td>Gancho ciego (rip-on/rip-off)</td>
+<td>Meter droga en un contenedor legal sin que lo sepa el exportador (rip-on) y sacarla en destino antes de que llegue al cliente (rip-off)</td>
+</tr>
+<tr>
+<td>GI-TOC</td>
+<td>Global Initiative against Transnational Organized Crime: organización que publica el Índice Global de Crimen Organizado</td>
+</tr>
+<tr>
+<td>Impacto</td>
+<td>Multiplicador según lo grave que sería para el operador que se encontrara droga</td>
+</tr>
+<tr>
+<td>ISO 17712</td>
+<td>Norma de los precintos mecánicos de contenedores; el nivel de alta seguridad es el exigido en esta ruta</td>
+</tr>
+<tr>
+<td>ISO 28000</td>
+<td>Norma del sistema de gestión de la seguridad en la cadena de suministro. Es la base del modelo</td>
+</tr>
+<tr>
+<td>ISO 31000</td>
+<td>Norma de gestión del riesgo. Da la lógica general: identificar, analizar, evaluar y tratar el riesgo</td>
+</tr>
+<tr>
+<td>ISO/IEC 27001</td>
+<td>Norma de gestión de la seguridad de la información</td>
+</tr>
+<tr>
+<td>Marco SAFE</td>
+<td>Marco normativo de la Organización Mundial de Aduanas para asegurar y facilitar el comercio global</td>
+</tr>
+<tr>
+<td>N/A</td>
+<td>«No aplica»: el control no tiene sentido para ese operador y no cuenta en el cálculo</td>
+</tr>
+<tr>
+<td>NIS2</td>
+<td>Directiva europea de ciberseguridad que incluye al sector del transporte</td>
+</tr>
+<tr>
+<td>OEA</td>
+<td>Operador Económico Autorizado: certificación aduanera de la UE que incluye requisitos de seguridad (socios, personal, instalaciones)</td>
+</tr>
+<tr>
+<td>Riesgo residual</td>
+<td>El riesgo que queda después de aplicar los controles. Es la cifra grande del panel</td>
+</tr>
+<tr>
+<td>TAPA</td>
+<td>Asociación de protección de la carga de alto valor. Sus normas son FSR (almacenes) y TSR (transporte por carretera)</td>
+</tr>
+<tr>
+<td>Vulnerabilidad</td>
+<td>Lo fácil que es aprovechar un envío con los controles que hay. De 20 a 100 con los ajustes de fábrica</td>
+</tr>
+</tbody>
+</table>
+<h3>Los 30 controles</h3>
+<p>La misma explicación que aparece al pulsar <strong>?</strong> en la aplicación, para tenerla a mano o citarla en el TFM. Los marcados como «clave» son los seis imprescindibles.</p>
+<table>
+<thead>
+<tr>
+<th>Capa</th>
+<th>Control</th>
+<th>Qué es</th>
+<th>Referencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Origen</td>
+<td>Verificación del cliente antes de aceptar la reserva (clave)</td>
+<td>Comprobar que el exportador existe, a qué se dedica de verdad, quién paga y si tiene historial. Es la primera barrera contra las empresas pantalla.</td>
+<td>OEA (seguridad de los socios) · TAPA · BASC</td>
+</tr>
+<tr>
+<td>Origen</td>
+<td>Exportador o socio con certificación OEA, BASC o C-TPAT</td>
+<td>Trabajar con socios cuya seguridad ha auditado un tercero reduce el riesgo de contaminación en su almacén.</td>
+<td>Código Aduanero de la Unión (OEA) · BASC</td>
+</tr>
+<tr>
+<td>Origen</td>
+<td>Inspección del contenedor vacío en 7 puntos</td>
+<td>Antes de llenarlo, revisar el frontal, los laterales, el suelo, el techo, las puertas y los bajos para detectar dobles fondos o manipulaciones.</td>
+<td>Marco SAFE de la OMA · BASC</td>
+</tr>
+<tr>
+<td>Origen</td>
+<td>Supervisión del llenado por personal de confianza (clave)</td>
+<td>Que alguien de confianza esté presente mientras se carga la mercancía y se cierra el contenedor. Evita que se introduzca droga dentro del producto.</td>
+<td>ISO 28000 (control operacional)</td>
+</tr>
+<tr>
+<td>Origen</td>
+<td>Precinto de alta seguridad (ISO 17712) (clave)</td>
+<td>Un precinto certificado, numerado y difícil de manipular, colocado al cerrar el contenedor.</td>
+<td>ISO 17712</td>
+</tr>
+<tr>
+<td>Origen</td>
+<td>Escaneo o inspección no intrusiva en origen</td>
+<td>Pasar el contenedor por un escáner de rayos X antes de embarcarlo, sobre todo los de mayor riesgo.</td>
+<td>Marco SAFE de la OMA</td>
+</tr>
+<tr>
+<td>Origen</td>
+<td>Registro fotográfico del llenado y del precinto</td>
+<td>Fotos con fecha del contenedor abierto, lleno y cerrado, y del número de precinto. Sirven de prueba y para detectar cambios.</td>
+<td>ISO 28000 (registros)</td>
+</tr>
+<tr>
+<td>Tránsito</td>
+<td>Comprobación del precinto en cada transbordo</td>
+<td>Verificar que el número y el estado del precinto no han cambiado al llegar a cada puerto intermedio.</td>
+<td>Código PBIP · ISO 17712</td>
+</tr>
+<tr>
+<td>Tránsito</td>
+<td>Sensor de apertura de puertas o GPS en los contenedores de riesgo</td>
+<td>Un dispositivo que avisa si se abre la puerta o si el contenedor se mueve fuera de lo previsto.</td>
+<td>TAPA TSR</td>
+</tr>
+<tr>
+<td>Tránsito</td>
+<td>Alertas por paradas, retrasos o desvíos no justificados</td>
+<td>Seguimiento del viaje con avisos automáticos cuando algo se sale de lo planificado.</td>
+<td>TAPA TSR · ISO 28000</td>
+</tr>
+<tr>
+<td>Tránsito</td>
+<td>Inspección del casco del buque en puertos de riesgo</td>
+<td>Revisión subacuática del buque, porque las redes también esconden droga en cajas adosadas al casco o en las tomas de agua.</td>
+<td>Código PBIP</td>
+</tr>
+<tr>
+<td>Destino</td>
+<td>Liberación del contenedor con autenticación digital, sin código PIN reutilizable (clave)</td>
+<td>Que solo el transportista autorizado pueda retirar el contenedor, con una credencial digital que no se pueda copiar ni vender. Europol señala el fraude del código PIN como método habitual para sacar la droga.</td>
+<td>Europol, Criminal networks in EU ports (2023)</td>
+</tr>
+<tr>
+<td>Destino</td>
+<td>Control de accesos a la terminal (personas y vehículos)</td>
+<td>Identificar y registrar a toda persona y vehículo que entra en la terminal.</td>
+<td>Código PBIP</td>
+</tr>
+<tr>
+<td>Destino</td>
+<td>Verificación del transportista y del conductor que recoge</td>
+<td>Comprobar que el camión y el conductor son los autorizados antes de entregar el contenedor.</td>
+<td>TAPA TSR · OEA</td>
+</tr>
+<tr>
+<td>Destino</td>
+<td>Revisión de los contenedores devueltos vacíos</td>
+<td>Inspeccionar los contenedores que vuelven vacíos, porque pueden usarse para sacar la droga del puerto.</td>
+<td>Buenas prácticas portuarias (Europol)</td>
+</tr>
+<tr>
+<td>Destino</td>
+<td>Aviso previo a Aduanas de los contenedores de riesgo</td>
+<td>Comunicar a Vigilancia Aduanera los envíos con señales de alerta antes de que lleguen.</td>
+<td>OEA · cooperación público-privada</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Verificación de antecedentes del personal en puestos sensibles (clave)</td>
+<td>Comprobar a quien se contrata para planificación, documentación, sistemas, grúas o puertas, y repetirlo periódicamente.</td>
+<td>ISO 28000 · OEA (seguridad del personal)</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Acceso mínimo a los datos de reservas y ubicación de contenedores (clave)</td>
+<td>Cada empleado ve solo los datos que necesita. Las redes pagan sobre todo por saber dónde está un contenedor y cuándo sale.</td>
+<td>ISO/IEC 27001 · Directiva NIS2</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Registro y revisión de quién consulta qué en los sistemas</td>
+<td>Guardar y revisar los accesos a los sistemas para detectar consultas sospechosas.</td>
+<td>ISO/IEC 27001</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Separación de funciones y rotación en puestos críticos</td>
+<td>Que ninguna persona controle sola un proceso completo, y que los puestos más expuestos roten.</td>
+<td>ISO 28000</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Canal de denuncia confidencial</td>
+<td>Un canal donde cualquier empleado pueda informar de forma segura. En España lo regula la Ley 2/2023.</td>
+<td>Ley 2/2023 de protección del informante</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Formación sobre captación criminal</td>
+<td>Enseñar al personal cómo intentan captarle las redes y qué hacer si ocurre.</td>
+<td>ISO 28000 · OEA</td>
+</tr>
+<tr>
+<td>Amenaza interna</td>
+<td>Protocolo de apoyo ante intimidación o amenazas</td>
+<td>Muchos empleados colaboran por miedo, no por dinero. Un protocolo de protección y apoyo les da una salida.</td>
+<td>Buenas prácticas (European Ports Alliance)</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Responsable de seguridad designado y con autoridad</td>
+<td>Una persona con nombre y apellidos, formación y autoridad real sobre la seguridad.</td>
+<td>Código PBIP (oficial de protección) · ISO 28000</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Análisis de riesgos documentado y revisado cada año</td>
+<td>Un análisis por escrito de las amenazas de cada ruta, actualizado al menos una vez al año.</td>
+<td>ISO 31000 · ISO 28000</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Protocolo ante el hallazgo de droga</td>
+<td>Qué hacer si aparece droga: no tocar nada, avisar a las autoridades, preservar las pruebas y proteger al personal.</td>
+<td>ISO 28000 (respuesta ante incidentes)</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Coordinación con Guardia Civil, Policía y Vigilancia Aduanera</td>
+<td>Contacto establecido y canales de comunicación con las autoridades del puerto.</td>
+<td>Cooperación público-privada (European Ports Alliance)</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Auditoría interna de seguridad cada año</td>
+<td>Comprobar que los controles se aplican en la práctica y no solo en el papel.</td>
+<td>ISO 28000 (evaluación del desempeño)</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Certificación ISO 28000 u OEA del propio operador</td>
+<td>Que un tercero independiente haya auditado y certificado el sistema de seguridad del operador.</td>
+<td>ISO 28000 · OEA</td>
+</tr>
+<tr>
+<td>Gobierno y respuesta</td>
+<td>Indicadores de seguridad revisados por la dirección</td>
+<td>Cifras como contenedores contaminados o clientes verificados, revisadas por la dirección de forma periódica.</td>
+<td>ISO 28000 (revisión por la dirección)</td>
+</tr>
+</tbody>
+</table></body></html>
