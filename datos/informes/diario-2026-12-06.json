@@ -1,0 +1,234 @@
+{
+ "id": "diario-2026-12-06",
+ "tipo": "diario",
+ "fecha": "2026-12-06",
+ "desde": "2026-12-05",
+ "hasta": "2026-12-06",
+ "titulo": "Informe diario · 6 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero siguen los ataques en las rutas desde el Golfo: el 5 de diciembre dos petroleros más fueron alcanzados por proyectiles frente a Fujairah y Dibba, en el Golfo de Omán, y la India confirmó el ataque a su petrolero DESH VIRAAT. En el Mar Rojo, un misil hutí alcanzó el muelle del puerto saudí de Farasan con daños limitados. En el resto de pasos no hemos encontrado novedades en las fuentes abiertas consultadas.",
+ "alerta": "Ataques en una ruta hacia Algeciras: UKMTO confirmó el 5 de diciembre un proyectil contra un petrolero a 18 mn al este de Fujairah (tripulación a salvo) y otro contra un petrolero fondeado a 15 mn al este de Dibba (estado desconocido). Son ya al menos cinco buques alcanzados junto a Ormuz desde el 1 de diciembre.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Golfo de Omán: UKMTO informó el 5 de diciembre de un petrolero alcanzado por un proyectil a 18 mn al este de Fujairah (aviso 233-26); el incendio se apagó y la tripulación está a salvo. Ese mismo día recibió, con retraso y de fuentes militares, el aviso de otro petrolero fondeado a 15 mn al este de Dibba, del que no se conoce el estado.",
+    "Ormuz: el Gobierno indio confirmó que el petrolero de bandera india DESH VIRAAT fue alcanzado por un proyectil y que sus 33 tripulantes están a salvo. No ha quedado claro si es el mismo buque del ataque del 4 de diciembre frente a Fujairah, en el que UKMTO habló de heridos.",
+    "Ormuz: Irán afirma que cinco petroleros explotaron al intentar cruzar el estrecho; no hay buques identificados ni confirmación independiente. Además, un caza F-16 estadounidense cayó cerca de Ormuz el 4 de diciembre, con versiones contradictorias sobre la causa.",
+    "Mar Rojo: los hutíes lanzaron el 5 de diciembre un misil balístico contra el muelle del puerto saudí de Farasan, frente a Jazán; la coalición saudí habla de daños limitados, sin víctimas, y anuncia represalias. Sigue el intercambio de misiles y drones entre los hutíes y Arabia Saudí.",
+    "Sin novedades en las últimas 48 horas en Golfo de Adén, Malaca y Singapur, Golfo de Guinea, Suez, Panamá, el Cabo, Tánger Med, el cruce del Estrecho, Algeciras ni los puertos de origen."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Los ataques se concentran ahora en los fondeaderos de la costa oriental de Emiratos (Fujairah, Dibba), que son la zona de espera y abastecimiento de las rutas que salen del Golfo. Afecta a las rutas Golfo–Suez y Golfo–Cabo; la salida por Salalah evita esta zona, pero no el Golfo de Adén.",
+    "El ataque a Farasan confirma que los puertos saudíes del Mar Rojo siguen en el punto de mira, lo que pesa sobre la ruta desde Yeda. Las rutas desde Asia, Sudamérica, Norte de África y África occidental no cambian respecto al informe anterior."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Golfo Pérsico y Golfo de Omán: reducir al mínimo el tiempo de fondeo frente a Fujairah, Jor Fakkan y Dibba, priorizar las salidas por Omán o el aplazamiento y confirmar la cobertura de riesgo de guerra antes de cada escala.",
+    "Notificar a UKMTO al entrar en la zona y seguir sus avisos; tratar con prudencia las reivindicaciones iraníes sobre minas hasta que se confirmen.",
+    "Puertos saudíes del Mar Rojo: revisar con la naviera los planes de contingencia y los recargos en Yeda y Jazán; sin cambios en el resto de recomendaciones del 4 de diciembre."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-05",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 18 mn de Fujairah",
+   "detalle": "UKMTO (aviso 233-26): el incendio se extinguió y la tripulación está a salvo; segundo impacto frente a Fujairah en dos días.",
+   "fuente": "gCaptain (UKMTO)",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Golfo de Omán (Dibba)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil contra un petrolero fondeado frente a Dibba",
+   "detalle": "A unas 15 mn al este de Dibba; UKMTO recibió el aviso con retraso de fuentes militares y desconoce el estado del buque y la tripulación.",
+   "fuente": "Times of Israel (Reuters, UKMTO)",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La India confirma el ataque al petrolero DESH VIRAAT",
+   "detalle": "Petrolero de bandera india alcanzado por un proyectil; sus 33 tripulantes están a salvo. No consta si es el buque atacado frente a Fujairah el día 4.",
+   "fuente": "Gulf News (Ministerio de Puertos de la India)",
+   "url": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que cinco petroleros explotaron al intentar cruzar Ormuz",
+   "detalle": "Reivindicación iraní recogida por la prensa, sin buques identificados ni confirmación independiente.",
+   "fuente": "Times of Israel",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Mar Rojo (Farasan)",
+   "tipo": "Geopolítico",
+   "titulo": "Misil hutí contra el muelle del puerto saudí de Farasan",
+   "detalle": "La coalición saudí habla de daños limitados y sin víctimas, y anuncia represalias; es el tercer puerto saudí del Mar Rojo atacado en diez días.",
+   "fuente": "Al Jazeera (coalición saudí)",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "paso": "yeda",
+   "fiab": "B1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "gCaptain: petrolero alcanzado por un proyectil frente a Emiratos (UKMTO 233-26)",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+  },
+  {
+   "t": "Times of Israel: directo del 5 de diciembre (Reuters, UKMTO, Irán)",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026"
+  },
+  {
+   "t": "Gulf News: la India confirma que los 33 tripulantes del DESH VIRAAT están a salvo",
+   "url": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180"
+  },
+  {
+   "t": "Al Jazeera: los hutíes atacan un puerto saudí del Mar Rojo",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+  },
+  {
+   "t": "Middle East Eye: los hutíes alcanzan el puerto de Farasan",
+   "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

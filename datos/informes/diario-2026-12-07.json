@@ -1,0 +1,215 @@
+{
+ "id": "diario-2026-12-07",
+ "tipo": "diario",
+ "fecha": "2026-12-07",
+ "desde": "2026-12-06",
+ "hasta": "2026-12-07",
+ "titulo": "Informe diario · 7 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero sigue la cadena de ataques en las rutas desde el Golfo: el 6 de diciembre otro petrolero fondeado fue alcanzado por un proyectil a 13 mn de Jor Fakkan (tripulación a salvo) y EE. UU. inutilizó el petrolero FOGAS por intentar romper su bloqueo en el Golfo de Omán. En el Mar Rojo, los hutíes atacaron la central eléctrica de la isla saudí de Farasan; en el resto de pasos no hemos encontrado novedades en las fuentes abiertas consultadas.",
+ "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 6 de diciembre de un petrolero fondeado alcanzado por un proyectil a 13 mn al este de Jor Fakkan (Emiratos), con la tripulación a salvo. Es el sexto buque alcanzado junto a Ormuz desde el 1 de diciembre y el tercero en los fondeaderos de la costa oriental de Emiratos en tres días.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Golfo de Omán: UKMTO informó el 6 de diciembre, con datos del oficial de protección de la compañía, de un petrolero fondeado alcanzado por un proyectil a 13 mn al este de Jor Fakkan. La tripulación está a salvo y no hay daños ambientales; el buque no se ha identificado.",
+    "Golfo de Omán: CENTCOM afirma que un avión estadounidense inutilizó ese mismo día el petrolero FOGAS, de bandera angoleña, porque su tripulación ignoró las instrucciones al intentar romper el bloqueo. No constan víctimas.",
+    "Ormuz: la Guardia Revolucionaria y la Armada iraní dicen que otros dos petroleros chocaron con minas y se incendiaron, uno en la ruta sur que Irán considera «no autorizada» y otro al este del estrecho. Sin buques identificados ni confirmación independiente.",
+    "Mar Rojo: la coalición saudí informó de un ataque hutí contra la central eléctrica de la isla de Farasan el 6 de diciembre, un día después del misil contra el muelle de su puerto. Los hutíes alcanzaron además la torre Al Faisaliah, en Riad, sin heridos según las autoridades saudíes.",
+    "Sin novedades en las últimas 48 horas en Golfo de Adén, Malaca y Singapur, Golfo de Guinea, Suez, Panamá, el Cabo, Tánger Med, el cruce del Estrecho, Algeciras ni los puertos de origen."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Los fondeaderos de Fujairah, Jor Fakkan y Dibba concentran ya tres ataques en tres días: esperar fondeado frente a la costa oriental de Emiratos se ha convertido en una exposición en sí misma. Afecta a las rutas Golfo–Suez y Golfo–Cabo; la salida por Salalah evita esta zona, pero no el Golfo de Adén.",
+    "El bloqueo estadounidense añade un riesgo operativo para buques con escalas o vínculos iraníes, que pueden ser interceptados. En el Mar Rojo, la presión sobre Farasan mantiene en alto la ruta desde Yeda; las rutas desde Asia, Sudamérica, Norte de África y África occidental no cambian."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Golfo Pérsico y Golfo de Omán: evitar los fondeos de espera frente a Fujairah, Jor Fakkan y Dibba siempre que se pueda, coordinar la llegada para atracar sin esperar y confirmar la cobertura de riesgo de guerra antes de cada escala.",
+    "Revisar con la naviera el historial de escalas y la propiedad del buque para descartar cualquier vínculo con Irán que pueda llevar a una interceptación por el bloqueo.",
+    "Seguir notificando a UKMTO y sus avisos; tratar las reivindicaciones iraníes sobre minas con prudencia hasta que se confirmen. Sin cambios en el resto de recomendaciones."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán (Jor Fakkan)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero fondeado alcanzado por un proyectil a 13 mn de Jor Fakkan",
+   "detalle": "UKMTO, con datos del oficial de protección de la compañía: tripulación a salvo y sin daños ambientales; buque sin identificar.",
+   "fuente": "Arab News (UKMTO)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "EE. UU. inutiliza el petrolero FOGAS por intentar romper el bloqueo",
+   "detalle": "Según CENTCOM, un avión estadounidense dejó sin propulsión al petrolero de bandera angoleña tras ignorar las instrucciones; no constan víctimas.",
+   "fuente": "Gulf News (CENTCOM)",
+   "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que dos petroleros más chocaron con minas",
+   "detalle": "La Guardia Revolucionaria y la Armada iraní hablan de incendios en una ruta sur «no autorizada» y al este del estrecho; sin buques identificados ni confirmación independiente.",
+   "fuente": "Arab News (Tasnim, IRNA)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Mar Rojo (Farasan)",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque hutí contra la central eléctrica de la isla de Farasan",
+   "detalle": "La coalición saudí informa del ataque un día después del misil contra el muelle del puerto; sin víctimas notificadas ni detalle de daños.",
+   "fuente": "24 News HD (AFP, coalición saudí)",
+   "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+   "paso": "yeda",
+   "fiab": "C2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Arab News: un proyectil alcanza un petrolero frente a Jor Fakkan (UKMTO) y reivindicaciones iraníes sobre minas",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+  },
+  {
+   "t": "Gulf News: directo del conflicto (UKMTO, CENTCOM y ataque a la torre Al Faisaliah)",
+   "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
+  },
+  {
+   "t": "24 News HD (AFP): los hutíes atacan una torre en Riad y la central eléctrica de Farasan",
+   "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

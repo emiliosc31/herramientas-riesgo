@@ -1,0 +1,192 @@
+{
+ "id": "semanal-2026-11-30",
+ "tipo": "semanal",
+ "fecha": "2026-11-30",
+ "desde": "2026-11-24",
+ "hasta": "2026-11-30",
+ "titulo": "Informe semanal · del 24 al 30 de noviembre de 2026",
+ "sintesis": "Semana dominada por la escalada entre los hutíes y Arabia Saudí: amenaza y ataques a los puertos saudíes del Mar Rojo, y confirmación de nuevos ataques en Ormuz. El tráfico por Bab el-Mandeb y Suez sigue recuperándose pese a todo.",
+ "alerta": "Los puertos saudíes del Mar Rojo pasan a nivel alto: los hutíes los declararon objetivo el 25 de noviembre y atacaron Jazán y Yeda.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "25 de noviembre: los hutíes amenazan Yeda, Jazán, Yanbu y el puerto industrial Rey Fahd si se ataca Hodeida, y piden a las navieras que saquen sus buques.",
+    "24 y 25 de noviembre: UKMTO reclasifica un incidente del 22 como tres ataques a petroleros en Ormuz, más un granelero alcanzado frente a EAU.",
+    "26 de noviembre: ataques reivindicados contra Jazán, Yeda y la refinería de Ras Tanura. Las navieras mantienen las escalas en Yeda, pero con recargos.",
+    "26 de noviembre: Lloyd's List Intelligence cuenta 318 tránsitos por Suez en la semana del 16 al 22, un 28 % por debajo del nivel previo a la crisis en toneladas."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Sacar la carga del Golfo por los puertos saudíes del Mar Rojo, la alternativa para evitar Ormuz, ya no es una vía segura: pasa a riesgo alto. Desde Jebel Ali, todas las rutas siguen en crítico porque cruzan Ormuz.",
+    "Para Asia, la recomendación no cambia: Suez solo para buques sin vínculos saudíes u occidentales y con seguro de guerra contratado; el Cabo para el resto."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones de la semana",
+   "vinetas": [
+    "Clientes con carga en el Golfo: revisar con su transitario la ruta prevista y las cláusulas de desvío antes de cada embarque.",
+    "Clientes con carga desde Asia: confirmar si la naviera ha vuelto a Suez y con qué recargo de guerra.",
+    "Todos: revisar la cobertura de guerra y huelgas de la carga."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-11-26",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque hutí a los puertos saudíes de Jazán y Yeda",
+   "detalle": "Los hutíes reivindican ataques contra Jazán y Yeda y contra la refinería de Ras Tanura, tras amenazar a los puertos saudíes del Mar Rojo.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/oil-bounces-as-houthi-saudi-strikes-escalate",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-26",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Las navieras siguen en Yeda, pero suben precios",
+   "detalle": "Tras la amenaza hutí a los puertos saudíes del Mar Rojo, las líneas mantienen las escalas en Yeda con recargos.",
+   "fuente": "Enterprise",
+   "url": "https://enterpriseam.com/ksa/2026/11/26/shipping-lines-stay-in-jeddah-but-raise-prices-as-houthis-threaten-saudi-red-sea-ports/",
+   "paso": "yeda",
+   "fiab": "B2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/oil-bounces-as-houthi-saudi-strikes-escalate"
+  },
+  {
+   "t": "Enterprise",
+   "url": "https://enterpriseam.com/ksa/2026/11/26/shipping-lines-stay-in-jeddah-but-raise-prices-as-houthis-threaten-saudi-red-sea-ports/"
+  },
+  {
+   "t": "Lloyd's List Intelligence",
+   "url": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---26-november-2026"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

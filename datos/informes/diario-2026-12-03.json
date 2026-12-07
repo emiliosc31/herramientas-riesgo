@@ -1,0 +1,157 @@
+{
+ "id": "diario-2026-12-03",
+ "tipo": "diario",
+ "fecha": "2026-12-03",
+ "desde": "2026-12-01",
+ "hasta": "2026-12-03",
+ "titulo": "Informe diario · 3 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel. No hemos encontrado incidentes nuevos en las fuentes abiertas consultadas desde el 1 de diciembre. Ormuz sigue en crítico y el Mar Rojo, en alto por el conflicto entre los hutíes y Arabia Saudí.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Situación",
+   "texto": [
+    "La situación se mantiene como al cierre de noviembre. El riesgo más alto sigue en Ormuz, donde los ataques a petroleros continúan, y en los puertos saudíes del Mar Rojo, amenazados por los hutíes desde el 25 de noviembre.",
+    "En la ruta Asia–Algeciras, el paso por Suez sigue siendo viable para buques sin vínculos saudíes u occidentales, con seguro de guerra caro. Para el resto, el Cabo de Buena Esperanza sigue siendo la opción de menor riesgo."
+   ]
+  },
+  {
+   "titulo": "A vigilar hoy",
+   "vinetas": [
+    "Cualquier ataque efectivo contra Yeda, Jazán o Yanbu: subiría de nuevo el riesgo de la ruta desde puertos saudíes.",
+    "Avisos de UKMTO en el Golfo de Adén: dos intentos de abordaje en noviembre y posible uso de buques nodriza.",
+    "Avisos de la Autoridad del Canal de Panamá al empezar la estación seca.",
+    "Temporales en el Estrecho: en invierno cancelan salidas en Algeciras y Tánger Med."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [],
+ "fuentes": [
+  {
+   "t": "UKMTO",
+   "url": "https://www.ukmto.org"
+  },
+  {
+   "t": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/houthis-threaten-saudi-ports-as-four-ships-attacked-near-hormuz"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

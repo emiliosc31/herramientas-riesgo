@@ -1,0 +1,332 @@
+{
+ "id": "mensual-2026-11",
+ "tipo": "mensual",
+ "fecha": "2026-11-30",
+ "desde": "2026-11-01",
+ "hasta": "2026-11-30",
+ "titulo": "Informe mensual · noviembre de 2026",
+ "sintesis": "Noviembre cierra con dos frentes abiertos en Oriente Medio, Ormuz y el Mar Rojo, y con el regreso de las navieras a Suez. La piratería somalí repunta en el Golfo de Adén y el Estrecho de Singapur vuelve a registrar robos. En Algeciras, el riesgo principal sigue siendo la contaminación de contenedores procedentes de Sudamérica.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Situación general",
+   "texto": [
+    "Ormuz sigue en nivel crítico: según datos marítimos citados por Le Temps, los ataques en el estrecho y su entorno se duplicaron en octubre y noviembre respecto a los siete meses anteriores. En noviembre hubo ataques confirmados los días 11, 15 y 22.",
+    "En el Mar Rojo, el conflicto entre los hutíes y Arabia Saudí se extiende a los puertos saudíes. Aun así, el tráfico por Bab el-Mandeb lleva siete semanas creciendo y las navieras vuelven a Suez: Evergreen el 8 de noviembre y ONE el 15."
+   ]
+  },
+  {
+   "titulo": "Por corredor",
+   "vinetas": [
+    "Asia → Algeciras: Suez vuelve a ser viable con condiciones (alto); el Cabo sigue siendo la opción de menor riesgo (moderado), con unos 9 días más.",
+    "Golfo Pérsico y Península Arábiga: crítico desde dentro del Golfo; la salida por puertos saudíes del Mar Rojo deja de ser una alternativa segura.",
+    "Sudamérica pacífica y Caribe: el riesgo dominante es el crimen organizado en origen; Panamá alivió sus restricciones el 9 de noviembre.",
+    "Sudamérica atlántica: sin amenaza armada en ruta; vigilar la contaminación en origen.",
+    "Norte de África: hachís en camiones desde Tánger Med y temporales en invierno.",
+    "África occidental: nodo creciente de cocaína hacia Europa; nuevo corredor del panel."
+   ]
+  },
+  {
+   "titulo": "Piratería y robo armado",
+   "texto": [
+    "Golfo de Adén: intentos de abordaje los días 17 y 20 de noviembre frente a Al Mukalla, repelidos por equipos de seguridad. El 29 de octubre, piratas somalíes secuestraron un dhow iraní que podía servir de buque nodriza; la Armada india lo liberó el 2 de noviembre.",
+    "Estrecho de Singapur: tres abordajes a buques en marcha entre el 2 y el 10 de noviembre, tras diez meses tranquilos."
+   ]
+  },
+  {
+   "titulo": "Crimen organizado y Algeciras",
+   "texto": [
+    "La Operación Uroboros (22 de octubre) mostró de nuevo la colaboración de estibadores en la extracción de cocaína de contenedores de Sudamérica. Para las empresas que importan por Algeciras, el riesgo principal sigue siendo la contaminación de la carga, no la ruta."
+   ]
+  },
+  {
+   "titulo": "Perspectivas para diciembre",
+   "vinetas": [
+    "Panamá: empieza la estación seca; posibles nuevas restricciones de calado o de tránsitos.",
+    "Estrecho de Gibraltar: temporada de temporales, con cancelaciones y cierres a camiones.",
+    "Mar Rojo: riesgo de ataques efectivos contra puertos saudíes y de nuevos recargos de guerra.",
+    "Ormuz: sin señales de mejora."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-11-26",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque hutí a los puertos saudíes de Jazán y Yeda",
+   "detalle": "Los hutíes reivindican ataques contra Jazán y Yeda y contra la refinería de Ras Tanura, tras amenazar a los puertos saudíes del Mar Rojo.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/oil-bounces-as-houthi-saudi-strikes-escalate",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-26",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Las navieras siguen en Yeda, pero suben precios",
+   "detalle": "Tras la amenaza hutí a los puertos saudíes del Mar Rojo, las líneas mantienen las escalas en Yeda con recargos.",
+   "fuente": "Enterprise",
+   "url": "https://enterpriseam.com/ksa/2026/11/26/shipping-lines-stay-in-jeddah-but-raise-prices-as-houthis-threaten-saudi-red-sea-ports/",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-22",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Tres petroleros atacados en Ormuz y un granelero frente a EAU",
+   "detalle": "UKMTO reclasificó un incidente previo como tres ataques distintos y emitió tres avisos el 24 de noviembre.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/houthis-threaten-saudi-ports-as-four-ships-attacked-near-hormuz",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-20",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Esquife armado dispara contra un granelero",
+   "detalle": "A unas 95 mn al suroeste de Al Mukalla. El equipo de seguridad a bordo respondió con disparos de advertencia.",
+   "fuente": "Safety4Sea (UKMTO)",
+   "url": "https://safety4sea.com/armed-skiff-fires-shots-at-bulk-carrier-off-yemen/",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-11-17",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Intento de abordaje a un carguero",
+   "detalle": "Esquife con armas y escalas a unas 50 mn al suroeste de Al Mukalla. Disparo de advertencia; el esquife se retiró.",
+   "fuente": "ShipUniverse (UKMTO)",
+   "url": "https://www.shipuniverse.com/?p=28113",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-11-16",
+   "zona": "Índico (Socotra)",
+   "tipo": "Piratería",
+   "titulo": "Cuatro hombres armados se aproximan a un petrolero",
+   "detalle": "Aproximación al este de Socotra notificada por UKMTO.",
+   "fuente": "Bernama",
+   "url": "https://www.bernama.com/tv/news.php?id=2635105",
+   "paso": "aden",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-15",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero atacado al aproximarse a Ormuz",
+   "detalle": "UKMTO cita a las autoridades marítimas indias; la tripulación está a salvo. Irán reivindica además impactos de minas en el corredor sur.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking?linkId=1038191914",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-11",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil",
+   "detalle": "El DOMINICA PROSPERITY sufrió un incendio tras el impacto, 14 mn al noroeste de Ras al Khaimah.",
+   "fuente": "UANI",
+   "url": "https://www.unitedagainstnucleariran.com/node/46600",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-11-10",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Seis atracadores atan a un tripulante en un petrolero",
+   "detalle": "Abordaje de madrugada en el canal Phillip a un petrolero con bandera de Islas Marshall.",
+   "fuente": "Safety4Sea (ReCAAP)",
+   "url": "https://safety4sea.com/six-armed-robbers-tie-up-seafarer-during-singapore-strait-boarding/",
+   "paso": "malaca",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-11-02",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Tripulante herido en el abordaje de un granelero",
+   "detalle": "Primero de tres abordajes en marcha en ocho días; ReCAAP emitió una alerta.",
+   "fuente": "Marine Insight",
+   "url": "https://www.marineinsight.com/one-of-the-worlds-busiest-shipping-lanes-sees-three-robberies-in-eight-days/",
+   "paso": "malaca",
+   "fiab": "A2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/oil-bounces-as-houthi-saudi-strikes-escalate"
+  },
+  {
+   "t": "Enterprise",
+   "url": "https://enterpriseam.com/ksa/2026/11/26/shipping-lines-stay-in-jeddah-but-raise-prices-as-houthis-threaten-saudi-red-sea-ports/"
+  },
+  {
+   "t": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/houthis-threaten-saudi-ports-as-four-ships-attacked-near-hormuz"
+  },
+  {
+   "t": "Safety4Sea (UKMTO)",
+   "url": "https://safety4sea.com/armed-skiff-fires-shots-at-bulk-carrier-off-yemen/"
+  },
+  {
+   "t": "ShipUniverse (UKMTO)",
+   "url": "https://www.shipuniverse.com/?p=28113"
+  },
+  {
+   "t": "Bernama",
+   "url": "https://www.bernama.com/tv/news.php?id=2635105"
+  },
+  {
+   "t": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking?linkId=1038191914"
+  },
+  {
+   "t": "UANI",
+   "url": "https://www.unitedagainstnucleariran.com/node/46600"
+  },
+  {
+   "t": "Safety4Sea (ReCAAP)",
+   "url": "https://safety4sea.com/six-armed-robbers-tie-up-seafarer-during-singapore-strait-boarding/"
+  },
+  {
+   "t": "Marine Insight",
+   "url": "https://www.marineinsight.com/one-of-the-worlds-busiest-shipping-lanes-sees-three-robberies-in-eight-days/"
+  },
+  {
+   "t": "Le Temps",
+   "url": "https://www.letemps.ch/en/world/middle-east/live-middle-east-attacks-in-and-around-the-strait-of-hormuz-at-their-highest-since-the-start-of-the-war-between-iran-and-the-united-states"
+  },
+  {
+   "t": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/583266.aspx"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

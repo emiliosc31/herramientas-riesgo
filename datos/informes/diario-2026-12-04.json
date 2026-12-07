@@ -1,0 +1,296 @@
+{
+ "id": "diario-2026-12-04",
+ "tipo": "diario",
+ "fecha": "2026-12-04",
+ "desde": "2026-12-03",
+ "hasta": "2026-12-04",
+ "titulo": "Informe diario · 4 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero con ataques en dos rutas hacia Algeciras: dos buques alcanzados al salir de Ormuz (1 y 2 de diciembre) y el abordaje pirata del portacontenedores MARSA VIRGO en el Golfo de Adén (28 de noviembre), que no figuraba en el informe anterior. Panamá rebajará el calado neopanamax a 49 pies desde el 27 de diciembre, y siguen las grandes incautaciones de cocaína en Ecuador y Ghana.",
+ "alerta": "Ataques en rutas hacia Algeciras: el petrolero LEADER (dron, 1 de diciembre) y el metanero GLASGOW (proyectil, 2 de diciembre) fueron alcanzados al salir de Ormuz, y seis piratas abordaron el portacontenedores MARSA VIRGO en el Golfo de Adén el 28 de noviembre. Sin víctimas en ninguno de los tres casos.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Ormuz: UKMTO confirmó que un proyectil alcanzó el metanero GLASGOW, con bandera de Liberia, al salir del estrecho el 2 de diciembre; el día anterior un dron atacó el petrolero LEADER. Según prensa estadounidense, los enfrentamientos entre EE. UU. e Irán en la zona son los más intensos desde el verano y al menos 15 mercantes han sido atacados desde mediados de noviembre.",
+    "Golfo de Adén: seis piratas armados abordaron el MARSA VIRGO, portacontenedores de armador emiratí, a unas 64 mn de Balhaf. La tripulación (19) se encerró en la ciudadela y los asaltantes se fueron antes de que llegaran un destructor japonés y una fragata neerlandesa de la CTF 151.",
+    "Mar Rojo: no hemos encontrado ataques confirmados a puertos saudíes después del 26 de noviembre; sí alarmas en Jazán y lanzamientos de drones interceptados el 2 de diciembre.",
+    "Panamá: la ACP bajará el calado máximo de las esclusas neopanamax de 50 a 49 pies desde el 27 de diciembre por la falta de lluvia; mantiene 34 tránsitos diarios.",
+    "Origen: 1.078 kg de cocaína en cajas de fruta hacia Países Bajos en Posorja (Ecuador, 1 de diciembre) y récord de 2,75 t en el puerto de Tema (Ghana, 28 de noviembre). Se registran además, con retraso, 153 kg en Santos con destino a Marruecos (15 de noviembre) y la detención de dos trabajadores con 53,8 kg en una terminal de Algeciras (difundida el 24 de noviembre)."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Las rutas desde el Golfo que cruzan Ormuz siguen siendo las más expuestas; los ataques ya no se limitan a petroleros. En el Golfo de Adén, el abordaje del MARSA VIRGO confirma que los piratas somalíes llegan a subir a buques mercantes grandes: afecta a las rutas Asia–Suez, Golfo–Suez y Salalah–Suez.",
+    "Para Sudamérica pacífica vía Panamá, el recorte de calado puede obligar a aligerar carga en buques neopanamax a partir del 27 de diciembre. El riesgo de contaminación de contenedores en origen sigue alto en Ecuador y en África occidental."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Golfo Pérsico: mantener la salida por Omán o el aplazamiento siempre que sea posible y confirmar la cobertura de riesgo de guerra antes de cada escala.",
+    "Golfo de Adén: aplicar las BMP, notificar a UKMTO, tener la ciudadela lista y valorar seguridad armada en buques lentos o de bajo francobordo.",
+    "Panamá: revisar el calado previsto de los buques que lleguen después del 27 de diciembre y reservar tránsito con antelación.",
+    "Contenedores desde Ecuador, Tema y Santos: reforzar precintos, inspecciones y control de acceso a la carga refrigerada."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-02",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero GLASGOW alcanzado por un proyectil al salir de Ormuz",
+   "detalle": "UKMTO confirmó el impacto (aviso 229-26); tripulación a salvo, daños sin determinar.",
+   "fuente": "gCaptain (UKMTO)",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-02",
+   "zona": "Canal de Panamá",
+   "tipo": "Operativo",
+   "titulo": "La ACP rebaja el calado neopanamax a 49 pies",
+   "detalle": "Efectivo el 27 de diciembre por la escasa lluvia de noviembre; se mantienen 34 tránsitos diarios.",
+   "fuente": "gCaptain (ACP)",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+   "paso": "panama",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-01",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque con dron al petrolero LEADER al salir de Ormuz",
+   "detalle": "Buque con bandera de Liberia y diez tripulantes indios, todos a salvo según el Gobierno indio.",
+   "fuente": "All India Radio (Gobierno de la India)",
+   "url": "https://newsonair.gov.in/liberia-flagged-tanker-carrying-10-indian-seafarers-targeted-in-strait-of-hormuz-union-minister-sarbananda-sonowal/",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-01",
+   "zona": "Ecuador (Posorja)",
+   "tipo": "Crimen organizado",
+   "titulo": "1.078 kg de cocaína en cajas de fruta con destino a Países Bajos",
+   "detalle": "Operativo policial en dos contenedores; la droga iba impregnada en el cartón de las cajas.",
+   "fuente": "Vistazo",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-11-28",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Piratas abordan el portacontenedores MARSA VIRGO",
+   "detalle": "Seis asaltantes armados a unas 64 mn de Balhaf; tripulación en la ciudadela, sin heridos. Huyeron antes de llegar la CTF 151.",
+   "fuente": "Combined Maritime Forces",
+   "url": "https://combinedmaritimeforces.com/2026/12/01/ctf-151-responds-to-gulf-of-aden-piracy-attack/",
+   "paso": "aden",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-11-28",
+   "zona": "Tema (Ghana)",
+   "tipo": "Crimen organizado",
+   "titulo": "Récord de 2,75 t de cocaína en el puerto de Tema",
+   "detalle": "NACOC y BNI detienen a cinco extranjeros tras una semana de vigilancia; buscan colaboradores locales.",
+   "fuente": "GBC (NACOC)",
+   "url": "https://www.gbcghanaonline.com/general/nacoc-bni-tema-cocaine/2026/",
+   "paso": "origen_afro",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-11-24",
+   "zona": "Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "Dos trabajadores portuarios detenidos con 53,8 kg de cocaína",
+   "detalle": "Operación KADOS en la terminal de APM: sacaban la droga de un contenedor por el método del «gancho ciego». Difundido el 24 de noviembre.",
+   "fuente": "Diario Área",
+   "url": "https://www.diarioarea.com/puerto-algeciras/detenidos-trabajadores-puerto-algeciras-presuntamente-extraian-mas-53-kilos-cocaina-contenedor/",
+   "paso": "algeciras",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-11-15",
+   "zona": "Santos (Brasil)",
+   "tipo": "Crimen organizado",
+   "titulo": "153 kg de cocaína con destino a Marruecos",
+   "detalle": "La Policía Federal halló la droga y señales de manipulación en contenedores frigoríficos de un buque.",
+   "fuente": "Policía Federal de Brasil",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-apreende-153-kg-de-cocaina-no-porto-de-santos",
+   "paso": "origen_sudam",
+   "fiab": "A1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "gCaptain (UKMTO): metanero GLASGOW",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz"
+  },
+  {
+   "t": "All India Radio: petrolero LEADER",
+   "url": "https://newsonair.gov.in/liberia-flagged-tanker-carrying-10-indian-seafarers-targeted-in-strait-of-hormuz-union-minister-sarbananda-sonowal/"
+  },
+  {
+   "t": "Anadolu: UKMTO sobre el ataque al metanero",
+   "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-while-exiting-strait-of-hormuz-uk-maritime-agency-says/4145593"
+  },
+  {
+   "t": "Times of Israel: intensidad de los combates en Ormuz",
+   "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/amp/"
+  },
+  {
+   "t": "Combined Maritime Forces: MARSA VIRGO",
+   "url": "https://combinedmaritimeforces.com/2026/12/01/ctf-151-responds-to-gulf-of-aden-piracy-attack/"
+  },
+  {
+   "t": "Daily News Egypt: MARSA VIRGO",
+   "url": "https://africa.dailynewsegypt.com/gulf-of-aden-hijack-marsa-virgo/"
+  },
+  {
+   "t": "House of Saud: alarmas en Jazán (2 de diciembre)",
+   "url": "https://houseofsaud.com/houthi-two-axis-attack-saudi-dec2/"
+  },
+  {
+   "t": "gCaptain (ACP): calado de Panamá",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/"
+  },
+  {
+   "t": "Vistazo: cocaína en Posorja",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380"
+  },
+  {
+   "t": "GBC: cocaína en Tema",
+   "url": "https://www.gbcghanaonline.com/general/nacoc-bni-tema-cocaine/2026/"
+  },
+  {
+   "t": "Policía Federal de Brasil: Santos",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-apreende-153-kg-de-cocaina-no-porto-de-santos"
+  },
+  {
+   "t": "Diario Área: detenidos en Algeciras",
+   "url": "https://www.diarioarea.com/puerto-algeciras/detenidos-trabajadores-puerto-algeciras-presuntamente-extraian-mas-53-kilos-cocaina-contenedor/"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

@@ -1,0 +1,357 @@
+{
+ "id": "semanal-2026-12-06",
+ "tipo": "semanal",
+ "fecha": "2026-12-06",
+ "desde": "2026-11-30",
+ "hasta": "2026-12-06",
+ "titulo": "Informe semanal · del 30 de noviembre al 6 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero la semana más intensa en Ormuz desde el verano: al menos seis buques alcanzados entre el 1 y el 6 de diciembre, y los ataques se extienden a los fondeaderos de Fujairah, Dibba y Jor Fakkan, en el Golfo de Omán. Los hutíes siguen golpeando la isla saudí de Farasan y Panamá anunció un recorte de calado para el 27 de diciembre.",
+ "alerta": "Ataques en una ruta hacia Algeciras: al menos seis buques alcanzados por drones o proyectiles junto a Ormuz y en los fondeaderos del Golfo de Omán entre el 1 y el 6 de diciembre, uno de ellos con tripulantes heridos (Fujairah, 4 de diciembre).",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "1 y 2 de diciembre: el petrolero LEADER (dron) y el metanero GLASGOW (proyectil) son alcanzados al salir de Ormuz; tripulaciones a salvo.",
+    "4 a 6 de diciembre: tres petroleros fondeados alcanzados frente a Fujairah (con heridos), Dibba y Jor Fakkan, más otro a 18 mn de Fujairah el día 5. La India confirma el ataque a su petrolero DESH VIRAAT.",
+    "Irán afirma en varias ocasiones que petroleros chocaron con minas en Ormuz, sin confirmación independiente; EE. UU. inutiliza el petrolero FOGAS por intentar romper su bloqueo (6 de diciembre).",
+    "Mar Rojo: misil hutí contra el muelle del puerto de Farasan (5 de diciembre) y ataque a la central eléctrica de la isla (6 de diciembre); los hutíes golpean también Riad.",
+    "Panamá: la ACP rebaja el calado neopanamax de 50 a 49 pies desde el 27 de diciembre por la sequía (2 de diciembre).",
+    "Ecuador: 1.078 kg de cocaína en cajas de fruta con destino a Países Bajos intervenidos en Posorja (1 de diciembre)."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Ormuz no solo sigue en crítico: el riesgo ya no se limita al tránsito por el estrecho y alcanza a los fondeaderos de espera de la costa oriental de Emiratos. Desde Jebel Ali, todas las rutas siguen expuestas; la salida por Salalah evita esta zona a cambio de cruzar el Golfo de Adén, donde la piratería sigue activa.",
+    "Para Asia y Sudamérica la valoración no cambia. En la ruta por Panamá, el recorte de calado puede obligar a reducir carga en los buques más grandes a partir de finales de mes."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones de la semana",
+   "vinetas": [
+    "Clientes con carga en el Golfo: reducir al mínimo las esperas fondeadas frente a Emiratos, valorar la salida por Omán y revisar las cláusulas de desvío y la cobertura de guerra antes de cada embarque.",
+    "Clientes con carga desde Yeda o Jazán: confirmar con la naviera los planes de contingencia y los recargos.",
+    "Clientes con carga por Panamá: comprobar con la naviera si el calado de 49 pies afecta a sus buques a partir del 27 de diciembre."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán (Jor Fakkan)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero fondeado alcanzado por un proyectil a 13 mn de Jor Fakkan",
+   "detalle": "UKMTO, con datos del oficial de protección de la compañía: tripulación a salvo y sin daños ambientales; buque sin identificar.",
+   "fuente": "Arab News (UKMTO)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "EE. UU. inutiliza el petrolero FOGAS por intentar romper el bloqueo",
+   "detalle": "Según CENTCOM, un avión estadounidense dejó sin propulsión al petrolero de bandera angoleña tras ignorar las instrucciones; no constan víctimas.",
+   "fuente": "Gulf News (CENTCOM)",
+   "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que dos petroleros más chocaron con minas",
+   "detalle": "La Guardia Revolucionaria y la Armada iraní hablan de incendios en una ruta sur «no autorizada» y al este del estrecho; sin buques identificados ni confirmación independiente.",
+   "fuente": "Arab News (Tasnim, IRNA)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Mar Rojo (Farasan)",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque hutí contra la central eléctrica de la isla de Farasan",
+   "detalle": "La coalición saudí informa del ataque un día después del misil contra el muelle del puerto; sin víctimas notificadas ni detalle de daños.",
+   "fuente": "24 News HD (AFP, coalición saudí)",
+   "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+   "paso": "yeda",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 18 mn de Fujairah",
+   "detalle": "UKMTO (aviso 233-26): el incendio se extinguió y la tripulación está a salvo; segundo impacto frente a Fujairah en dos días.",
+   "fuente": "gCaptain (UKMTO)",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Golfo de Omán (Dibba)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil contra un petrolero fondeado frente a Dibba",
+   "detalle": "A unas 15 mn al este de Dibba; UKMTO recibió el aviso con retraso de fuentes militares y desconoce el estado del buque y la tripulación.",
+   "fuente": "Times of Israel (Reuters, UKMTO)",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La India confirma el ataque al petrolero DESH VIRAAT",
+   "detalle": "Petrolero de bandera india alcanzado por un proyectil; sus 33 tripulantes están a salvo. No consta si es el buque atacado frente a Fujairah el día 4.",
+   "fuente": "Gulf News (Ministerio de Puertos de la India)",
+   "url": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que cinco petroleros explotaron al intentar cruzar Ormuz",
+   "detalle": "Reivindicación iraní recogida por la prensa, sin buques identificados ni confirmación independiente.",
+   "fuente": "Times of Israel",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Mar Rojo (Farasan)",
+   "tipo": "Geopolítico",
+   "titulo": "Misil hutí contra el muelle del puerto saudí de Farasan",
+   "detalle": "La coalición saudí habla de daños limitados y sin víctimas, y anuncia represalias; es el tercer puerto saudí del Mar Rojo atacado en diez días.",
+   "fuente": "Al Jazeera (coalición saudí)",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "paso": "yeda",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-04",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil frente a Fujairah",
+   "detalle": "UKMTO reclasificó como ataque el incendio en la sala de máquinas de un petrolero fondeado a unas 9 mn al este de Fujairah; varios tripulantes heridos.",
+   "fuente": "Middle East Eye (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-03",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que tres petroleros chocaron con minas en Ormuz",
+   "detalle": "Reivindicación de la Armada de la Guardia Revolucionaria (dos casos al norte de Jasab y uno frente a Musandam), sin confirmación independiente.",
+   "fuente": "Rudaw (Tasnim)",
+   "url": "https://www.rudaw.net/english/categories/middleeast/1080453",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-02",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero GLASGOW alcanzado por un proyectil al salir de Ormuz",
+   "detalle": "UKMTO confirmó el impacto (aviso 229-26); tripulación a salvo, daños sin determinar.",
+   "fuente": "gCaptain (UKMTO)",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-02",
+   "zona": "Canal de Panamá",
+   "tipo": "Operativo",
+   "titulo": "La ACP rebaja el calado neopanamax a 49 pies",
+   "detalle": "Efectivo el 27 de diciembre por la escasa lluvia de noviembre; se mantienen 34 tránsitos diarios.",
+   "fuente": "gCaptain (ACP)",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+   "paso": "panama",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-01",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque con dron al petrolero LEADER al salir de Ormuz",
+   "detalle": "Buque con bandera de Liberia y diez tripulantes indios, todos a salvo según el Gobierno indio.",
+   "fuente": "All India Radio (Gobierno de la India)",
+   "url": "https://newsonair.gov.in/liberia-flagged-tanker-carrying-10-indian-seafarers-targeted-in-strait-of-hormuz-union-minister-sarbananda-sonowal/",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-01",
+   "zona": "Ecuador (Posorja)",
+   "tipo": "Crimen organizado",
+   "titulo": "1.078 kg de cocaína en cajas de fruta con destino a Países Bajos",
+   "detalle": "Operativo policial en dos contenedores; la droga iba impregnada en el cartón de las cajas.",
+   "fuente": "Vistazo",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "All India Radio: ataque al petrolero LEADER",
+   "url": "https://newsonair.gov.in/liberia-flagged-tanker-carrying-10-indian-seafarers-targeted-in-strait-of-hormuz-union-minister-sarbananda-sonowal/"
+  },
+  {
+   "t": "gCaptain: el metanero GLASGOW alcanzado en Ormuz (UKMTO)",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz"
+  },
+  {
+   "t": "Middle East Eye: petrolero alcanzado frente a Fujairah, con heridos (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured"
+  },
+  {
+   "t": "gCaptain: petrolero alcanzado frente a Emiratos (UKMTO 233-26)",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+  },
+  {
+   "t": "Arab News: petrolero alcanzado frente a Jor Fakkan (UKMTO)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+  },
+  {
+   "t": "Al Jazeera: los hutíes atacan un puerto saudí del Mar Rojo",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+  },
+  {
+   "t": "gCaptain: Panamá rebaja el calado neopanamax (ACP)",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/"
+  },
+  {
+   "t": "Vistazo: una tonelada de cocaína en Posorja",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
