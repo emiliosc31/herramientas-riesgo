@@ -1,0 +1,1063 @@
+{
+ "asof": "2026-12-07",
+ "pasos": [
+  {
+   "id": "malaca",
+   "paso": "Estrechos de Malaca y Singapur",
+   "corredores": [
+    "asia"
+   ],
+   "nivel": 2,
+   "riesgo": "Robo armado a bordo",
+   "resumen": "Repunte en noviembre tras diez meses tranquilos: tres buques abordados en marcha en el carril este del dispositivo de separación de tráfico (2, 4 y 10 de noviembre), un tripulante herido.",
+   "fecha": "2026-11-12",
+   "fuente": "ReCAAP ISC vía Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/piracy/crew-member-injured-in-singapore-strait-ship-robbery",
+   "lat": 1.2,
+   "lon": 103.8,
+   "fiab": "A2"
+  },
+  {
+   "id": "ormuz",
+   "paso": "Estrecho de Ormuz",
+   "corredores": [
+    "golfo"
+   ],
+   "nivel": 4,
+   "riesgo": "Guerra (Irán)",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos seis buques alcanzados entre el 1 y el 6 de diciembre (LEADER, GLASGOW y cuatro petroleros frente a Fujairah, Dibba y Jor Fakkan, uno con tripulantes heridos); el riesgo alcanza ya a los fondeaderos del Golfo de Omán. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma que varios petroleros chocaron con minas.",
+   "fecha": "2026-12-06",
+   "fuente": "UKMTO vía Arab News",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "lat": 26.5,
+   "lon": 56.4,
+   "fiab": "A2"
+  },
+  {
+   "id": "aden",
+   "paso": "Golfo de Adén y cuenca somalí",
+   "corredores": [
+    "asia",
+    "golfo"
+   ],
+   "nivel": 3,
+   "riesgo": "Piratería somalí",
+   "resumen": "Piratería al alza: seis piratas armados abordaron el portacontenedores MARSA VIRGO a unas 64 mn de Balhaf (28 de noviembre); la tripulación se refugió en la ciudadela y los asaltantes huyeron antes de que llegaran buques de la CTF 151. Antes, dos intentos de abordaje frente a Al Mukalla (17 y 20 de noviembre).",
+   "fecha": "2026-12-01",
+   "fuente": "Combined Maritime Forces (CTF 151)",
+   "url": "https://combinedmaritimeforces.com/2026/12/01/ctf-151-responds-to-gulf-of-aden-piracy-attack/",
+   "lat": 13.0,
+   "lon": 48.5,
+   "fiab": "A1"
+  },
+  {
+   "id": "bab",
+   "paso": "Bab el-Mandeb y Mar Rojo sur",
+   "corredores": [
+    "asia",
+    "golfo"
+   ],
+   "nivel": 3,
+   "riesgo": "Conflicto hutíes–Arabia Saudí",
+   "resumen": "Los hutíes atacaron los puertos saudíes de Jazán y Yeda tras amenazar a todos los puertos saudíes del Mar Rojo. Aun así, el tráfico sube: 320 tránsitos en la semana del 9 al 15 de noviembre, 38% por debajo del nivel previo a la crisis en toneladas.",
+   "fecha": "2026-11-26",
+   "fuente": "Seatrade Maritime / Lloyd's List Intelligence",
+   "url": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---26-november-2026",
+   "lat": 12.6,
+   "lon": 43.3,
+   "fiab": "B2"
+  },
+  {
+   "id": "yeda",
+   "paso": "Puertos saudíes del Mar Rojo",
+   "corredores": [
+    "golfo"
+   ],
+   "nivel": 3,
+   "riesgo": "Ataques hutíes a puertos",
+   "resumen": "Los hutíes señalaron Yeda, Jazán, Yanbu y el puerto industrial Rey Fahd como objetivos y atacaron Jazán y Yeda a finales de noviembre. En la isla de Farasan, un misil alcanzó el muelle del puerto el 5 de diciembre y la central eléctrica fue atacada el 6, según la coalición saudí.",
+   "fecha": "2026-12-06",
+   "fuente": "AFP vía 24 News HD (coalición saudí)",
+   "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+   "lat": 21.5,
+   "lon": 39.15,
+   "fiab": "C2"
+  },
+  {
+   "id": "suez",
+   "paso": "Canal de Suez",
+   "corredores": [
+    "asia",
+    "golfo"
+   ],
+   "nivel": 2,
+   "riesgo": "Exposición indirecta (Mar Rojo)",
+   "resumen": "Vuelta de las navieras: 318 tránsitos del 16 al 22 de noviembre, 28% por debajo del nivel previo a la crisis en toneladas. ONE volvió el 15 de noviembre y Evergreen el 8.",
+   "fecha": "2026-11-26",
+   "fuente": "Lloyd's List Intelligence / Ahram Online",
+   "url": "https://english.ahram.org.eg/News/583266.aspx",
+   "lat": 30.6,
+   "lon": 32.35,
+   "fiab": "B1"
+  },
+  {
+   "id": "cabo",
+   "paso": "Cabo de Buena Esperanza",
+   "corredores": [
+    "asia",
+    "golfo"
+   ],
+   "nivel": 1,
+   "riesgo": "Meteorológico y de duración",
+   "resumen": "Alternativa sin amenaza armada relevante. Añade unos 10 días o más al trayecto Asia–Europa y más tiempo de exposición a mal tiempo.",
+   "fecha": "2026-04-24",
+   "fuente": "FMI PortWatch vía Malay Mail",
+   "url": "https://www.malaymail.com/news/money/2026/05/01/iran-war-redraws-global-sea-routes-pushing-asiaeurope-traffic-around-africa-as-hormuz-and-red-sea-choke/218369",
+   "lat": -34.9,
+   "lon": 20.9,
+   "fiab": "A2"
+  },
+  {
+   "id": "guinea",
+   "paso": "Golfo de Guinea (paso alejado de costa)",
+   "corredores": [
+    "asia",
+    "golfo",
+    "africa_occ"
+   ],
+   "nivel": 2,
+   "riesgo": "Piratería y secuestro",
+   "resumen": "Actividad baja en 2026: dos incidentes en enero–septiembre y ninguno entre julio y septiembre según el IMB. La ruta del Cabo pasa lejos de la costa.",
+   "fecha": "2026-10-15",
+   "fuente": "IMB vía Baird Maritime",
+   "url": "https://www.bairdmaritime.com/amp/story/security/incidents/piracy/somali-hijackings-raise-crew-toll",
+   "lat": 2.0,
+   "lon": 3.0,
+   "fiab": "A2"
+  },
+  {
+   "id": "panama",
+   "paso": "Canal de Panamá",
+   "corredores": [
+    "sudam_oeste"
+   ],
+   "nivel": 2,
+   "riesgo": "Operativo (sequía)",
+   "resumen": "Tras el noviembre más seco registrado en la cuenca, la ACP rebaja el calado máximo en las esclusas neopanamax de 50 a 49 pies desde el 27 de diciembre. Se mantienen 34 tránsitos diarios; posibles nuevos ajustes en la estación seca.",
+   "fecha": "2026-12-02",
+   "fuente": "Autoridad del Canal de Panamá vía gCaptain",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+   "lat": 9.1,
+   "lon": -79.7,
+   "fiab": "A1"
+  },
+  {
+   "id": "origen_sudam",
+   "paso": "Puertos de origen sudamericanos",
+   "corredores": [
+    "sudam_este",
+    "sudam_oeste"
+   ],
+   "nivel": 3,
+   "riesgo": "Crimen organizado (cocaína)",
+   "resumen": "Ecuador sigue siendo el principal punto de salida de cocaína hacia Europa: 1.078 kg en cajas de fruta con destino a Países Bajos intervenidos en Posorja (Guayas) el 1 de diciembre. En Santos, 153 kg en contenedores frigoríficos con destino a Marruecos (15 de noviembre).",
+   "fecha": "2026-12-01",
+   "fuente": "Vistazo (Policía Nacional de Ecuador)",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380",
+   "lat": -2.2,
+   "lon": -79.9,
+   "fiab": "C1"
+  },
+  {
+   "id": "algeciras",
+   "paso": "Puerto de Algeciras",
+   "corredores": [
+    "asia",
+    "golfo",
+    "sudam_este",
+    "sudam_oeste",
+    "norte_africa",
+    "africa_occ"
+   ],
+   "nivel": 3,
+   "riesgo": "Crimen organizado en destino",
+   "resumen": "Operación Uroboros (22 de octubre): 18 detenidos, ocho de ellos estibadores, por sacar cocaína de contenedores procedentes de Sudamérica con la técnica del «gancho perdido».",
+   "fecha": "2026-10-22",
+   "fuente": "Ministerio del Interior",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Desarticulada-una-red-que-introducia-cocaina-por-el-puerto-de-Algeciras-con-la-colaboracion-de-trabajadores-portuarios/",
+   "lat": 36.13,
+   "lon": -5.43,
+   "fiab": "A1"
+  },
+  {
+   "id": "tanger",
+   "paso": "Puerto de Tánger Med (salida hacia Algeciras)",
+   "corredores": [
+    "norte_africa",
+    "africa_occ"
+   ],
+   "nivel": 3,
+   "riesgo": "Crimen organizado (hachís)",
+   "resumen": "Intervenciones frecuentes de hachís oculto en camiones y remolques que embarcan hacia España, entre carga como fruta, pescado o pimientos. En agosto de 2026 las aduanas marroquíes interceptaron un camión antes de embarcar en un ferry hacia un puerto español.",
+   "fecha": "2026-08-03",
+   "fuente": "El Faro de Ceuta",
+   "url": "https://elfarodeceuta.es/interceptan-tanger-med-camion-cargado-hachis-embarcar-espana/",
+   "lat": 35.88,
+   "lon": -5.5,
+   "fiab": "C2"
+  },
+  {
+   "id": "estrecho",
+   "paso": "Estrecho de Gibraltar (cruce marítimo)",
+   "corredores": [
+    "norte_africa"
+   ],
+   "nivel": 2,
+   "riesgo": "Meteorológico (temporales)",
+   "resumen": "En invierno los temporales cancelan salidas y saturan el puerto. Con la borrasca Leonardo (4 de febrero de 2026), Algeciras cerró a los camiones por tener llenas las zonas de estacionamiento y canceló las salidas a Ceuta y Tánger Med.",
+   "fecha": "2026-02-04",
+   "fuente": "El Faro de Ceuta (Autoridad Portuaria)",
+   "url": "https://elfarodeceuta.es/ceuta-alerta-borrasca-leonardo-tiempo-aemet/",
+   "lat": 35.97,
+   "lon": -5.6,
+   "fiab": "B1"
+  },
+  {
+   "id": "origen_afro",
+   "paso": "Puertos de África occidental",
+   "corredores": [
+    "africa_occ"
+   ],
+   "nivel": 3,
+   "riesgo": "Crimen organizado (cocaína)",
+   "resumen": "Nodo creciente del tráfico de cocaína hacia Europa. Récord en Ghana: 2,75 t intervenidas en el puerto de Tema el 28 de noviembre, con cinco extranjeros detenidos. La UE refuerza el control de contenedores en Tema, Lomé, Cotonú, Dakar y Abiyán.",
+   "fecha": "2026-11-29",
+   "fuente": "NACOC vía GBC",
+   "url": "https://www.gbcghanaonline.com/general/nacoc-bni-tema-cocaine/2026/",
+   "lat": 5.63,
+   "lon": 0.0,
+   "fiab": "A1"
+  }
+ ],
+ "incidentes": [
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán (Jor Fakkan)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero fondeado alcanzado por un proyectil a 13 mn de Jor Fakkan",
+   "detalle": "UKMTO, con datos del oficial de protección de la compañía: tripulación a salvo y sin daños ambientales; buque sin identificar.",
+   "fuente": "Arab News (UKMTO)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "EE. UU. inutiliza el petrolero FOGAS por intentar romper el bloqueo",
+   "detalle": "Según CENTCOM, un avión estadounidense dejó sin propulsión al petrolero de bandera angoleña tras ignorar las instrucciones; no constan víctimas.",
+   "fuente": "Gulf News (CENTCOM)",
+   "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que dos petroleros más chocaron con minas",
+   "detalle": "La Guardia Revolucionaria y la Armada iraní hablan de incendios en una ruta sur «no autorizada» y al este del estrecho; sin buques identificados ni confirmación independiente.",
+   "fuente": "Arab News (Tasnim, IRNA)",
+   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Mar Rojo (Farasan)",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque hutí contra la central eléctrica de la isla de Farasan",
+   "detalle": "La coalición saudí informa del ataque un día después del misil contra el muelle del puerto; sin víctimas notificadas ni detalle de daños.",
+   "fuente": "24 News HD (AFP, coalición saudí)",
+   "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+   "paso": "yeda",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 18 mn de Fujairah",
+   "detalle": "UKMTO (aviso 233-26): el incendio se extinguió y la tripulación está a salvo; segundo impacto frente a Fujairah en dos días.",
+   "fuente": "gCaptain (UKMTO)",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Golfo de Omán (Dibba)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil contra un petrolero fondeado frente a Dibba",
+   "detalle": "A unas 15 mn al este de Dibba; UKMTO recibió el aviso con retraso de fuentes militares y desconoce el estado del buque y la tripulación.",
+   "fuente": "Times of Israel (Reuters, UKMTO)",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La India confirma el ataque al petrolero DESH VIRAAT",
+   "detalle": "Petrolero de bandera india alcanzado por un proyectil; sus 33 tripulantes están a salvo. No consta si es el buque atacado frente a Fujairah el día 4.",
+   "fuente": "Gulf News (Ministerio de Puertos de la India)",
+   "url": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que cinco petroleros explotaron al intentar cruzar Ormuz",
+   "detalle": "Reivindicación iraní recogida por la prensa, sin buques identificados ni confirmación independiente.",
+   "fuente": "Times of Israel",
+   "url": "https://timesofisrael.com/liveblog-december-05-2026",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-05",
+   "zona": "Mar Rojo (Farasan)",
+   "tipo": "Geopolítico",
+   "titulo": "Misil hutí contra el muelle del puerto saudí de Farasan",
+   "detalle": "La coalición saudí habla de daños limitados y sin víctimas, y anuncia represalias; es el tercer puerto saudí del Mar Rojo atacado en diez días.",
+   "fuente": "Al Jazeera (coalición saudí)",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "paso": "yeda",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-04",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil frente a Fujairah",
+   "detalle": "UKMTO reclasificó como ataque el incendio en la sala de máquinas de un petrolero fondeado a unas 9 mn al este de Fujairah; varios tripulantes heridos.",
+   "fuente": "Middle East Eye (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-03",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que tres petroleros chocaron con minas en Ormuz",
+   "detalle": "Reivindicación de la Armada de la Guardia Revolucionaria (dos casos al norte de Jasab y uno frente a Musandam), sin confirmación independiente.",
+   "fuente": "Rudaw (Tasnim)",
+   "url": "https://www.rudaw.net/english/categories/middleeast/1080453",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-02",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero GLASGOW alcanzado por un proyectil al salir de Ormuz",
+   "detalle": "UKMTO confirmó el impacto (aviso 229-26); tripulación a salvo, daños sin determinar.",
+   "fuente": "gCaptain (UKMTO)",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-02",
+   "zona": "Canal de Panamá",
+   "tipo": "Operativo",
+   "titulo": "La ACP rebaja el calado neopanamax a 49 pies",
+   "detalle": "Efectivo el 27 de diciembre por la escasa lluvia de noviembre; se mantienen 34 tránsitos diarios.",
+   "fuente": "gCaptain (ACP)",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+   "paso": "panama",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-01",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque con dron al petrolero LEADER al salir de Ormuz",
+   "detalle": "Buque con bandera de Liberia y diez tripulantes indios, todos a salvo según el Gobierno indio.",
+   "fuente": "All India Radio (Gobierno de la India)",
+   "url": "https://newsonair.gov.in/liberia-flagged-tanker-carrying-10-indian-seafarers-targeted-in-strait-of-hormuz-union-minister-sarbananda-sonowal/",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-01",
+   "zona": "Ecuador (Posorja)",
+   "tipo": "Crimen organizado",
+   "titulo": "1.078 kg de cocaína en cajas de fruta con destino a Países Bajos",
+   "detalle": "Operativo policial en dos contenedores; la droga iba impregnada en el cartón de las cajas.",
+   "fuente": "Vistazo",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-11-29",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican un ataque al puerto de Yeda",
+   "detalle": "Piden a las navieras que retiren sus buques de los puertos saudíes del Mar Rojo; Arabia Saudí no ha confirmado daños.",
+   "fuente": "MarineLink",
+   "url": "https://www.marinelink.com/news/houthis-claim-attacks-saudi-arabias-544594",
+   "paso": "yeda",
+   "fiab": "B3"
+  },
+  {
+   "fecha": "2026-11-28",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Piratas abordan el portacontenedores MARSA VIRGO",
+   "detalle": "Seis asaltantes armados a unas 64 mn de Balhaf; tripulación en la ciudadela, sin heridos. Huyeron antes de llegar la CTF 151.",
+   "fuente": "Combined Maritime Forces",
+   "url": "https://combinedmaritimeforces.com/2026/12/01/ctf-151-responds-to-gulf-of-aden-piracy-attack/",
+   "paso": "aden",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-11-28",
+   "zona": "Tema (Ghana)",
+   "tipo": "Crimen organizado",
+   "titulo": "Récord de 2,75 t de cocaína en el puerto de Tema",
+   "detalle": "NACOC y BNI detienen a cinco extranjeros tras una semana de vigilancia; buscan colaboradores locales.",
+   "fuente": "GBC (NACOC)",
+   "url": "https://www.gbcghanaonline.com/general/nacoc-bni-tema-cocaine/2026/",
+   "paso": "origen_afro",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-11-26",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque hutí a los puertos saudíes de Jazán y Yeda",
+   "detalle": "Los hutíes reivindican ataques contra Jazán y Yeda y contra la refinería de Ras Tanura, tras amenazar a los puertos saudíes del Mar Rojo.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/oil-bounces-as-houthi-saudi-strikes-escalate",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-26",
+   "zona": "Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Las navieras siguen en Yeda, pero suben precios",
+   "detalle": "Tras la amenaza hutí a los puertos saudíes del Mar Rojo, las líneas mantienen las escalas en Yeda con recargos.",
+   "fuente": "Enterprise",
+   "url": "https://enterpriseam.com/ksa/2026/11/26/shipping-lines-stay-in-jeddah-but-raise-prices-as-houthis-threaten-saudi-red-sea-ports/",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-24",
+   "zona": "Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "Dos trabajadores portuarios detenidos con 53,8 kg de cocaína",
+   "detalle": "Operación KADOS en la terminal de APM: sacaban la droga de un contenedor por el método del «gancho ciego». Difundido el 24 de noviembre.",
+   "fuente": "Diario Área",
+   "url": "https://www.diarioarea.com/puerto-algeciras/detenidos-trabajadores-puerto-algeciras-presuntamente-extraian-mas-53-kilos-cocaina-contenedor/",
+   "paso": "algeciras",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-11-22",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Tres petroleros atacados en Ormuz y un granelero frente a EAU",
+   "detalle": "UKMTO reclasificó un incidente previo como tres ataques distintos y emitió tres avisos el 24 de noviembre.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/houthis-threaten-saudi-ports-as-four-ships-attacked-near-hormuz",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-20",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Esquife armado dispara contra un granelero",
+   "detalle": "A unas 95 mn al suroeste de Al Mukalla. El equipo de seguridad a bordo respondió con disparos de advertencia.",
+   "fuente": "Safety4Sea (UKMTO)",
+   "url": "https://safety4sea.com/armed-skiff-fires-shots-at-bulk-carrier-off-yemen/",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-11-17",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Intento de abordaje a un carguero",
+   "detalle": "Esquife con armas y escalas a unas 50 mn al suroeste de Al Mukalla. Disparo de advertencia; el esquife se retiró.",
+   "fuente": "ShipUniverse (UKMTO)",
+   "url": "https://www.shipuniverse.com/?p=28113",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-11-16",
+   "zona": "Índico (Socotra)",
+   "tipo": "Piratería",
+   "titulo": "Cuatro hombres armados se aproximan a un petrolero",
+   "detalle": "Aproximación al este de Socotra notificada por UKMTO.",
+   "fuente": "Bernama",
+   "url": "https://www.bernama.com/tv/news.php?id=2635105",
+   "paso": "aden",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-15",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero atacado al aproximarse a Ormuz",
+   "detalle": "UKMTO cita a las autoridades marítimas indias; la tripulación está a salvo. Irán reivindica además impactos de minas en el corredor sur.",
+   "fuente": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking?linkId=1038191914",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-11-15",
+   "zona": "Santos (Brasil)",
+   "tipo": "Crimen organizado",
+   "titulo": "153 kg de cocaína con destino a Marruecos",
+   "detalle": "La Policía Federal halló la droga y señales de manipulación en contenedores frigoríficos de un buque.",
+   "fuente": "Policía Federal de Brasil",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-apreende-153-kg-de-cocaina-no-porto-de-santos",
+   "paso": "origen_sudam",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-11-11",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil",
+   "detalle": "El DOMINICA PROSPERITY sufrió un incendio tras el impacto, 14 mn al noroeste de Ras al Khaimah.",
+   "fuente": "UANI",
+   "url": "https://www.unitedagainstnucleariran.com/node/46600",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-11-10",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Seis atracadores atan a un tripulante en un petrolero",
+   "detalle": "Abordaje de madrugada en el canal Phillip a un petrolero con bandera de Islas Marshall.",
+   "fuente": "Safety4Sea (ReCAAP)",
+   "url": "https://safety4sea.com/six-armed-robbers-tie-up-seafarer-during-singapore-strait-boarding/",
+   "paso": "malaca",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-11-02",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Tripulante herido en el abordaje de un granelero",
+   "detalle": "Primero de tres abordajes en marcha en ocho días; ReCAAP emitió una alerta.",
+   "fuente": "Marine Insight",
+   "url": "https://www.marineinsight.com/one-of-the-worlds-busiest-shipping-lanes-sees-three-robberies-in-eight-days/",
+   "paso": "malaca",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-10-29",
+   "zona": "Cuenca somalí",
+   "tipo": "Piratería",
+   "titulo": "Secuestro del dhow iraní AZINI",
+   "detalle": "Doce piratas lo tomaron a unas 185 mn al este de Bandarbeyla; se temía su uso como buque nodriza. La Armada india lo liberó el 2 de noviembre.",
+   "fuente": "MarineLink",
+   "url": "https://www.marinelink.com/amp/news/maritime/dhow",
+   "paso": "aden",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-10-22",
+   "zona": "Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "Operación Uroboros: red de cocaína con estibadores",
+   "detalle": "18 detenidos, ocho de ellos estibadores; 139 kg en cuatro aprehensiones. Técnica del «gancho perdido» en contenedores de Sudamérica.",
+   "fuente": "Ministerio del Interior",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Desarticulada-una-red-que-introducia-cocaina-por-el-puerto-de-Algeciras-con-la-colaboracion-de-trabajadores-portuarios/",
+   "paso": "algeciras",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-10-07",
+   "zona": "Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "50 kg de cocaína en mochilas dentro de un contenedor",
+   "detalle": "Tres detenidos cuando intentaban extraer la droga para recogerla después.",
+   "fuente": "Agencia Tributaria",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/informacion-institucional/puede-interesar/sobre-agencia-tributaria/2026/octubre/7/detenidos-tres-individuos-cuando-intentaban-algeciras.html",
+   "paso": "algeciras",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-08-12",
+   "zona": "Mar Rojo",
+   "tipo": "Seguros",
+   "titulo": "Clubes P&I retiran parte de la cobertura de riesgo de guerra",
+   "detalle": "Cinco grandes clubes P&I terminan la cobertura de prima fija para incidentes de guerra en zonas del Índico, Mar Rojo y Golfo de Adén.",
+   "fuente": "S&P Global",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/081226-war-risk-insurers-withdraw-cover-for-red-sea-insurance-following-deadly-incident",
+   "paso": "bab",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-08-03",
+   "zona": "Tánger Med",
+   "tipo": "Crimen organizado",
+   "titulo": "Camión con hachís interceptado antes de embarcar hacia España",
+   "detalle": "Aduanas y Seguridad Nacional marroquí lo detectaron cuando iba a subir a un ferry con destino a un puerto español.",
+   "fuente": "El Faro de Ceuta",
+   "url": "https://elfarodeceuta.es/interceptan-tanger-med-camion-cargado-hachis-embarcar-espana/",
+   "paso": "tanger",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-07-28",
+   "zona": "Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "9,5 toneladas de cocaína en cajas de plátano desde Ecuador",
+   "detalle": "Aprehensión de Vigilancia Aduanera y Policía Nacional en un contenedor procedente de Ecuador.",
+   "fuente": "Legal Today",
+   "url": "https://www.legaltoday.com/?p=169164",
+   "paso": "algeciras",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-06-20",
+   "zona": "Tánger Med",
+   "tipo": "Crimen organizado",
+   "titulo": "753 kg de hachís en un vehículo de transporte internacional",
+   "detalle": "El alijo iba oculto en un vehículo que pretendía cruzar hacia Europa.",
+   "fuente": "El Faro de Ceuta",
+   "url": "https://elfarodeceuta.es/bandidos-impresos-droga-kilos-hachis-intervenidos-tanger-med/",
+   "paso": "tanger",
+   "fiab": "C2"
+  }
+ ],
+ "rutas": {
+  "nota": "Distancias aproximadas de referencia en millas náuticas (mn). Cada riesgo se puntúa de 1 (bajo) a 5 (muy alto) a partir de los incidentes y fuentes enlazados; el consultor puede revisarlos. La puntuación de la ruta es la media entre la media ponderada de los cinco riesgos y el peor de ellos, para que un solo riesgo muy alto no quede diluido.",
+  "corredores": [
+   {
+    "id": "asia",
+    "nombre": "Asia oriental → Algeciras",
+    "origen": "Shanghái / Ningbo (Yokohama: unas 700 mn más)"
+   },
+   {
+    "id": "golfo",
+    "nombre": "Golfo Pérsico y Península Arábiga → Algeciras",
+    "origen": "Jebel Ali, Dammam, Salalah, Yeda"
+   },
+   {
+    "id": "sudam_este",
+    "nombre": "Sudamérica atlántica → Algeciras",
+    "origen": "Santos, Buenos Aires, Montevideo"
+   },
+   {
+    "id": "sudam_oeste",
+    "nombre": "Sudamérica pacífica y Caribe → Algeciras",
+    "origen": "Guayaquil, Callao, Cartagena"
+   },
+   {
+    "id": "norte_africa",
+    "nombre": "Norte de África → Algeciras",
+    "origen": "Tánger Med"
+   },
+   {
+    "id": "africa_occ",
+    "nombre": "África occidental → Algeciras",
+    "origen": "Tema, Abiyán, Lomé, Dakar"
+   }
+  ],
+  "rutas": [
+   {
+    "id": "asia_suez",
+    "corredor": "asia",
+    "nombre": "Vía Malaca, Bab el-Mandeb y Suez",
+    "origen": "Shanghái",
+    "mn": 9000,
+    "pasos": [
+     "malaca",
+     "aden",
+     "bab",
+     "suez",
+     "algeciras"
+    ],
+    "geo": 4,
+    "pira": 3,
+    "crimen": 1,
+    "seguro": 4,
+    "oper": 2,
+    "nota": "La más corta. Exposición al conflicto hutíes–Arabia Saudí y a la piratería del Golfo de Adén; seguro de guerra caro y cobertura P&I parcialmente retirada.",
+    "origenEval": 0
+   },
+   {
+    "id": "asia_cabo",
+    "corredor": "asia",
+    "nombre": "Vía Malaca y Cabo de Buena Esperanza",
+    "origen": "Shanghái",
+    "mn": 12800,
+    "pasos": [
+     "malaca",
+     "cabo",
+     "guinea",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 2,
+    "crimen": 1,
+    "seguro": 1,
+    "oper": 3,
+    "nota": "Evita Oriente Medio. Unos 9 días más, más combustible y más tiempo expuesto a mal tiempo.",
+    "origenEval": 0
+   },
+   {
+    "id": "golfo_suez",
+    "corredor": "golfo",
+    "nombre": "Desde dentro del Golfo, vía Ormuz y Suez",
+    "origen": "Jebel Ali",
+    "mn": 4900,
+    "pasos": [
+     "ormuz",
+     "aden",
+     "bab",
+     "suez",
+     "algeciras"
+    ],
+    "geo": 5,
+    "pira": 3,
+    "crimen": 1,
+    "seguro": 5,
+    "oper": 3,
+    "nota": "Acumula los dos pasos más conflictivos: Ormuz y Bab el-Mandeb.",
+    "origenEval": 0
+   },
+   {
+    "id": "golfo_cabo",
+    "corredor": "golfo",
+    "nombre": "Desde dentro del Golfo, vía Ormuz y el Cabo",
+    "origen": "Jebel Ali",
+    "mn": 10300,
+    "pasos": [
+     "ormuz",
+     "cabo",
+     "guinea",
+     "algeciras"
+    ],
+    "geo": 5,
+    "pira": 2,
+    "crimen": 1,
+    "seguro": 4,
+    "oper": 3,
+    "nota": "Evita el Mar Rojo, pero no Ormuz. Más del doble de distancia.",
+    "origenEval": 0
+   },
+   {
+    "id": "golfo_salalah",
+    "corredor": "golfo",
+    "nombre": "Desde Omán (fuera de Ormuz) vía Suez",
+    "origen": "Salalah",
+    "mn": 3850,
+    "pasos": [
+     "aden",
+     "bab",
+     "suez",
+     "algeciras"
+    ],
+    "geo": 3,
+    "pira": 4,
+    "crimen": 1,
+    "seguro": 4,
+    "oper": 2,
+    "nota": "Saca la carga fuera de Ormuz (llevándola por tierra a Omán), pero cruza la zona de piratería somalí y Bab el-Mandeb.",
+    "origenEval": 0
+   },
+   {
+    "id": "golfo_yeda",
+    "corredor": "golfo",
+    "nombre": "Desde puertos saudíes del Mar Rojo vía Suez",
+    "origen": "Yeda",
+    "mn": 2600,
+    "pasos": [
+     "yeda",
+     "suez",
+     "algeciras"
+    ],
+    "geo": 4,
+    "pira": 1,
+    "crimen": 1,
+    "seguro": 3,
+    "oper": 2,
+    "nota": "Evita Ormuz y Bab el-Mandeb llevando la carga por tierra hasta el Mar Rojo, pero los puertos saudíes están amenazados y fueron atacados en noviembre.",
+    "origenEval": 0
+   },
+   {
+    "id": "sudam_este_dir",
+    "corredor": "sudam_este",
+    "nombre": "Atlántico directo",
+    "origen": "Santos",
+    "mn": 4500,
+    "pasos": [
+     "origen_sudam",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 1,
+    "crimen": 4,
+    "seguro": 1,
+    "oper": 1,
+    "nota": "Sin amenaza geopolítica en ruta. El riesgo principal es que el contenedor salga contaminado con droga del puerto de origen o se manipule en destino.",
+    "origenEval": 2
+   },
+   {
+    "id": "sudam_oeste_panama",
+    "corredor": "sudam_oeste",
+    "nombre": "Vía Canal de Panamá",
+    "origen": "Guayaquil",
+    "mn": 5100,
+    "pasos": [
+     "origen_sudam",
+     "panama",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 1,
+    "crimen": 5,
+    "seguro": 1,
+    "oper": 2,
+    "nota": "Origen de máximo riesgo por narcotráfico. Panamá puede recortar tránsitos en la estación seca (diciembre–abril).",
+    "origenEval": 3
+   },
+   {
+    "id": "sudam_oeste_magallanes",
+    "corredor": "sudam_oeste",
+    "nombre": "Vía Estrecho de Magallanes",
+    "origen": "Guayaquil",
+    "mn": 10300,
+    "pasos": [
+     "origen_sudam",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 1,
+    "crimen": 5,
+    "seguro": 1,
+    "oper": 4,
+    "nota": "Alternativa si Panamá restringe. Duplica la distancia y no reduce el riesgo de crimen organizado, que depende del origen.",
+    "origenEval": 3
+   },
+   {
+    "id": "caribe_dir",
+    "corredor": "sudam_oeste",
+    "nombre": "Caribe directo",
+    "origen": "Cartagena",
+    "mn": 4200,
+    "pasos": [
+     "origen_sudam",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 1,
+    "crimen": 4,
+    "seguro": 1,
+    "oper": 1,
+    "nota": "Ruta corta y estable. Requiere controles reforzados de contaminación de la carga en origen.",
+    "origenEval": 2
+   },
+   {
+    "id": "na_roro",
+    "corredor": "norte_africa",
+    "nombre": "Ferry ro-ro (camión) por el Estrecho",
+    "origen": "Tánger Med",
+    "mn": 20,
+    "pasos": [
+     "tanger",
+     "estrecho",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 1,
+    "crimen": 4,
+    "seguro": 1,
+    "oper": 3,
+    "origenEval": 2,
+    "nota": "Cruce de unas 20 mn. El riesgo principal es el hachís oculto en camiones y remolques; en invierno, los temporales cancelan salidas y saturan el puerto."
+   },
+   {
+    "id": "na_feeder",
+    "corredor": "norte_africa",
+    "nombre": "Contenedor en buque de enlace (feeder)",
+    "origen": "Tánger Med",
+    "mn": 20,
+    "pasos": [
+     "tanger",
+     "estrecho",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 1,
+    "crimen": 3,
+    "seguro": 1,
+    "oper": 2,
+    "origenEval": 2,
+    "nota": "El mismo cruce en contenedor precintado: menos exposición a la ocultación en remolques, aunque el contenedor puede contaminarse antes de llegar a Tánger Med."
+   },
+   {
+    "id": "ao_dir",
+    "corredor": "africa_occ",
+    "nombre": "Directo por la costa atlántica",
+    "origen": "Tema",
+    "mn": 3050,
+    "pasos": [
+     "origen_afro",
+     "guinea",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 2,
+    "crimen": 4,
+    "seguro": 1,
+    "oper": 1,
+    "origenEval": 2,
+    "nota": "Ruta corta y sin amenaza armada relevante. Lo que más pesa es la contaminación con cocaína en los puertos de la región, por los que pasa una parte creciente de la que llega a Europa."
+   },
+   {
+    "id": "ao_trans",
+    "corredor": "africa_occ",
+    "nombre": "Con transbordo en Tánger Med",
+    "origen": "Tema",
+    "mn": 3000,
+    "pasos": [
+     "origen_afro",
+     "guinea",
+     "tanger",
+     "algeciras"
+    ],
+    "geo": 1,
+    "pira": 2,
+    "crimen": 4,
+    "seguro": 1,
+    "oper": 2,
+    "origenEval": 2,
+    "nota": "Distancia similar, pero el transbordo es una oportunidad más de manipular el contenedor y añade la exposición de Tánger Med."
+   }
+  ],
+  "nota_origenEval": "origenEval: valor sugerido para el factor «Riesgo del puerto de origen» del Evaluador (0 bajo, 1 medio, 2 alto, 3 muy alto), solo como propuesta inicial."
+ },
+ "medidas": [
+  {
+   "riesgo": "geo",
+   "titulo": "Revisar quién es dueño del buque y de la carga",
+   "texto": "Los hutíes atacan sobre todo buques y cargas con vínculos saudíes u occidentales. Comprobar el propietario, la bandera, el gestor, las escalas anteriores y el destinatario antes de elegir ruta.",
+   "quien": "Cargador y naviera"
+  },
+  {
+   "riesgo": "geo",
+   "titulo": "Contratos con cláusulas de guerra y desvío",
+   "texto": "Usar cláusulas BIMCO de riesgos de guerra (CONWARTIME / VOYWAR) que dejen claro quién decide un desvío y quién paga los días y el combustible extra.",
+   "quien": "Departamento jurídico y fletamentos"
+  },
+  {
+   "riesgo": "geo",
+   "titulo": "Seguir los avisos oficiales antes y durante el tránsito",
+   "texto": "Consultar a diario los avisos de UKMTO y JMIC y las zonas declaradas de riesgo de guerra por el Joint War Committee de Lloyd's. Fijar umbrales que activen el cambio a la ruta alternativa.",
+   "quien": "Gestor de riesgos"
+  },
+  {
+   "riesgo": "pira",
+   "titulo": "Aplicar las Best Management Practices (BMP Maritime Security)",
+   "texto": "Registrarse en MSCHOA y notificar a UKMTO al entrar en la zona de notificación voluntaria. Vigilancia reforzada, protecciones físicas y ciudadela preparada.",
+   "quien": "Naviera y capitán"
+  },
+  {
+   "riesgo": "pira",
+   "titulo": "Seguridad armada y tránsito protegido",
+   "texto": "Valorar equipos de seguridad armada privada en el Golfo de Adén y la cuenca somalí, y coordinarse con las operaciones navales Atalanta y Aspides. Los buques lentos o de bajo francobordo son los más vulnerables.",
+   "quien": "Naviera"
+  },
+  {
+   "riesgo": "pira",
+   "titulo": "Vigilancia nocturna en el Estrecho de Singapur",
+   "texto": "Los abordajes se producen de noche en el carril este. Reforzar la guardia, iluminar cubierta y avisar a VTIS Singapur y a ReCAAP ante cualquier aproximación.",
+   "quien": "Capitán"
+  },
+  {
+   "riesgo": "seguro",
+   "titulo": "Cubrir la carga frente a guerra y huelgas",
+   "texto": "Contratar las cláusulas Institute War y Strikes Clauses para la carga. Confirmar con el corredor de seguros qué zonas están excluidas antes de cada embarque.",
+   "quien": "Gestor de riesgos y corredor"
+  },
+  {
+   "riesgo": "seguro",
+   "titulo": "Prever el sobrecoste del seguro de guerra",
+   "texto": "La prima adicional de riesgo de guerra puede llegar a varios puntos del valor del casco en momentos de tensión. Pactar con la naviera cómo se repercute.",
+   "quien": "Compras y fletamentos"
+  },
+  {
+   "riesgo": "oper",
+   "titulo": "Colchón de existencias y plazos",
+   "texto": "Si la ruta alternativa añade una o dos semanas, ajustar existencias de seguridad y avisar a los clientes finales de los nuevos plazos.",
+   "quien": "Logística y comercial"
+  },
+  {
+   "riesgo": "oper",
+   "titulo": "Plan para la estación seca en Panamá",
+   "texto": "Reservar con antelación plazas de tránsito entre diciembre y abril y tener prevista una alternativa si se reduce el calado o el número de tránsitos.",
+   "quien": "Naviera y transitario"
+  },
+  {
+   "riesgo": "oper",
+   "titulo": "Plan para los temporales del Estrecho",
+   "texto": "Entre noviembre y marzo, prever retrasos de uno o dos días en el cruce Tánger Med–Algeciras, seguir los avisos de la Autoridad Portuaria y de AEMET, y no programar entregas críticas justo después de un temporal.",
+   "quien": "Logística y transitario"
+  }
+ ],
+ "novedades": [
+  {
+   "fecha": "2026-12-06",
+   "paso": "ormuz",
+   "texto": "Otro petrolero fondeado alcanzado por un proyectil, a 13 mn de Jor Fakkan (tripulación a salvo); EE. UU. inutiliza el petrolero FOGAS en el Golfo de Omán. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-06",
+   "paso": "yeda",
+   "texto": "Los hutíes atacan la central eléctrica de la isla saudí de Farasan, un día después del misil contra su puerto. Los puertos saudíes del Mar Rojo siguen en alto."
+  },
+  {
+   "fecha": "2026-12-05",
+   "paso": "ormuz",
+   "texto": "Dos petroleros más alcanzados por proyectiles frente a Fujairah y Dibba (Golfo de Omán); la India confirma el ataque al DESH VIRAAT. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-05",
+   "paso": "yeda",
+   "texto": "Misil hutí contra el muelle del puerto saudí de Farasan, con daños limitados. Los puertos saudíes del Mar Rojo siguen en alto."
+  },
+  {
+   "fecha": "2026-12-04",
+   "paso": "ormuz",
+   "texto": "Petrolero alcanzado por un proyectil frente a Fujairah, con tripulantes heridos; Irán dice que tres petroleros chocaron con minas en Ormuz. Ormuz sigue en crítico."
+  }
+ ],
+ "enlaces": {
+  "evaluador": "https://claude.ai/artifact/UPoFixcLww2pjxhvoWBaiY",
+  "panel": "https://claude.ai/artifact/JoLvs2WBZRoQYsyyobFMSD",
+  "manual_panel": "https://claude.ai/artifact/7Ef2E37tk6iKdzjrwGaQn7",
+  "manual_evaluador": "https://claude.ai/artifact/JX8mgXfQL6gxYGgRuphbpD",
+  "guia": "https://claude.ai/artifact/5pfxikAUYr3F5QGpMeo9vf",
+  "matriz_iso31000": "https://claude.ai/artifact/DaueeHmer4jr6pSVAotwEF"
+ }
+}
