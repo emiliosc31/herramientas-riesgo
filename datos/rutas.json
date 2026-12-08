@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "pasos": [
   {
    "id": "malaca",
@@ -25,13 +25,13 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos seis buques alcanzados entre el 1 y el 6 de diciembre (LEADER, GLASGOW y cuatro petroleros frente a Fujairah, Dibba y Jor Fakkan, uno con tripulantes heridos); el riesgo alcanza ya a los fondeaderos del Golfo de Omán. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma que varios petroleros chocaron con minas.",
-   "fecha": "2026-12-06",
-   "fuente": "UKMTO vía Arab News",
-   "url": "https://arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos ocho buques alcanzados entre el 1 y el 7 de diciembre: el 7, un metanero ardió tras recibir un proyectil a 9 mn de Khasab y un petrolero fue alcanzado dentro del estrecho; antes, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan, uno con heridos. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma que varios petroleros chocaron con minas.",
+   "fecha": "2026-12-07",
+   "fuente": "UKMTO vía Arab Times",
+   "url": "https://www.arabtimesonline.com/news/lng-tanker-catches-fire-after-projectile-strike-near-omans-khasab/",
    "lat": 26.5,
    "lon": 56.4,
-   "fiab": "A2"
+   "fiab": "A1"
   },
   {
    "id": "aden",
@@ -240,6 +240,28 @@
   }
  ],
  "incidentes": [
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz (Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero en llamas tras ser alcanzado por un proyectil frente a Khasab",
+   "detalle": "UKMTO (aviso 237-26): alcanzado a 9 mn al noreste de Khasab al salir del estrecho; incendio sin controlar al emitirse el aviso, tripulación a salvo.",
+   "fuente": "Arab Times (UKMTO)",
+   "url": "https://www.arabtimesonline.com/news/lng-tanker-catches-fire-after-projectile-strike-near-omans-khasab/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil dentro del estrecho",
+   "detalle": "UKMTO, con datos del oficial de protección de la compañía: sin daños estructurales y tripulación a salvo; buque sin identificar.",
+   "fuente": "The Tribune (ANI, UKMTO)",
+   "url": "https://www.tribuneindia.com/news/commercial-shipping/two-tankers-struck-in-strait-of-hormuz-one-catches-fire-ukmto",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
   {
    "fecha": "2026-12-06",
    "zona": "Golfo de Omán (Jor Fakkan)",
@@ -1027,6 +1049,11 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-07",
+   "paso": "ormuz",
+   "texto": "Dos buques más alcanzados por proyectiles en el propio estrecho: un metanero en llamas a 9 mn de Khasab y un petrolero sin daños estructurales; tripulaciones a salvo. Ormuz sigue en crítico."
+  },
+  {
    "fecha": "2026-12-06",
    "paso": "ormuz",
    "texto": "Otro petrolero fondeado alcanzado por un proyectil, a 13 mn de Jor Fakkan (tripulación a salvo); EE. UU. inutiliza el petrolero FOGAS en el Golfo de Omán. Ormuz sigue en crítico."
@@ -1045,11 +1072,6 @@
    "fecha": "2026-12-05",
    "paso": "yeda",
    "texto": "Misil hutí contra el muelle del puerto saudí de Farasan, con daños limitados. Los puertos saudíes del Mar Rojo siguen en alto."
-  },
-  {
-   "fecha": "2026-12-04",
-   "paso": "ormuz",
-   "texto": "Petrolero alcanzado por un proyectil frente a Fujairah, con tripulantes heridos; Irán dice que tres petroleros chocaron con minas en Ormuz. Ormuz sigue en crítico."
   }
  ],
  "enlaces": {

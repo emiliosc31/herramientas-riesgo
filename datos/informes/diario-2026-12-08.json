@@ -1,0 +1,196 @@
+{
+ "id": "diario-2026-12-08",
+ "tipo": "diario",
+ "fecha": "2026-12-08",
+ "desde": "2026-12-07",
+ "hasta": "2026-12-08",
+ "titulo": "Informe diario · 8 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero los ataques vuelven al propio Estrecho de Ormuz: el 7 de diciembre un metanero se incendió tras ser alcanzado por un proyectil a 9 mn al noreste de Khasab (Omán) y otro petrolero recibió un impacto dentro del estrecho sin daños estructurales; en ambos casos la tripulación está a salvo. En el resto de pasos no hemos encontrado novedades en las fuentes abiertas consultadas.",
+ "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 7 de diciembre de dos buques alcanzados por proyectiles en el Estrecho de Ormuz, un metanero con un incendio a bordo sin controlar al emitirse el aviso (9 mn al noreste de Khasab) y un petrolero sin daños estructurales. Son al menos ocho buques alcanzados junto a Ormuz desde el 1 de diciembre.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Ormuz: según el aviso 237-26 de UKMTO, un metanero que salía del estrecho fue alcanzado por un proyectil no identificado a unas 9 mn al noreste de Khasab (Omán) a las 16:32 UTC del 7 de diciembre. El incendio no estaba controlado al emitirse el aviso; la tripulación está a salvo y no consta daño ambiental. El buque no se ha identificado.",
+    "Ormuz: ese mismo día, hacia las 09:15 GMT, un petrolero fue alcanzado por otro proyectil dentro del estrecho. UKMTO, con datos del oficial de protección de la compañía, informa de que no hay daños estructurales y la tripulación está a salvo.",
+    "Mar Rojo: sin ataques nuevos a puertos saudíes en las últimas 48 horas en las fuentes consultadas; la coalición saudí dijo haber interceptado el 7 de diciembre un dron hutí dirigido a la región de Riad, lejos de la costa.",
+    "Sin novedades en las últimas 48 horas en Golfo de Adén, Malaca y Singapur, Golfo de Guinea, Suez, Panamá, el Cabo, Tánger Med, el cruce del Estrecho, Algeciras ni los puertos de origen."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Tras tres días de ataques en los fondeaderos del Golfo de Omán, los impactos vuelven al canal de tránsito del estrecho, también contra buques que salen del Golfo. Ningún tramo entre Jebel Ali y mar abierto puede considerarse a salvo: afecta a las rutas Golfo–Suez y Golfo–Cabo, que ya están en el nivel más alto. La salida por Salalah sigue evitando Ormuz, pero no el Golfo de Adén.",
+    "Las rutas desde Asia, Sudamérica, Norte de África y África occidental no cambian."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Golfo Pérsico: mantener la suspensión o el aplazamiento de las cargas que dependan de cruzar Ormuz siempre que sea posible, y valorar la salida terrestre hacia Salalah u otros puertos de Omán fuera del estrecho.",
+    "Si el tránsito es inevitable, confirmar antes de cada viaje la cobertura de riesgo de guerra y las condiciones del seguro, notificar a UKMTO y seguir sus avisos y los de JMIC; evitar los fondeos de espera frente a la costa oriental de Emiratos.",
+    "Sin cambios en el resto de recomendaciones."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz (Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero en llamas tras ser alcanzado por un proyectil frente a Khasab",
+   "detalle": "UKMTO (aviso 237-26): alcanzado a 9 mn al noreste de Khasab al salir del estrecho; incendio sin controlar al emitirse el aviso, tripulación a salvo.",
+   "fuente": "Arab Times (UKMTO)",
+   "url": "https://www.arabtimesonline.com/news/lng-tanker-catches-fire-after-projectile-strike-near-omans-khasab/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil dentro del estrecho",
+   "detalle": "UKMTO, con datos del oficial de protección de la compañía: sin daños estructurales y tripulación a salvo; buque sin identificar.",
+   "fuente": "The Tribune (ANI, UKMTO)",
+   "url": "https://www.tribuneindia.com/news/commercial-shipping/two-tankers-struck-in-strait-of-hormuz-one-catches-fire-ukmto",
+   "paso": "ormuz",
+   "fiab": "A2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Arab Times: un metanero arde tras el impacto de un proyectil cerca de Khasab (aviso UKMTO 237-26)",
+   "url": "https://www.arabtimesonline.com/news/lng-tanker-catches-fire-after-projectile-strike-near-omans-khasab/"
+  },
+  {
+   "t": "The Tribune (ANI): dos buques alcanzados en el Estrecho de Ormuz, uno en llamas (UKMTO)",
+   "url": "https://www.tribuneindia.com/news/commercial-shipping/two-tankers-struck-in-strait-of-hormuz-one-catches-fire-ukmto"
+  },
+  {
+   "t": "Iran International: metanero alcanzado al salir de Ormuz (UKMTO)",
+   "url": "https://www.iranintl.com/en/202612078195"
+  },
+  {
+   "t": "Anadolu vía A News: la coalición saudí intercepta un dron hutí dirigido a Riad",
+   "url": "https://www.anews.com.tr/middle-east/2026/12/07/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

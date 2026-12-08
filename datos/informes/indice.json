@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-08",
+  "tipo": "diario",
+  "fecha": "2026-12-08",
+  "desde": "2026-12-07",
+  "hasta": "2026-12-08",
+  "titulo": "Informe diario · 8 de diciembre de 2026",
+  "sintesis": "Sin cambios de nivel, pero los ataques vuelven al propio Estrecho de Ormuz: el 7 de diciembre un metanero se incendió tras ser alcanzado por un proyectil a 9 mn al noreste de Khasab (Omán) y otro petrolero recibió un impacto dentro del estrecho sin daños estructurales; en ambos casos la tripulación está a salvo. En el resto de pasos no hemos encontrado novedades en las fuentes abiertas consultadas.",
+  "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 7 de diciembre de dos buques alcanzados por proyectiles en el Estrecho de Ormuz, un metanero con un incendio a bordo sin controlar al emitirse el aviso (9 mn al noreste de Khasab) y un petrolero sin daños estructurales. Son al menos ocho buques alcanzados junto a Ormuz desde el 1 de diciembre."
+ },
+ {
   "id": "diario-2026-12-07",
   "tipo": "diario",
   "fecha": "2026-12-07",
