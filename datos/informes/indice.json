@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-09",
+  "tipo": "diario",
+  "fecha": "2026-12-09",
+  "desde": "2026-12-08",
+  "hasta": "2026-12-09",
+  "titulo": "Informe diario · 9 de diciembre de 2026",
+  "sintesis": "Sin cambios de nivel, pero hay un nuevo ataque pirata en el Golfo de Adén: el 8 de diciembre la seguridad armada de un granelero que se dirigía a Suez repelió a tiros a una lancha a 103 mn al sureste de Nishtun (Yemen). En Ormuz no constan buques nuevos alcanzados en las fuentes consultadas; Catar identificó el metanero incendiado el día 7 como el UMM SLAL y acusa a Irán. En origen, Ecuador desarticuló una red que contaminaba contenedores de banano hacia Europa.",
+  "alerta": "Ataque en una ruta hacia Algeciras: UKMTO recibió el 8 de diciembre el aviso de un granelero con rumbo a Suez atacado a tiros por una lancha a 103 mn al sureste de Nishtun (Golfo de Adén); la seguridad armada respondió y la lancha se retiró. JMIC advierte de que la calma entre monzones abre una ventana de ataques piratas hasta marzo."
+ },
+ {
   "id": "diario-2026-12-08",
   "tipo": "diario",
   "fecha": "2026-12-08",

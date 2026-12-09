@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "pasos": [
   {
    "id": "malaca",
@@ -9,10 +9,10 @@
    ],
    "nivel": 2,
    "riesgo": "Robo armado a bordo",
-   "resumen": "Repunte en noviembre tras diez meses tranquilos: tres buques abordados en marcha en el carril este del dispositivo de separación de tráfico (2, 4 y 10 de noviembre), un tripulante herido.",
-   "fecha": "2026-11-12",
-   "fuente": "ReCAAP ISC vía Seatrade Maritime",
-   "url": "https://www.seatrade-maritime.com/piracy/crew-member-injured-in-singapore-strait-ship-robbery",
+   "resumen": "Repunte de robos tras diez meses tranquilos: tres buques abordados en marcha en el carril este del dispositivo de separación de tráfico en noviembre (2, 4 y 10), con un tripulante herido, y un granelero abordado por cuatro asaltantes armados en el canal Phillip el 3 de diciembre.",
+   "fecha": "2026-12-03",
+   "fuente": "NAVAREA XI 536/26 vía SAFETY4SEA",
+   "url": "https://safety4sea.com/bulk-carrier-boarded-by-armed-robbers-in-singapore-strait/",
    "lat": 1.2,
    "lon": 103.8,
    "fiab": "A2"
@@ -25,10 +25,10 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos ocho buques alcanzados entre el 1 y el 7 de diciembre: el 7, un metanero ardió tras recibir un proyectil a 9 mn de Khasab y un petrolero fue alcanzado dentro del estrecho; antes, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan, uno con heridos. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma que varios petroleros chocaron con minas.",
-   "fecha": "2026-12-07",
-   "fuente": "UKMTO vía Arab Times",
-   "url": "https://www.arabtimesonline.com/news/lng-tanker-catches-fire-after-projectile-strike-near-omans-khasab/",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos ocho buques alcanzados entre el 1 y el 7 de diciembre: el 7, el metanero catarí UMM SLAL ardió tras recibir un proyectil a 9 mn de Khasab (Catar culpa a Irán) y un petrolero fue alcanzado dentro del estrecho; antes, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan, uno con heridos. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma que varios petroleros chocaron con minas.",
+   "fecha": "2026-12-08",
+   "fuente": "Ministerio de Asuntos Exteriores de Catar y UKMTO",
+   "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-%27umm-slal%27",
    "lat": 26.5,
    "lon": 56.4,
    "fiab": "A1"
@@ -42,13 +42,13 @@
    ],
    "nivel": 3,
    "riesgo": "Piratería somalí",
-   "resumen": "Piratería al alza: seis piratas armados abordaron el portacontenedores MARSA VIRGO a unas 64 mn de Balhaf (28 de noviembre); la tripulación se refugió en la ciudadela y los asaltantes huyeron antes de que llegaran buques de la CTF 151. Antes, dos intentos de abordaje frente a Al Mukalla (17 y 20 de noviembre).",
-   "fecha": "2026-12-01",
-   "fuente": "Combined Maritime Forces (CTF 151)",
-   "url": "https://combinedmaritimeforces.com/2026/12/01/ctf-151-responds-to-gulf-of-aden-piracy-attack/",
+   "resumen": "Piratería al alza con la calma entre monzones, que según JMIC abre una ventana de ataques hasta marzo. El 8 de diciembre la seguridad armada del granelero MANTA MERVE repelió a tiros a una lancha a 103 mn al sureste de Nishtun; el 28 de noviembre, seis piratas abordaron el portacontenedores MARSA VIRGO y la tripulación se refugió en la ciudadela. UKMTO contabiliza 48 incidentes en la región en 2026.",
+   "fecha": "2026-12-08",
+   "fuente": "UKMTO vía The Maritime Executive",
+   "url": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen",
    "lat": 13.0,
    "lon": 48.5,
-   "fiab": "A1"
+   "fiab": "A2"
   },
   {
    "id": "bab",
@@ -160,13 +160,13 @@
    ],
    "nivel": 3,
    "riesgo": "Crimen organizado (cocaína)",
-   "resumen": "Ecuador sigue siendo el principal punto de salida de cocaína hacia Europa: 1.078 kg en cajas de fruta con destino a Países Bajos intervenidos en Posorja (Guayas) el 1 de diciembre. En Santos, 153 kg en contenedores frigoríficos con destino a Marruecos (15 de noviembre).",
-   "fecha": "2026-12-01",
-   "fuente": "Vistazo (Policía Nacional de Ecuador)",
-   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380",
+   "resumen": "Ecuador sigue siendo el principal punto de salida de cocaína hacia Europa: el 8 de diciembre se desarticuló una red que la ocultaba en contenedores de banano con el «gancho ciego» (16 detenidos, 7,5 t en Ecuador y el extranjero), y el 1 de diciembre se intervinieron 1.078 kg en cajas de fruta en Posorja. En Cartagena, 885 kg vinculados a 3,2 t interceptadas en Valencia (6 de diciembre); en Santos, 153 kg con destino a Marruecos (15 de noviembre).",
+   "fecha": "2026-12-08",
+   "fuente": "Ministerio del Interior de Ecuador vía El Esquiú",
+   "url": "https://www.elesquiu.com/internacionales/2026/12/8/ecuador-desarticulan-una-estructura-narco-y-se-ve-afectada-una-empresa-de-la-familia-noboa-606369.html",
    "lat": -2.2,
    "lon": -79.9,
-   "fiab": "C1"
+   "fiab": "C2"
   },
   {
    "id": "algeciras",
@@ -241,6 +241,39 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-08",
+   "zona": "Golfo de Adén (Nishtun)",
+   "tipo": "Piratería",
+   "titulo": "Guardias armados repelen a tiros a un esquife frente a Yemen",
+   "detalle": "Granelero MANTA MERVE, rumbo a Suez: una lancha se acercó a unos 280 m a 103 mn al sureste de Nishtun y sus ocupantes dispararon; la seguridad armada respondió y la lancha se retiró.",
+   "fuente": "The Maritime Executive (UKMTO, Vanguard Tech)",
+   "url": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Catar identifica el metanero alcanzado como UMM SLAL y acusa a Irán",
+   "detalle": "El Ministerio de Exteriores catarí califica de acto hostil el ataque al buque de Nakilat, que según la naviera sufrió daños sin heridos en la tripulación.",
+   "fuente": "Ministerio de Asuntos Exteriores de Catar",
+   "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-%27umm-slal%27",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Ecuador",
+   "tipo": "Crimen organizado",
+   "titulo": "Desarticulada la red «Gran Fénix-Apocalipsis»: 16 detenidos y 7,5 t de cocaína",
+   "detalle": "Operación con Europol y la policía francesa contra una red que ocultaba cocaína en contenedores de banano con destino a Europa mediante el «gancho ciego».",
+   "fuente": "El Esquiú (Ministerio del Interior de Ecuador)",
+   "url": "https://www.elesquiu.com/internacionales/2026/12/8/ecuador-desarticulan-una-estructura-narco-y-se-ve-afectada-una-empresa-de-la-familia-noboa-606369.html",
+   "paso": "origen_sudam",
+   "fiab": "C2"
+  },
+  {
    "fecha": "2026-12-07",
    "zona": "Ormuz (Khasab)",
    "tipo": "Geopolítico",
@@ -261,6 +294,28 @@
    "url": "https://www.tribuneindia.com/news/commercial-shipping/two-tankers-struck-in-strait-of-hormuz-one-catches-fire-ukmto",
    "paso": "ormuz",
    "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que tres petroleros ardieron tras chocar con minas",
+   "detalle": "Según Irán, usaban una ruta «no autorizada» al oeste de la isla omaní de Al-Ghanam y en el este del estrecho; AP no pudo verificarlo.",
+   "fuente": "OPB (AP)",
+   "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Estrecho de Gibraltar",
+   "tipo": "Operativo",
+   "titulo": "Temporal: DFDS cancela cuatro rotaciones Algeciras–Ceuta",
+   "detalle": "Aviso amarillo y rachas de hasta 50 km/h en Algeciras; el resto de navieras operó y el servicio se normalizó el 8 de diciembre.",
+   "fuente": "Ceuta Actualidad",
+   "url": "https://www.ceutaactualidad.com/ceuta/dfds-cancela-cuatro-conexiones-maritimas-entre-ceuta-algeciras-temporal/20261207132614290690.html",
+   "paso": "estrecho",
+   "fiab": "C1"
   },
   {
    "fecha": "2026-12-06",
@@ -304,6 +359,17 @@
    "fuente": "24 News HD (AFP, coalición saudí)",
    "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
    "paso": "yeda",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Cartagena (Colombia)",
+   "tipo": "Crimen organizado",
+   "titulo": "Operación Navegante: 885 kg en Cartagena y 3.225 kg en Valencia",
+   "detalle": "Cocaína procedente de Perú con tránsito por Cartagena y destino Europa, oculta en bloques de mármol; un español detenido.",
+   "fuente": "El Universal (Policía Nacional de Colombia)",
+   "url": "https://www.eluniversal.com.co/sucesos/2026/12/06/video-alerta-en-puerto-de-cartagena-termino-en-un-fuerte-golpe-al-narcotrafico-internacional/",
+   "paso": "origen_sudam",
    "fiab": "C2"
   },
   {
@@ -382,6 +448,17 @@
    "url": "https://www.rudaw.net/english/categories/middleeast/1080453",
    "paso": "ormuz",
    "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-03",
+   "zona": "Estrecho de Singapur (canal Phillip)",
+   "tipo": "Piratería",
+   "titulo": "Granelero abordado por cuatro asaltantes armados en tránsito",
+   "detalle": "Aviso náutico NAVAREA XI 536/26: abordaje hacia las 02:00 hora local; sin datos sobre la tripulación ni lo robado.",
+   "fuente": "SAFETY4SEA (NAVAREA XI 536/26)",
+   "url": "https://safety4sea.com/bulk-carrier-boarded-by-armed-robbers-in-singapore-strait/",
+   "paso": "malaca",
+   "fiab": "A2"
   },
   {
    "fecha": "2026-12-02",
@@ -1049,29 +1126,29 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-08",
+   "paso": "aden",
+   "texto": "La seguridad armada del granelero MANTA MERVE, rumbo a Suez, repele a tiros a una lancha a 103 mn de Nishtun (Yemen). El Golfo de Adén sigue en alto."
+  },
+  {
+   "fecha": "2026-12-08",
+   "paso": "ormuz",
+   "texto": "Catar identifica el metanero alcanzado el 7 como su UMM SLAL y acusa a Irán; la Guardia Revolucionaria dice que otros tres petroleros chocaron con minas (sin verificar). Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-08",
+   "paso": "origen_sudam",
+   "texto": "Ecuador desarticula una red que contaminaba contenedores de banano hacia Europa (16 detenidos, 7,5 t); en Cartagena, 885 kg ligados a 3,2 t intervenidas en Valencia. El origen sudamericano sigue en alto."
+  },
+  {
    "fecha": "2026-12-07",
    "paso": "ormuz",
    "texto": "Dos buques más alcanzados por proyectiles en el propio estrecho: un metanero en llamas a 9 mn de Khasab y un petrolero sin daños estructurales; tripulaciones a salvo. Ormuz sigue en crítico."
   },
   {
-   "fecha": "2026-12-06",
-   "paso": "ormuz",
-   "texto": "Otro petrolero fondeado alcanzado por un proyectil, a 13 mn de Jor Fakkan (tripulación a salvo); EE. UU. inutiliza el petrolero FOGAS en el Golfo de Omán. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-06",
-   "paso": "yeda",
-   "texto": "Los hutíes atacan la central eléctrica de la isla saudí de Farasan, un día después del misil contra su puerto. Los puertos saudíes del Mar Rojo siguen en alto."
-  },
-  {
-   "fecha": "2026-12-05",
-   "paso": "ormuz",
-   "texto": "Dos petroleros más alcanzados por proyectiles frente a Fujairah y Dibba (Golfo de Omán); la India confirma el ataque al DESH VIRAAT. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-05",
-   "paso": "yeda",
-   "texto": "Misil hutí contra el muelle del puerto saudí de Farasan, con daños limitados. Los puertos saudíes del Mar Rojo siguen en alto."
+   "fecha": "2026-12-03",
+   "paso": "malaca",
+   "texto": "Detectado con retraso: granelero abordado por cuatro asaltantes armados en el canal Phillip (Singapur). Cuarto robo desde noviembre; Malaca y Singapur siguen en vigilancia."
   }
  ],
  "enlaces": {

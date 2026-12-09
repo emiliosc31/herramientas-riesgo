@@ -1,0 +1,235 @@
+{
+ "id": "diario-2026-12-09",
+ "tipo": "diario",
+ "fecha": "2026-12-09",
+ "desde": "2026-12-08",
+ "hasta": "2026-12-09",
+ "titulo": "Informe diario · 9 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero hay un nuevo ataque pirata en el Golfo de Adén: el 8 de diciembre la seguridad armada de un granelero que se dirigía a Suez repelió a tiros a una lancha a 103 mn al sureste de Nishtun (Yemen). En Ormuz no constan buques nuevos alcanzados en las fuentes consultadas; Catar identificó el metanero incendiado el día 7 como el UMM SLAL y acusa a Irán. En origen, Ecuador desarticuló una red que contaminaba contenedores de banano hacia Europa.",
+ "alerta": "Ataque en una ruta hacia Algeciras: UKMTO recibió el 8 de diciembre el aviso de un granelero con rumbo a Suez atacado a tiros por una lancha a 103 mn al sureste de Nishtun (Golfo de Adén); la seguridad armada respondió y la lancha se retiró. JMIC advierte de que la calma entre monzones abre una ventana de ataques piratas hasta marzo.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Golfo de Adén: el granelero MANTA MERVE (bandera de Islas Marshall, armador turco), con rumbo a Suez, informó a UKMTO de que una pequeña embarcación roja se acercó a unos 280 m y sus ocupantes abrieron fuego; los guardias armados respondieron y la lancha se alejó hacia el norte. UKMTO lleva 48 incidentes de piratería en la región este año.",
+    "Ormuz: Catar atribuye a Irán el ataque al metanero UMM SLAL, de Nakilat, que es el buque alcanzado el 7 de diciembre cerca de Khasab; la naviera indica daños sin heridos. La Guardia Revolucionaria afirma además que tres petroleros ardieron tras chocar con minas, algo que AP no pudo verificar. No hemos encontrado nuevos buques alcanzados el 8 de diciembre.",
+    "Arabia Saudí: siguen los ataques hutíes, pero tierra adentro (un misil interceptado sobre Riad y un dron contra una gasolinera en Khamis Mushait); ninguno contra puertos del Mar Rojo en las últimas 48 horas.",
+    "Origen: en Ecuador, la operación «Gran Fénix-Apocalipsis», con Europol y la policía francesa, se saldó con 16 detenidos y 7,5 t de cocaína intervenidas entre Ecuador y el extranjero; la red usaba contenedores de banano y la técnica del «gancho ciego».",
+    "Detectados con retraso: un granelero abordado por cuatro asaltantes armados en el canal Phillip (Singapur) el 3 de diciembre; la operación Navegante (885 kg en Cartagena y 3.225 kg en Valencia, en bloques de mármol, confirmada el 6 de diciembre), y la cancelación por temporal de cuatro rotaciones Algeciras–Ceuta el 7 de diciembre, normalizadas al día siguiente.",
+    "Suez: el presidente de la Autoridad del Canal espera que varias navieras vuelvan por completo en 2027; las navieras no lo han confirmado.",
+    "Sin novedades en las últimas 48 horas en Bab el-Mandeb, Golfo de Guinea, Panamá, el Cabo, Tánger Med ni el puerto de Algeciras."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "El ataque al MANTA MERVE confirma que la temporada de piratería en el Golfo de Adén ya está activa y que alcanza a buques en tránsito hacia Suez, no solo a pesqueros o dhows. Afecta a las rutas Asia–Suez, Golfo–Suez y Salalah–Suez; esta última, la que evita Ormuz, es la más expuesta a la piratería.",
+    "La operación en Ecuador y el caso Cartagena–Valencia recuerdan que el «gancho ciego» y la contaminación de contenedores de fruta siguen siendo el riesgo principal de las rutas desde Sudamérica, también en destino.",
+    "Las rutas desde el Golfo siguen en el nivel más alto; las de Norte de África y África occidental no cambian."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Golfo de Adén: para los buques con destino a Suez, confirmar seguridad armada embarcada o escolta, registrarse en MSCHOA y UKMTO y aplicar las medidas BMP; extremar la vigilancia de lanchas entre Yemen y Socotra.",
+    "Sudamérica: reforzar la verificación de precintos y la inspección de contenedores de fruta en origen y a la llegada a Algeciras.",
+    "Sin cambios en el resto de recomendaciones, incluida la suspensión o el aplazamiento de cargas que dependan de cruzar Ormuz."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-08",
+   "zona": "Golfo de Adén (Nishtun)",
+   "tipo": "Piratería",
+   "titulo": "Guardias armados repelen a tiros a un esquife frente a Yemen",
+   "detalle": "Granelero MANTA MERVE, rumbo a Suez: una lancha se acercó a unos 280 m a 103 mn al sureste de Nishtun y sus ocupantes dispararon; la seguridad armada respondió y la lancha se retiró.",
+   "fuente": "The Maritime Executive (UKMTO, Vanguard Tech)",
+   "url": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Catar identifica el metanero alcanzado como UMM SLAL y acusa a Irán",
+   "detalle": "El Ministerio de Exteriores catarí califica de acto hostil el ataque al buque de Nakilat, que según la naviera sufrió daños sin heridos en la tripulación.",
+   "fuente": "Ministerio de Asuntos Exteriores de Catar",
+   "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-%27umm-slal%27",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Ecuador",
+   "tipo": "Crimen organizado",
+   "titulo": "Desarticulada la red «Gran Fénix-Apocalipsis»: 16 detenidos y 7,5 t de cocaína",
+   "detalle": "Operación con Europol y la policía francesa contra una red que ocultaba cocaína en contenedores de banano con destino a Europa mediante el «gancho ciego».",
+   "fuente": "El Esquiú (Ministerio del Interior de Ecuador)",
+   "url": "https://www.elesquiu.com/internacionales/2026/12/8/ecuador-desarticulan-una-estructura-narco-y-se-ve-afectada-una-empresa-de-la-familia-noboa-606369.html",
+   "paso": "origen_sudam",
+   "fiab": "C2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "The Maritime Executive: guardias armados de un granelero intercambian disparos con piratas frente a Yemen",
+   "url": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen"
+  },
+  {
+   "t": "Ministerio de Asuntos Exteriores de Catar: condena del ataque al metanero UMM SLAL",
+   "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-%27umm-slal%27"
+  },
+  {
+   "t": "Al-Monitor: Catar culpa a Irán del ataque al metanero en Ormuz",
+   "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag"
+  },
+  {
+   "t": "OPB (AP): Irán afirma que tres petroleros chocaron con minas en Ormuz",
+   "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/"
+  },
+  {
+   "t": "Gulf News: cronología del 8 de diciembre (Ormuz y ataques hutíes en Arabia Saudí)",
+   "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+  },
+  {
+   "t": "El Esquiú: Ecuador desarticula la red «Gran Fénix-Apocalipsis»",
+   "url": "https://www.elesquiu.com/internacionales/2026/12/8/ecuador-desarticulan-una-estructura-narco-y-se-ve-afectada-una-empresa-de-la-familia-noboa-606369.html"
+  },
+  {
+   "t": "El Universal: operación Navegante en el puerto de Cartagena",
+   "url": "https://www.eluniversal.com.co/sucesos/2026/12/06/video-alerta-en-puerto-de-cartagena-termino-en-un-fuerte-golpe-al-narcotrafico-internacional/"
+  },
+  {
+   "t": "SAFETY4SEA: granelero abordado por asaltantes armados en el estrecho de Singapur",
+   "url": "https://safety4sea.com/bulk-carrier-boarded-by-armed-robbers-in-singapore-strait/"
+  },
+  {
+   "t": "Ceuta Actualidad: DFDS cancela rotaciones Ceuta–Algeciras por temporal",
+   "url": "https://www.ceutaactualidad.com/ceuta/dfds-cancela-cuatro-conexiones-maritimas-entre-ceuta-algeciras-temporal/20261207132614290690.html"
+  },
+  {
+   "t": "Wisevoter (Al-Ahram): la Autoridad del Canal de Suez espera la vuelta de grandes navieras en 2027",
+   "url": "https://wisevoter.com/world/2026/12/08/suez-canal-expects-shipping-lines-return-2027"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
