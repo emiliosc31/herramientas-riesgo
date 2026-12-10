@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "pasos": [
   {
    "id": "malaca",
@@ -25,13 +25,13 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos ocho buques alcanzados entre el 1 y el 7 de diciembre: el 7, el metanero catarí UMM SLAL ardió tras recibir un proyectil a 9 mn de Khasab (Catar culpa a Irán) y un petrolero fue alcanzado dentro del estrecho; antes, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan, uno con heridos. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma que varios petroleros chocaron con minas.",
-   "fecha": "2026-12-08",
-   "fuente": "Ministerio de Asuntos Exteriores de Catar y UKMTO",
-   "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-%27umm-slal%27",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos ocho buques alcanzados entre el 1 y el 7 de diciembre, entre ellos el metanero catarí UMM SLAL, incendiado a 9 mn de Khasab, y cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan. JMIC elevó el 6 de diciembre la amenaza en el Golfo de Omán a «sustancial» (Ormuz sigue en «severa»); algunos buques se dan la vuelta y los trasbordos se alejan de Fujairah hacia Omán. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma, sin verificar, que varios petroleros chocaron con minas.",
+   "fecha": "2026-12-09",
+   "fuente": "JMIC y Bloomberg vía Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
    "lat": 26.5,
    "lon": 56.4,
-   "fiab": "A1"
+   "fiab": "B1"
   },
   {
    "id": "aden",
@@ -59,13 +59,13 @@
    ],
    "nivel": 3,
    "riesgo": "Conflicto hutíes–Arabia Saudí",
-   "resumen": "Los hutíes atacaron los puertos saudíes de Jazán y Yeda tras amenazar a todos los puertos saudíes del Mar Rojo. Aun así, el tráfico sube: 320 tránsitos en la semana del 9 al 15 de noviembre, 38% por debajo del nivel previo a la crisis en toneladas.",
-   "fecha": "2026-11-26",
-   "fuente": "Seatrade Maritime / Lloyd's List Intelligence",
-   "url": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---26-november-2026",
+   "resumen": "Los hutíes atacaron los puertos saudíes de Jazán, Yeda y Farasan y mantienen como objetivo a los buques con vínculos saudíes. JMIC no registra ningún ataque confirmado contra buques mercantes en el Mar Rojo desde el 24 de agosto y valora la amenaza como «sustancial». El tráfico sigue subiendo: 1.380 cruces en noviembre, máximo desde diciembre de 2023 según Lloyd's List Intelligence.",
+   "fecha": "2026-12-06",
+   "fuente": "JMIC (actualización 120) y Lloyd's List Intelligence vía Al Jazeera",
+   "url": "https://aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
    "lat": 12.6,
    "lon": 43.3,
-   "fiab": "B2"
+   "fiab": "B1"
   },
   {
    "id": "yeda",
@@ -241,6 +241,28 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-09",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que dos petroleros ardieron durante un trasbordo no autorizado",
+   "detalle": "Según medios estatales iraníes, la Guardia Revolucionaria dice que dos petroleros se incendiaron en un trasbordo con el AIS apagado; ninguna autoridad marítima lo ha confirmado.",
+   "fuente": "Straits (medios estatales iraníes)",
+   "url": "https://straits.live/briefs/2026-12-09",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Operativo",
+   "titulo": "Buques dan media vuelta y los trasbordos se alejan de Fujairah",
+   "detalle": "Al menos dos buques con destino Fujairah viraron en el mar Arábigo; los fondeados frente al puerto bajaron en más de 40 entre el 3 y el 6 de diciembre y los trasbordos se desplazan hacia Omán.",
+   "fuente": "Insurance Journal (Bloomberg)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
    "fecha": "2026-12-08",
    "zona": "Golfo de Adén (Nishtun)",
    "tipo": "Piratería",
@@ -316,6 +338,17 @@
    "url": "https://www.ceutaactualidad.com/ceuta/dfds-cancela-cuatro-conexiones-maritimas-entre-ceuta-algeciras-temporal/20261207132614290690.html",
    "paso": "estrecho",
    "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "JMIC eleva la amenaza en el Golfo de Omán a «sustancial»",
+   "detalle": "Tras seis ataques iraníes en dos semanas contra petroleros fondeados frente a Fujairah, Dibba y Jor Fakkan; Ormuz sigue en «severa». 212 incidentes confirmados desde el 1 de marzo.",
+   "fuente": "JMIC (actualización 120, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+   "paso": "ormuz",
+   "fiab": "A1"
   },
   {
    "fecha": "2026-12-06",
@@ -1126,6 +1159,16 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-10",
+   "paso": "bab",
+   "texto": "Bab el-Mandeb cerró noviembre con su mayor tráfico desde diciembre de 2023 (1.380 cruces) y sin ataques confirmados a mercantes desde agosto, pero los buques con vínculos saudíes siguen en el punto de mira. Sigue en alto."
+  },
+  {
+   "fecha": "2026-12-09",
+   "paso": "ormuz",
+   "texto": "JMIC sube la amenaza en el Golfo de Omán a «sustancial»; buques que se dan la vuelta y trasbordos que se alejan de Fujairah. Irán dice que otros dos petroleros ardieron (sin verificar). Ormuz sigue en crítico."
+  },
+  {
    "fecha": "2026-12-08",
    "paso": "aden",
    "texto": "La seguridad armada del granelero MANTA MERVE, rumbo a Suez, repele a tiros a una lancha a 103 mn de Nishtun (Yemen). El Golfo de Adén sigue en alto."
@@ -1139,16 +1182,6 @@
    "fecha": "2026-12-08",
    "paso": "origen_sudam",
    "texto": "Ecuador desarticula una red que contaminaba contenedores de banano hacia Europa (16 detenidos, 7,5 t); en Cartagena, 885 kg ligados a 3,2 t intervenidas en Valencia. El origen sudamericano sigue en alto."
-  },
-  {
-   "fecha": "2026-12-07",
-   "paso": "ormuz",
-   "texto": "Dos buques más alcanzados por proyectiles en el propio estrecho: un metanero en llamas a 9 mn de Khasab y un petrolero sin daños estructurales; tripulaciones a salvo. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-03",
-   "paso": "malaca",
-   "texto": "Detectado con retraso: granelero abordado por cuatro asaltantes armados en el canal Phillip (Singapur). Cuarto robo desde noviembre; Malaca y Singapur siguen en vigilancia."
   }
  ],
  "enlaces": {

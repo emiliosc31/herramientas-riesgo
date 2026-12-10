@@ -1,0 +1,217 @@
+{
+ "id": "diario-2026-12-10",
+ "tipo": "diario",
+ "fecha": "2026-12-10",
+ "desde": "2026-12-09",
+ "hasta": "2026-12-10",
+ "titulo": "Informe diario · 10 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel ni ataques nuevos confirmados en las rutas hacia Algeciras en las últimas 48 horas. Lo que cambia es el efecto de los ataques en el Golfo de Omán: JMIC elevó la amenaza allí a «sustancial», algunos buques se dan la vuelta antes de llegar a Fujairah y los trasbordos se desplazan hacia Omán. En Bab el-Mandeb el tráfico de noviembre fue el más alto desde diciembre de 2023.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Golfo de Omán y Ormuz: JMIC (actualización 120, 6 de diciembre) elevó la amenaza en el Golfo de Omán de «moderada» a «sustancial» tras seis ataques iraníes en dos semanas contra petroleros fondeados; Ormuz sigue en «severa». Según Bloomberg, al menos dos buques con destino Fujairah dieron media vuelta en el mar Arábigo, los fondeados frente al puerto bajaron en más de 40 entre el 3 y el 6 de diciembre y los trasbordos de crudo se alejan hacia aguas de Omán.",
+    "Ormuz: la Guardia Revolucionaria afirma, a través de medios estatales iraníes, que otros dos petroleros ardieron durante un trasbordo con el AIS apagado al este del estrecho; ninguna autoridad marítima lo ha confirmado. No hemos encontrado avisos nuevos de UKMTO del 9 ni del 10 de diciembre.",
+    "Bab el-Mandeb y Mar Rojo: Lloyd's List Intelligence contabiliza 1.380 cruces en noviembre, el máximo desde diciembre de 2023. JMIC no registra ataques confirmados contra mercantes en el Mar Rojo desde el 24 de agosto, aunque mantiene posibles represalias contra buques con vínculos saudíes, israelíes o del Gobierno yemení.",
+    "Lloyd's List Intelligence suspende sus boletines semanales de Ormuz y del Mar Rojo hasta el año nuevo, así que habrá menos datos de tránsito en las próximas semanas.",
+    "Sin novedades en las últimas 48 horas en el Golfo de Adén (después del ataque al MANTA MERVE del día 8), Malaca y Singapur, Golfo de Guinea, Suez, Panamá, el Cabo, Tánger Med, el Estrecho ni el puerto de Algeciras, ni incautaciones relevantes nuevas en los puertos de origen."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Para las rutas desde el Golfo, la salida por Fujairah ya no es un refugio: los fondeaderos y los trasbordos fuera del estrecho también están expuestos, lo que alarga esperas y encarece el seguro aunque el buque no cruce Ormuz.",
+    "La ruta por Bab el-Mandeb y Suez gana tráfico, pero el riesgo depende mucho del perfil del buque: los vínculos con Arabia Saudí siguen siendo el factor decisivo frente a los hutíes, y la piratería en el Golfo de Adén sigue activa.",
+    "Las rutas desde Sudamérica, Norte de África y África occidental no cambian."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Golfo: no planificar trasbordos ni esperas en los fondeaderos de Fujairah, Dibba o Jor Fakkan sin confirmar antes con la aseguradora y el armador; mantener la suspensión o el aplazamiento de cargas que dependan de cruzar Ormuz.",
+    "Mar Rojo: revisar propietario, bandera, gestor y escalas anteriores del buque antes de elegir Bab el-Mandeb; con cualquier vínculo saudí, valorar el Cabo.",
+    "Sin cambios en el resto de recomendaciones, incluida la seguridad embarcada y el registro en MSCHOA y UKMTO para el Golfo de Adén."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-09",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que dos petroleros ardieron durante un trasbordo no autorizado",
+   "detalle": "Según medios estatales iraníes, la Guardia Revolucionaria dice que dos petroleros se incendiaron en un trasbordo con el AIS apagado; ninguna autoridad marítima lo ha confirmado.",
+   "fuente": "Straits (medios estatales iraníes)",
+   "url": "https://straits.live/briefs/2026-12-09",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Operativo",
+   "titulo": "Buques dan media vuelta y los trasbordos se alejan de Fujairah",
+   "detalle": "Al menos dos buques con destino Fujairah viraron en el mar Arábigo; los fondeados frente al puerto bajaron en más de 40 entre el 3 y el 6 de diciembre y los trasbordos se desplazan hacia Omán.",
+   "fuente": "Insurance Journal (Bloomberg)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-06",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "JMIC eleva la amenaza en el Golfo de Omán a «sustancial»",
+   "detalle": "Tras seis ataques iraníes en dos semanas contra petroleros fondeados frente a Fujairah, Dibba y Jor Fakkan; Ormuz sigue en «severa». 212 incidentes confirmados desde el 1 de marzo.",
+   "fuente": "JMIC (actualización 120, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+   "paso": "ormuz",
+   "fiab": "A1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "JMIC: actualización 120 de la nota de aviso (6 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf"
+  },
+  {
+   "t": "Insurance Journal (Bloomberg): los ataques fuera de Ormuz presionan el petróleo y el gas del Golfo",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+  },
+  {
+   "t": "Straits: boletín diario de Ormuz del 9 de diciembre",
+   "url": "https://straits.live/briefs/2026-12-09"
+  },
+  {
+   "t": "Al Jazeera: cómo cruzan los buques Bab el-Mandeb pese a la amenaza hutí",
+   "url": "https://aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
+  },
+  {
+   "t": "Lloyd's List Intelligence: boletín de Ormuz del 3 de diciembre (pausa por vacaciones)",
+   "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
+  },
+  {
+   "t": "Lloyd's List Intelligence: boletín de Ormuz del 3 de diciembre (pausa por vacaciones)",
+   "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

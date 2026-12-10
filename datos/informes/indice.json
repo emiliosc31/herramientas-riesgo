@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-10",
+  "tipo": "diario",
+  "fecha": "2026-12-10",
+  "desde": "2026-12-09",
+  "hasta": "2026-12-10",
+  "titulo": "Informe diario · 10 de diciembre de 2026",
+  "sintesis": "Sin cambios de nivel ni ataques nuevos confirmados en las rutas hacia Algeciras en las últimas 48 horas. Lo que cambia es el efecto de los ataques en el Golfo de Omán: JMIC elevó la amenaza allí a «sustancial», algunos buques se dan la vuelta antes de llegar a Fujairah y los trasbordos se desplazan hacia Omán. En Bab el-Mandeb el tráfico de noviembre fue el más alto desde diciembre de 2023.",
+  "alerta": null
+ },
+ {
   "id": "diario-2026-12-09",
   "tipo": "diario",
   "fecha": "2026-12-09",
