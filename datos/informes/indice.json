@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-11",
+  "tipo": "diario",
+  "fecha": "2026-12-11",
+  "desde": "2026-12-10",
+  "hasta": "2026-12-11",
+  "titulo": "Informe diario · 11 de diciembre de 2026",
+  "sintesis": "Sin cambios de nivel ni ataques confirmados contra mercantes en las rutas hacia Algeciras desde el último informe. Cambia el comportamiento del mercado en el Golfo de Omán, donde seis petroleros esperan al ralentí antes de acercarse a Fujairah y Sohar, y los hutíes reivindican, sin confirmación saudí, un ataque al puerto de Yeda. ReCAAP confirma un segundo abordaje en una semana en el estrecho de Singapur.",
+  "alerta": null
+ },
+ {
   "id": "diario-2026-12-10",
   "tipo": "diario",
   "fecha": "2026-12-10",

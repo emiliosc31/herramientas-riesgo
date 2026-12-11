@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "pasos": [
   {
    "id": "malaca",
@@ -9,13 +9,13 @@
    ],
    "nivel": 2,
    "riesgo": "Robo armado a bordo",
-   "resumen": "Repunte de robos tras diez meses tranquilos: tres buques abordados en marcha en el carril este del dispositivo de separación de tráfico en noviembre (2, 4 y 10), con un tripulante herido, y un granelero abordado por cuatro asaltantes armados en el canal Phillip el 3 de diciembre.",
-   "fecha": "2026-12-03",
-   "fuente": "NAVAREA XI 536/26 vía SAFETY4SEA",
-   "url": "https://safety4sea.com/bulk-carrier-boarded-by-armed-robbers-in-singapore-strait/",
+   "resumen": "Repunte de robos tras diez meses tranquilos: cinco buques abordados en marcha en el carril este del dispositivo de separación de tráfico desde noviembre (2, 4, 10 de noviembre y 3 y 7 de diciembre), con un tripulante herido. ReCAAP contabiliza 31 incidentes en Malaca y Singapur en 2026 y pide más patrullas a los Estados ribereños.",
+   "fecha": "2026-12-07",
+   "fuente": "ReCAAP ISC (informe semanal 1-7 de diciembre)",
+   "url": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(01-07%20Dec%202026).pdf",
    "lat": 1.2,
    "lon": 103.8,
-   "fiab": "A2"
+   "fiab": "A1"
   },
   {
    "id": "ormuz",
@@ -92,13 +92,13 @@
    ],
    "nivel": 2,
    "riesgo": "Exposición indirecta (Mar Rojo)",
-   "resumen": "Vuelta de las navieras: 318 tránsitos del 16 al 22 de noviembre, 28% por debajo del nivel previo a la crisis en toneladas. ONE volvió el 15 de noviembre y Evergreen el 8.",
-   "fecha": "2026-11-26",
-   "fuente": "Lloyd's List Intelligence / Ahram Online",
-   "url": "https://english.ahram.org.eg/News/583266.aspx",
+   "resumen": "Vuelta progresiva de las navieras: en octubre cruzaron 1.490 buques, el máximo desde el inicio de la crisis del Mar Rojo. La Autoridad del Canal espera que varias grandes navieras recuperen todos sus servicios en 2027; Maersk y Hapag-Lloyd devuelven tres servicios Asia–Europa entre diciembre y enero.",
+   "fecha": "2026-12-08",
+   "fuente": "Autoridad del Canal de Suez vía Ahram Online",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585429",
    "lat": 30.6,
    "lon": 32.35,
-   "fiab": "B1"
+   "fiab": "A2"
   },
   {
    "id": "cabo",
@@ -241,6 +241,17 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-10",
+   "zona": "Golfo de Omán (Fujairah y Sohar)",
+   "tipo": "Operativo",
+   "titulo": "Seis petroleros esperan al ralentí antes de acercarse a Fujairah y Sohar",
+   "detalle": "Según datos de seguimiento de Bloomberg, seis petroleros que iban a cargar por trasbordo fuera de Ormuz aguardan en el Golfo de Omán o el mar Arábigo tras al menos cinco ataques desde el 4 de diciembre.",
+   "fuente": "OilPrice.com (Bloomberg, UKMTO)",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
    "fecha": "2026-12-09",
    "zona": "Ormuz (este del estrecho)",
    "tipo": "Geopolítico",
@@ -250,6 +261,28 @@
    "url": "https://straits.live/briefs/2026-12-09",
    "paso": "ormuz",
    "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican un ataque al puerto de Yeda",
+   "detalle": "Lo incluyen en cinco ataques contra Arabia Saudí; Riad solo confirma el impacto en una torre de la capital (13 heridos) y no hay daños verificados en el puerto ni en buques.",
+   "fuente": "Iran International (Reuters)",
+   "url": "https://www.iranintl.com/en/202612093204",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Puerto de Algeciras",
+   "tipo": "Operativo",
+   "titulo": "La APBA endurece el acceso de camiones hacia Tánger Med y Ceuta",
+   "detalle": "Solo entran camiones con cita del SUMC ligada a una reserva de embarque: los cargados desde 24 horas antes de la salida y los vacíos en las cuatro horas previas.",
+   "fuente": "El Estrecho Digital (Autoridad Portuaria de la Bahía de Algeciras)",
+   "url": "https://www.elestrechodigital.com/2026/12/09/el-puerto-de-algeciras-intensifica-los-controles-de-acceso-de-camiones-con-destino-a-tanger-med-y-ceuta",
+   "paso": "estrecho",
+   "fiab": "B1"
   },
   {
    "fecha": "2026-12-08",
@@ -338,6 +371,17 @@
    "url": "https://www.ceutaactualidad.com/ceuta/dfds-cancela-cuatro-conexiones-maritimas-entre-ceuta-algeciras-temporal/20261207132614290690.html",
    "paso": "estrecho",
    "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Cinco intrusos abordan un granelero en el carril este",
+   "detalle": "A 6,7 mn de Pulau Iyu Kecil (Indonesia), de madrugada; no iban armados, no robaron nada y la tripulación salió ilesa. ReCAAP suma 31 incidentes en Malaca y Singapur en 2026.",
+   "fuente": "ReCAAP ISC (informe semanal 1-7 de diciembre)",
+   "url": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(01-07%20Dec%202026).pdf",
+   "paso": "malaca",
+   "fiab": "A1"
   },
   {
    "fecha": "2026-12-06",
@@ -1160,28 +1204,28 @@
  "novedades": [
   {
    "fecha": "2026-12-10",
-   "paso": "bab",
-   "texto": "Bab el-Mandeb cerró noviembre con su mayor tráfico desde diciembre de 2023 (1.380 cruces) y sin ataques confirmados a mercantes desde agosto, pero los buques con vínculos saudíes siguen en el punto de mira. Sigue en alto."
+   "paso": "ormuz",
+   "texto": "Seis petroleros con destino a Fujairah y Sohar esperan al ralentí tras al menos cinco ataques en el Golfo de Omán desde el 4 de diciembre. Ormuz sigue en crítico."
   },
   {
    "fecha": "2026-12-09",
-   "paso": "ormuz",
-   "texto": "JMIC sube la amenaza en el Golfo de Omán a «sustancial»; buques que se dan la vuelta y trasbordos que se alejan de Fujairah. Irán dice que otros dos petroleros ardieron (sin verificar). Ormuz sigue en crítico."
+   "paso": "yeda",
+   "texto": "Los hutíes reivindican un ataque al puerto de Yeda dentro de una oleada contra Arabia Saudí; Riad no lo confirma. Los puertos saudíes del Mar Rojo siguen en alto."
+  },
+  {
+   "fecha": "2026-12-09",
+   "paso": "estrecho",
+   "texto": "El puerto de Algeciras solo admite camiones hacia Tánger Med y Ceuta con cita y reserva de embarque, en ventanas horarias. Sin cambio de nivel."
   },
   {
    "fecha": "2026-12-08",
-   "paso": "aden",
-   "texto": "La seguridad armada del granelero MANTA MERVE, rumbo a Suez, repele a tiros a una lancha a 103 mn de Nishtun (Yemen). El Golfo de Adén sigue en alto."
+   "paso": "suez",
+   "texto": "La Autoridad del Canal de Suez prevé la vuelta completa de grandes navieras en 2027; octubre marcó el máximo de tránsitos desde la crisis. Sigue en vigilancia."
   },
   {
    "fecha": "2026-12-08",
-   "paso": "ormuz",
-   "texto": "Catar identifica el metanero alcanzado el 7 como su UMM SLAL y acusa a Irán; la Guardia Revolucionaria dice que otros tres petroleros chocaron con minas (sin verificar). Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-08",
-   "paso": "origen_sudam",
-   "texto": "Ecuador desarticula una red que contaminaba contenedores de banano hacia Europa (16 detenidos, 7,5 t); en Cartagena, 885 kg ligados a 3,2 t intervenidas en Valencia. El origen sudamericano sigue en alto."
+   "paso": "malaca",
+   "texto": "ReCAAP confirma un segundo abordaje en el estrecho de Singapur en una semana (7 de diciembre, sin heridos) y eleva a 31 los incidentes del año. Sigue en vigilancia."
   }
  ],
  "enlaces": {

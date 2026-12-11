@@ -1,0 +1,232 @@
+{
+ "id": "diario-2026-12-11",
+ "tipo": "diario",
+ "fecha": "2026-12-11",
+ "desde": "2026-12-10",
+ "hasta": "2026-12-11",
+ "titulo": "Informe diario · 11 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel ni ataques confirmados contra mercantes en las rutas hacia Algeciras desde el último informe. Cambia el comportamiento del mercado en el Golfo de Omán, donde seis petroleros esperan al ralentí antes de acercarse a Fujairah y Sohar, y los hutíes reivindican, sin confirmación saudí, un ataque al puerto de Yeda. ReCAAP confirma un segundo abordaje en una semana en el estrecho de Singapur.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Golfo de Omán y Ormuz: según datos de seguimiento recogidos por Bloomberg, seis petroleros que iban a cargar por trasbordo en Fujairah o Sohar esperan en el Golfo de Omán o el mar Arábigo. UKMTO ha registrado al menos cinco ataques a petroleros en la zona desde el 4 de diciembre. No hemos encontrado avisos nuevos de UKMTO del 10 ni del 11 de diciembre, y sigue sin confirmar la afirmación iraní de que dos petroleros ardieron el día 9.",
+    "Mar Rojo: los hutíes dicen haber atacado el 9 de diciembre el puerto de Yeda, una central en Jazán, instalaciones en Khamis Mushait y Farasan y una torre en Riad. Arabia Saudí solo ha confirmado el impacto en Riad (13 heridos); no hay daños verificados en Yeda ni ataques a buques. JMIC sigue sin registrar ataques confirmados a mercantes en el Mar Rojo desde el 24 de agosto.",
+    "Estrecho de Singapur: ReCAAP confirma que el 7 de diciembre cinco intrusos sin armas abordaron un granelero en el carril este, sin heridos ni robo. Es el segundo caso en una semana y el 31.º del año en Malaca y Singapur.",
+    "Canal de Suez: la Autoridad del Canal espera que varias grandes navieras recuperen todos sus servicios en 2027. Octubre cerró con 1.490 tránsitos, el máximo desde el inicio de la crisis, y Maersk y Hapag-Lloyd devuelven tres servicios Asia–Europa entre diciembre y enero.",
+    "Algeciras: la Autoridad Portuaria solo deja entrar camiones hacia Tánger Med y Ceuta con cita del SUMC y reserva de embarque, en ventanas horarias (24 horas antes de la salida los cargados, cuatro horas los vacíos). Es una medida de gestión del tráfico, no de control antidroga.",
+    "Contexto nacional: la Policía Nacional detuvo el 10 de diciembre a 33 personas en una nueva fase de la investigación sobre la infiltración del narcotráfico en la contratación de estibadores del puerto de Valencia. La prensa cita detenciones en Algeciras, pero no hemos podido confirmar ninguna relación con su puerto.",
+    "Sin novedades en las últimas 48 horas en el Golfo de Adén, Bab el-Mandeb (más allá de la reivindicación sobre Yeda), Golfo de Guinea, Panamá, el Cabo, Tánger Med, los puertos de África occidental ni los de origen sudamericanos."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo (Jebel Ali): la espera de petroleros indica que el trasbordo fuera de Ormuz ya no es una salida segura. Hay que contar con más retrasos y con primas de guerra altas también en el Golfo de Omán.",
+    "Rutas por Suez: el Mar Rojo sigue sin ataques confirmados a mercantes, pero los puertos saudíes siguen siendo objetivo. Un buque o una carga con vínculos saudíes sigue estando más expuesto.",
+    "Rutas desde Asia: el repunte de robos en el estrecho de Singapur es de baja violencia, pero es constante. Afecta sobre todo a buques lentos o de francobordo bajo.",
+    "Norte de África: las nuevas citas obligatorias en Algeciras pueden dejar fuera del embarque a camiones que lleguen sin reserva confirmada."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Evitar los trasbordos en Fujairah y Sohar mientras siga la racha de ataques; revisar con la aseguradora las cláusulas de guerra para el Golfo de Omán.",
+    "En el Mar Rojo, comprobar si el buque, el armador o la carga tienen vínculos saudíes antes de elegir la ruta por Suez.",
+    "En el estrecho de Singapur, reforzar la guardia nocturna y cerrar los accesos en el carril este.",
+    "Para cargas por carretera desde Tánger Med, confirmar la reserva de embarque y la cita del SUMC antes de llegar al puerto."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-10",
+   "zona": "Golfo de Omán (Fujairah y Sohar)",
+   "tipo": "Operativo",
+   "titulo": "Seis petroleros esperan al ralentí antes de acercarse a Fujairah y Sohar",
+   "detalle": "Según datos de seguimiento de Bloomberg, seis petroleros que iban a cargar por trasbordo fuera de Ormuz aguardan en el Golfo de Omán o el mar Arábigo tras al menos cinco ataques desde el 4 de diciembre.",
+   "fuente": "OilPrice.com (Bloomberg, UKMTO)",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican un ataque al puerto de Yeda",
+   "detalle": "Lo incluyen en cinco ataques contra Arabia Saudí; Riad solo confirma el impacto en una torre de la capital (13 heridos) y no hay daños verificados en el puerto ni en buques.",
+   "fuente": "Iran International (Reuters)",
+   "url": "https://www.iranintl.com/en/202612093204",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Puerto de Algeciras",
+   "tipo": "Operativo",
+   "titulo": "La APBA endurece el acceso de camiones hacia Tánger Med y Ceuta",
+   "detalle": "Solo entran camiones con cita del SUMC ligada a una reserva de embarque: los cargados desde 24 horas antes de la salida y los vacíos en las cuatro horas previas.",
+   "fuente": "El Estrecho Digital (Autoridad Portuaria de la Bahía de Algeciras)",
+   "url": "https://www.elestrechodigital.com/2026/12/09/el-puerto-de-algeciras-intensifica-los-controles-de-acceso-de-camiones-con-destino-a-tanger-med-y-ceuta",
+   "paso": "estrecho",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Cinco intrusos abordan un granelero en el carril este",
+   "detalle": "A 6,7 mn de Pulau Iyu Kecil (Indonesia), de madrugada; no iban armados, no robaron nada y la tripulación salió ilesa. ReCAAP suma 31 incidentes en Malaca y Singapur en 2026.",
+   "fuente": "ReCAAP ISC (informe semanal 1-7 de diciembre)",
+   "url": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(01-07%20Dec%202026).pdf",
+   "paso": "malaca",
+   "fiab": "A1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "OilPrice.com: los armadores de petroleros recelan de los trasbordos fuera de Ormuz (10 de diciembre)",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html"
+  },
+  {
+   "t": "Iran International (Reuters): los hutíes dicen haber atacado una torre en Riad y el puerto de Yeda (9 de diciembre)",
+   "url": "https://www.iranintl.com/en/202612093204"
+  },
+  {
+   "t": "ReCAAP ISC: informe semanal del 1 al 7 de diciembre de 2026",
+   "url": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(01-07%20Dec%202026).pdf"
+  },
+  {
+   "t": "Ahram Online: el Canal de Suez espera la vuelta completa de las grandes navieras en 2027 (8 de diciembre)",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585429"
+  },
+  {
+   "t": "El Estrecho Digital: el puerto de Algeciras endurece el acceso de camiones hacia Tánger Med y Ceuta (9 de diciembre)",
+   "url": "https://www.elestrechodigital.com/2026/12/09/el-puerto-de-algeciras-intensifica-los-controles-de-acceso-de-camiones-con-destino-a-tanger-med-y-ceuta"
+  },
+  {
+   "t": "Diario de Alicante: 33 detenidos por una trama para infiltrar narcos en el puerto de Valencia (10 de diciembre)",
+   "url": "https://diariodealicante.net/detenidos-puerto-valencia-trama-corrupcion/"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
