@@ -1,0 +1,195 @@
+{
+ "id": "diario-2026-12-12",
+ "tipo": "diario",
+ "fecha": "2026-12-12",
+ "desde": "2026-12-11",
+ "hasta": "2026-12-12",
+ "titulo": "Informe diario · 12 de diciembre de 2026",
+ "sintesis": "Nuevo ataque en Ormuz: un petrolero fue alcanzado por un proyectil el 11 de diciembre al salir del estrecho, sin heridos. Los hutíes declaran el puerto de Yeda «objetivo legítimo» y piden evacuarlo, aunque no hay daños confirmados en buques. No hay cambios de nivel en ningún punto de paso.",
+ "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 11 de diciembre de un petrolero alcanzado en el costado de babor por un proyectil al salir del Estrecho de Ormuz, a 15 mn al noreste de Khasab, con la tripulación a salvo y sin contaminación. Es al menos el noveno buque alcanzado junto a Ormuz desde el 1 de diciembre.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Estrecho de Ormuz: UKMTO recibió con retraso el aviso de un petrolero alcanzado por un proyectil el 11 de diciembre durante su tránsito de salida, a unas 15 mn al noreste de Khasab (Omán). La tripulación está a salvo y no hay contaminación; no se ha identificado el buque ni el origen del proyectil. Es el segundo impacto en la misma zona de salida en cinco días, tras el del metanero UMM SLAL el 7 de diciembre.",
+    "Mar Rojo: el portavoz militar hutí declaró el 11 de diciembre el puerto de Yeda «objetivo legítimo», en respuesta a los bombardeos saudíes sobre Hodeida, y pidió evacuarlo junto con torres del distrito financiero de Riad. Poco después, la coalición saudí dijo haber derribado un dron lanzado hacia la región occidental del reino, sin precisar si iba contra el puerto. Sigue sin haber ataques confirmados contra mercantes en el Mar Rojo.",
+    "Algeciras: la Fiscalía de Andalucía advirtió el 10 de diciembre de que siguen creciendo las entradas de cocaína y hachís por los puertos de Málaga y Algeciras y de que las redes internacionales se asientan en la región. No aportó cifras nuevas del puerto.",
+    "Sin novedades en las últimas 48 horas en el Golfo de Adén, Bab el-Mandeb, los estrechos de Malaca y Singapur, el Golfo de Guinea, Suez, Panamá, el Cabo, Tánger Med y el cruce del Estrecho, ni en los puertos de origen de Sudamérica, África occidental, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo (Jebel Ali, vía Suez o el Cabo): el riesgo de impacto se mantiene también en el tránsito de salida, no solo en los fondeaderos del Golfo de Omán. Ormuz sigue en nivel crítico.",
+    "Ruta desde puertos saudíes del Mar Rojo: la amenaza explícita sobre Yeda aumenta la probabilidad de interrupciones en el puerto y de recargos de seguro, aunque por ahora no hay daños verificados. El nivel se mantiene en alto.",
+    "Rutas por Suez: la tensión entre los hutíes y Arabia Saudí no se ha trasladado a ataques contra mercantes en tránsito, pero los buques con vínculos saudíes siguen estando más expuestos.",
+    "Llegada a Algeciras: el aviso de la Fiscalía confirma la presión del narcotráfico sobre el puerto, ya reflejada en el nivel alto del punto de paso."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas desde dentro del Golfo, valorar retrasar las salidas o sacarlas por tierra hasta Omán, y confirmar con la aseguradora la cobertura de guerra para el tránsito de Ormuz.",
+    "Revisar las escalas en Yeda: tener un puerto alternativo previsto y comprobar con el armador las cláusulas de desvío y de guerra.",
+    "En el Mar Rojo, seguir comprobando los vínculos saudíes del buque, del armador y de la carga antes de elegir la ruta por Suez.",
+    "En Algeciras, mantener los controles de precinto y la trazabilidad de los contenedores procedentes de Sudamérica y África occidental."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-11",
+   "zona": "Ormuz (15 mn al NE de Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO recibió con retraso el aviso: impacto en el costado de babor durante el tránsito de salida, tripulación a salvo y sin contaminación; buque sin identificar.",
+   "fuente": "Middle East Eye (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-11",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes declaran el puerto de Yeda objetivo legítimo y piden evacuarlo",
+   "detalle": "Lo justifican por los bombardeos saudíes sobre Hodeida; la coalición dice haber derribado un dron lanzado hacia la región de Yeda. Sin daños confirmados en el puerto ni en buques.",
+   "fuente": "SRN News (Reuters)",
+   "url": "https://srnnews.com/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+   "paso": "yeda",
+   "fiab": "B2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Middle East Eye (UKMTO): petrolero alcanzado por un proyectil al salir de Ormuz (12 de diciembre)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says"
+  },
+  {
+   "t": "SRN News (Reuters): los hutíes amenazan las torres de Riad y el puerto de Yeda (11 de diciembre)",
+   "url": "https://srnnews.com/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/"
+  },
+  {
+   "t": "Moncloa.com: la Fiscalía alerta del arraigo del narcotráfico en Málaga y Algeciras (11 de diciembre)",
+   "url": "https://www.moncloa.com/2026/12/11/narcotrafico-malaga-algeciras-fiscalia-3485189"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

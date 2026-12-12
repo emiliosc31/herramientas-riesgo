@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11",
+ "asof": "2026-12-12",
  "pasos": [
   {
    "id": "malaca",
@@ -25,13 +25,13 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos ocho buques alcanzados entre el 1 y el 7 de diciembre, entre ellos el metanero catarí UMM SLAL, incendiado a 9 mn de Khasab, y cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan. JMIC elevó el 6 de diciembre la amenaza en el Golfo de Omán a «sustancial» (Ormuz sigue en «severa»); algunos buques se dan la vuelta y los trasbordos se alejan de Fujairah hacia Omán. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma, sin verificar, que varios petroleros chocaron con minas.",
-   "fecha": "2026-12-09",
-   "fuente": "JMIC y Bloomberg vía Insurance Journal",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos nueve buques alcanzados desde el 1 de diciembre, entre ellos el metanero catarí UMM SLAL, incendiado a 9 mn de Khasab, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan y, el 11 de diciembre, otro petrolero alcanzado al salir del estrecho a 15 mn al noreste de Khasab (tripulación a salvo). JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»; los trasbordos se alejan de Fujairah y varios petroleros esperan al ralentí. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma, sin verificar, que varios petroleros chocaron con minas.",
+   "fecha": "2026-12-11",
+   "fuente": "UKMTO vía Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
    "lat": 26.5,
    "lon": 56.4,
-   "fiab": "B1"
+   "fiab": "A1"
   },
   {
    "id": "aden",
@@ -75,13 +75,13 @@
    ],
    "nivel": 3,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "Los hutíes señalaron Yeda, Jazán, Yanbu y el puerto industrial Rey Fahd como objetivos y atacaron Jazán y Yeda a finales de noviembre. En la isla de Farasan, un misil alcanzó el muelle del puerto el 5 de diciembre y la central eléctrica fue atacada el 6, según la coalición saudí.",
-   "fecha": "2026-12-06",
-   "fuente": "AFP vía 24 News HD (coalición saudí)",
-   "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+   "resumen": "Los hutíes declararon el 11 de diciembre el puerto de Yeda «objetivo legítimo», en respuesta a los bombardeos saudíes sobre Hodeida, y pidieron evacuarlo; poco después la coalición saudí derribó un dron lanzado hacia la región occidental del reino. Ya habían señalado Yeda, Jazán, Yanbu y el puerto industrial Rey Fahd y atacado Jazán y Yeda a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre. No hay daños confirmados en buques.",
+   "fecha": "2026-12-11",
+   "fuente": "Reuters vía SRN News",
+   "url": "https://srnnews.com/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
    "lat": 21.5,
    "lon": 39.15,
-   "fiab": "C2"
+   "fiab": "B2"
   },
   {
    "id": "suez",
@@ -240,6 +240,28 @@
   }
  ],
  "incidentes": [
+  {
+   "fecha": "2026-12-11",
+   "zona": "Ormuz (15 mn al NE de Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO recibió con retraso el aviso: impacto en el costado de babor durante el tránsito de salida, tripulación a salvo y sin contaminación; buque sin identificar.",
+   "fuente": "Middle East Eye (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-11",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes declaran el puerto de Yeda objetivo legítimo y piden evacuarlo",
+   "detalle": "Lo justifican por los bombardeos saudíes sobre Hodeida; la coalición dice haber derribado un dron lanzado hacia la región de Yeda. Sin daños confirmados en el puerto ni en buques.",
+   "fuente": "SRN News (Reuters)",
+   "url": "https://srnnews.com/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
   {
    "fecha": "2026-12-10",
    "zona": "Golfo de Omán (Fujairah y Sohar)",
@@ -1203,6 +1225,16 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-11",
+   "paso": "ormuz",
+   "texto": "UKMTO informa de otro petrolero alcanzado por un proyectil al salir de Ormuz, a 15 mn al noreste de Khasab, sin heridos. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-11",
+   "paso": "yeda",
+   "texto": "Los hutíes declaran el puerto de Yeda objetivo legítimo y piden evacuarlo; la coalición saudí derriba un dron. Los puertos saudíes del Mar Rojo siguen en alto."
+  },
+  {
    "fecha": "2026-12-10",
    "paso": "ormuz",
    "texto": "Seis petroleros con destino a Fujairah y Sohar esperan al ralentí tras al menos cinco ataques en el Golfo de Omán desde el 4 de diciembre. Ormuz sigue en crítico."
@@ -1216,16 +1248,6 @@
    "fecha": "2026-12-09",
    "paso": "estrecho",
    "texto": "El puerto de Algeciras solo admite camiones hacia Tánger Med y Ceuta con cita y reserva de embarque, en ventanas horarias. Sin cambio de nivel."
-  },
-  {
-   "fecha": "2026-12-08",
-   "paso": "suez",
-   "texto": "La Autoridad del Canal de Suez prevé la vuelta completa de grandes navieras en 2027; octubre marcó el máximo de tránsitos desde la crisis. Sigue en vigilancia."
-  },
-  {
-   "fecha": "2026-12-08",
-   "paso": "malaca",
-   "texto": "ReCAAP confirma un segundo abordaje en el estrecho de Singapur en una semana (7 de diciembre, sin heridos) y eleva a 31 los incidentes del año. Sigue en vigilancia."
   }
  ],
  "enlaces": {
