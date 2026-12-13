@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-13",
+  "tipo": "diario",
+  "fecha": "2026-12-13",
+  "desde": "2026-12-12",
+  "hasta": "2026-12-13",
+  "titulo": "Informe diario · 13 de diciembre de 2026",
+  "sintesis": "Nuevo ataque en el Golfo de Adén: un esquife disparó el 11 de diciembre contra un petrolero a 60 mn al suroeste de Adén y fue repelido por la seguridad armada; no figuraba en el informe anterior. La India identifica como CAPTAIN LEON el petrolero alcanzado el 11 al salir de Ormuz, y los hutíes reivindican, sin confirmación saudí, un ataque al puerto de Yeda. No hay cambios de nivel en ningún punto de paso.",
+  "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 11 de diciembre (aviso 239-26) de que un esquife con cinco hombres disparó varias veces contra un petrolero a unas 60 mn al suroeste de Adén; la seguridad armada devolvió el fuego, el esquife se retiró y buque y tripulación están a salvo. En Ormuz, la India confirma que el petrolero alcanzado el 11 de diciembre es el CAPTAIN LEON, con 19 tripulantes ilesos."
+ },
+ {
   "id": "diario-2026-12-12",
   "tipo": "diario",
   "fecha": "2026-12-12",

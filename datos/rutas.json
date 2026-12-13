@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "pasos": [
   {
    "id": "malaca",
@@ -25,13 +25,13 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos nueve buques alcanzados desde el 1 de diciembre, entre ellos el metanero catarí UMM SLAL, incendiado a 9 mn de Khasab, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan y, el 11 de diciembre, otro petrolero alcanzado al salir del estrecho a 15 mn al noreste de Khasab (tripulación a salvo). JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»; los trasbordos se alejan de Fujairah y varios petroleros esperan al ralentí. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma, sin verificar, que varios petroleros chocaron con minas.",
-   "fecha": "2026-12-11",
-   "fuente": "UKMTO vía Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos nueve buques alcanzados desde el 1 de diciembre, entre ellos el metanero catarí UMM SLAL, incendiado a 9 mn de Khasab, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan y, el 11 de diciembre, el quimiquero-petrolero CAPTAIN LEON (Islas Marshall), alcanzado al salir del estrecho a unas 15 mn al noreste de Khasab con sus 19 tripulantes ilesos. JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»; los trasbordos se alejan de Fujairah y varios petroleros esperan al ralentí. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma, sin verificar, que varios petroleros chocaron con minas, el último un superpetrolero, según anunció el 12 de diciembre.",
+   "fecha": "2026-12-12",
+   "fuente": "Gobierno de la India vía The Express Tribune (Anadolu/Reuters)",
+   "url": "https://tribune.com.pk/story/2645334/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india",
    "lat": 26.5,
    "lon": 56.4,
-   "fiab": "A1"
+   "fiab": "A2"
   },
   {
    "id": "aden",
@@ -42,13 +42,13 @@
    ],
    "nivel": 3,
    "riesgo": "Piratería somalí",
-   "resumen": "Piratería al alza con la calma entre monzones, que según JMIC abre una ventana de ataques hasta marzo. El 8 de diciembre la seguridad armada del granelero MANTA MERVE repelió a tiros a una lancha a 103 mn al sureste de Nishtun; el 28 de noviembre, seis piratas abordaron el portacontenedores MARSA VIRGO y la tripulación se refugió en la ciudadela. UKMTO contabiliza 48 incidentes en la región en 2026.",
-   "fecha": "2026-12-08",
-   "fuente": "UKMTO vía The Maritime Executive",
-   "url": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen",
+   "resumen": "Piratería al alza con la calma entre monzones, que según JMIC abre una ventana de ataques hasta marzo. El 11 de diciembre un esquife con cinco hombres disparó contra un petrolero a 60 mn al suroeste de Adén y se retiró ante la seguridad armada; el 8, la del granelero MANTA MERVE repelió otra lancha a 103 mn al sureste de Nishtun, y el 28 de noviembre seis piratas abordaron el portacontenedores MARSA VIRGO. UKMTO contabiliza unos 49 incidentes relacionados con la piratería en la región en 2026.",
+   "fecha": "2026-12-11",
+   "fuente": "UKMTO vía Ahram Online (AP)",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585686",
    "lat": 13.0,
    "lon": 48.5,
-   "fiab": "A2"
+   "fiab": "A1"
   },
   {
    "id": "bab",
@@ -75,13 +75,13 @@
    ],
    "nivel": 3,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "Los hutíes declararon el 11 de diciembre el puerto de Yeda «objetivo legítimo», en respuesta a los bombardeos saudíes sobre Hodeida, y pidieron evacuarlo; poco después la coalición saudí derribó un dron lanzado hacia la región occidental del reino. Ya habían señalado Yeda, Jazán, Yanbu y el puerto industrial Rey Fahd y atacado Jazán y Yeda a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre. No hay daños confirmados en buques.",
-   "fecha": "2026-12-11",
-   "fuente": "Reuters vía SRN News",
-   "url": "https://srnnews.com/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+   "resumen": "Los hutíes declararon el 11 de diciembre el puerto de Yeda «objetivo legítimo», en respuesta a los bombardeos saudíes sobre Hodeida, y el 12 reivindicaron un ataque contra él con daños materiales, junto con golpes al oleoducto Este-Oeste y a Riad; Arabia Saudí no lo ha confirmado. Ya habían atacado Jazán y Yeda a finales de noviembre y un misil alcanzó el muelle de Farasan el 5 de diciembre. No hay daños confirmados en buques.",
+   "fecha": "2026-12-12",
+   "fuente": "Saba vía Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
    "lat": 21.5,
    "lon": 39.15,
-   "fiab": "B2"
+   "fiab": "C3"
   },
   {
    "id": "suez",
@@ -241,6 +241,39 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-12",
+   "zona": "Ormuz (salida del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "La India identifica el petrolero alcanzado el 11 de diciembre: MT CAPTAIN LEON",
+   "detalle": "El ministro indio de Navegación informa de que el quimiquero-petrolero de bandera de Islas Marshall fue alcanzado por un proyectil al cruzar Ormuz; sus 19 tripulantes indios, ilesos. Probablemente es el buque del aviso de UKMTO del 11.",
+   "fuente": "The Express Tribune (Anadolu/Reuters)",
+   "url": "https://tribune.com.pk/story/2645334/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Ormuz (ruta sur)",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que un superpetrolero chocó con una mina",
+   "detalle": "Según la marina de la Guardia Revolucionaria, un petrolero con más de 2 millones de barriles que usaba una ruta no autorizada explotó y quedó abandonado en la costa sur; ninguna autoridad marítima lo ha confirmado.",
+   "fuente": "Middle East Eye (Fars)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican un nuevo ataque al puerto de Yeda",
+   "detalle": "Dentro de cinco operaciones contra Arabia Saudí (oleoducto Este-Oeste, planta de gas y distrito financiero de Riad), los hutíes afirman haber causado daños materiales en el puerto; Riad no lo ha comentado.",
+   "fuente": "Middle East Eye (Saba)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
    "fecha": "2026-12-11",
    "zona": "Ormuz (15 mn al NE de Khasab)",
    "tipo": "Geopolítico",
@@ -263,6 +296,17 @@
    "fiab": "B2"
   },
   {
+   "fecha": "2026-12-11",
+   "zona": "Golfo de Adén (60 mn al SO de Adén)",
+   "tipo": "Piratería",
+   "titulo": "Esquife con cinco hombres dispara contra un petrolero",
+   "detalle": "UKMTO (aviso 239-26): la seguridad armada del petrolero devolvió el fuego y el esquife se retiró; buque y tripulación a salvo.",
+   "fuente": "Ahram Online (AP, UKMTO)",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585686",
+   "paso": "aden",
+   "fiab": "A1"
+  },
+  {
    "fecha": "2026-12-10",
    "zona": "Golfo de Omán (Fujairah y Sohar)",
    "tipo": "Operativo",
@@ -272,6 +316,17 @@
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
    "paso": "ormuz",
    "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-10",
+   "zona": "Valencia, Oviedo y Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "Operación Spider II: 33 detenidos por colocar estibadores al servicio del narcotráfico",
+   "detalle": "La Policía Nacional detiene a la cúpula del centro de empleo portuario de Valencia por controlar contrataciones para facilitar la entrada de cocaína; hubo detenciones también en Algeciras.",
+   "fuente": "Moncloa.com",
+   "url": "https://www.moncloa.com/2026/12/12/policia-nacional-operacion-spider-valencia-33-detenidos-3485504",
+   "paso": "algeciras",
+   "fiab": "C2"
   },
   {
    "fecha": "2026-12-09",
@@ -1225,6 +1280,21 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-12",
+   "paso": "ormuz",
+   "texto": "La India identifica el petrolero alcanzado el 11 de diciembre al salir de Ormuz: el CAPTAIN LEON, con 19 tripulantes ilesos. Irán afirma, sin confirmar, que otro superpetrolero chocó con una mina. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-12",
+   "paso": "yeda",
+   "texto": "Los hutíes reivindican un ataque al puerto de Yeda con daños materiales; Riad no lo confirma. Los puertos saudíes del Mar Rojo siguen en alto."
+  },
+  {
+   "fecha": "2026-12-11",
+   "paso": "aden",
+   "texto": "Un esquife con cinco hombres dispara contra un petrolero a 60 mn al suroeste de Adén; la seguridad armada lo repele. El Golfo de Adén sigue en alto."
+  },
+  {
    "fecha": "2026-12-11",
    "paso": "ormuz",
    "texto": "UKMTO informa de otro petrolero alcanzado por un proyectil al salir de Ormuz, a 15 mn al noreste de Khasab, sin heridos. Ormuz sigue en crítico."
@@ -1233,21 +1303,6 @@
    "fecha": "2026-12-11",
    "paso": "yeda",
    "texto": "Los hutíes declaran el puerto de Yeda objetivo legítimo y piden evacuarlo; la coalición saudí derriba un dron. Los puertos saudíes del Mar Rojo siguen en alto."
-  },
-  {
-   "fecha": "2026-12-10",
-   "paso": "ormuz",
-   "texto": "Seis petroleros con destino a Fujairah y Sohar esperan al ralentí tras al menos cinco ataques en el Golfo de Omán desde el 4 de diciembre. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-09",
-   "paso": "yeda",
-   "texto": "Los hutíes reivindican un ataque al puerto de Yeda dentro de una oleada contra Arabia Saudí; Riad no lo confirma. Los puertos saudíes del Mar Rojo siguen en alto."
-  },
-  {
-   "fecha": "2026-12-09",
-   "paso": "estrecho",
-   "texto": "El puerto de Algeciras solo admite camiones hacia Tánger Med y Ceuta con cita y reserva de embarque, en ventanas horarias. Sin cambio de nivel."
   }
  ],
  "enlaces": {
