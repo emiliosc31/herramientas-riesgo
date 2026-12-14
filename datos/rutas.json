@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-13",
+ "asof": "2026-12-14",
  "pasos": [
   {
    "id": "malaca",
@@ -25,13 +25,13 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos nueve buques alcanzados desde el 1 de diciembre, entre ellos el metanero catarí UMM SLAL, incendiado a 9 mn de Khasab, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan y, el 11 de diciembre, el quimiquero-petrolero CAPTAIN LEON (Islas Marshall), alcanzado al salir del estrecho a unas 15 mn al noreste de Khasab con sus 19 tripulantes ilesos. JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»; los trasbordos se alejan de Fujairah y varios petroleros esperan al ralentí. EE. UU. inutiliza buques que intentan romper su bloqueo e Irán afirma, sin verificar, que varios petroleros chocaron con minas, el último un superpetrolero, según anunció el 12 de diciembre.",
-   "fecha": "2026-12-12",
-   "fuente": "Gobierno de la India vía The Express Tribune (Anadolu/Reuters)",
-   "url": "https://tribune.com.pk/story/2645334/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos diez buques alcanzados desde el 1 de diciembre; el último, un petrolero que salía del estrecho, incendiado el 14 de diciembre por un proyectil a unas 11 mn al noreste de Limah (Omán), sin víctimas. Antes cayeron el metanero catarí UMM SLAL, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan y el CAPTAIN LEON (11 de diciembre). JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»: solo 95 tránsitos entre el 10 y el 12 de diciembre (unos 32 al día, frente a 138 en 2025) y unos 182 buques fondeados al este del estrecho. Irán sigue afirmando, sin verificación, que petroleros en rutas «no autorizadas» chocan con minas; el último anuncio, el 13 de diciembre.",
+   "fecha": "2026-12-14",
+   "fuente": "UKMTO vía Daily Sun (AFP)",
+   "url": "https://www.daily-sun.com/world/914758",
    "lat": 26.5,
    "lon": 56.4,
-   "fiab": "A2"
+   "fiab": "A1"
   },
   {
    "id": "aden",
@@ -42,13 +42,13 @@
    ],
    "nivel": 3,
    "riesgo": "Piratería somalí",
-   "resumen": "Piratería al alza con la calma entre monzones, que según JMIC abre una ventana de ataques hasta marzo. El 11 de diciembre un esquife con cinco hombres disparó contra un petrolero a 60 mn al suroeste de Adén y se retiró ante la seguridad armada; el 8, la del granelero MANTA MERVE repelió otra lancha a 103 mn al sureste de Nishtun, y el 28 de noviembre seis piratas abordaron el portacontenedores MARSA VIRGO. UKMTO contabiliza unos 49 incidentes relacionados con la piratería en la región en 2026.",
-   "fecha": "2026-12-11",
-   "fuente": "UKMTO vía Ahram Online (AP)",
-   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585686",
+   "resumen": "Piratería al alza con la calma entre monzones, que según JMIC abre una ventana de ataques hasta marzo. El 11 de diciembre un esquife con cinco hombres disparó contra el petrolero FOS MERCURY a 60 mn al suroeste de Adén y se retiró ante la seguridad armada; el 8, la del granelero MANTA MERVE repelió otra lancha a 103 mn al sureste de Nishtun, y el 28 de noviembre seis piratas abordaron el portacontenedores MARSA VIRGO. UKMTO contabiliza unos 49 incidentes relacionados con la piratería en la región en 2026. Además, el 12 de diciembre drones hutíes alcanzaron la sede de los guardacostas en el puerto de Adén, con cuatro muertos.",
+   "fecha": "2026-12-13",
+   "fuente": "JMIC vía Gulf News",
+   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368",
    "lat": 13.0,
    "lon": 48.5,
-   "fiab": "A1"
+   "fiab": "A2"
   },
   {
    "id": "bab",
@@ -92,13 +92,13 @@
    ],
    "nivel": 2,
    "riesgo": "Exposición indirecta (Mar Rojo)",
-   "resumen": "Vuelta progresiva de las navieras: en octubre cruzaron 1.490 buques, el máximo desde el inicio de la crisis del Mar Rojo. La Autoridad del Canal espera que varias grandes navieras recuperen todos sus servicios en 2027; Maersk y Hapag-Lloyd devuelven tres servicios Asia–Europa entre diciembre y enero.",
-   "fecha": "2026-12-08",
-   "fuente": "Autoridad del Canal de Suez vía Ahram Online",
-   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585429",
+   "resumen": "Vuelta progresiva de las navieras: en noviembre cruzaron 1.550 buques, un 33,6 % más que un año antes, el máximo desde el inicio de la crisis del Mar Rojo. Maersk y Hapag-Lloyd devuelven tres servicios Asia–Europa entre diciembre y enero y ONE acordó el 8 de diciembre con la Autoridad del Canal volver de forma gradual; según Xeneta, la capacidad semanal por el Mar Rojo ronda ya el 74 % de la previa a la crisis. JMIC mantiene el norte del Mar Rojo y Suez en amenaza «moderada».",
+   "fecha": "2026-12-13",
+   "fuente": "Autoridad del Canal de Suez y Xeneta vía MasContainer",
+   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/",
    "lat": 30.6,
    "lon": 32.35,
-   "fiab": "A2"
+   "fiab": "B2"
   },
   {
    "id": "cabo",
@@ -241,6 +241,61 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (11 mn al NE de Limah, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero incendiado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO: impacto en el costado de estribor durante el tránsito de salida, con incendio a bordo; sin víctimas y con las autoridades investigando. Buque sin identificar.",
+   "fuente": "Daily Sun (AFP, UKMTO)",
+   "url": "https://www.daily-sun.com/world/914758",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Ormuz (este del estrecho e isla de Ghannam)",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros tres petroleros chocaron con minas",
+   "detalle": "Según Irán, ardieron en rutas que considera no autorizadas pese a ir escoltados por aviones de EE. UU.; ninguna autoridad marítima lo ha corroborado.",
+   "fuente": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "JMIC: solo 95 tránsitos en tres días y unos 182 buques esperando",
+   "detalle": "Entre el 10 y el 12 de diciembre cruzaron unos 32 buques al día, frente a unos 138 en 2025; JMIC identifica el petrolero tiroteado en Adén el 11 como FOS MERCURY.",
+   "fuente": "Gulf News (JMIC)",
+   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Puerto de Adén (Al Tawahi)",
+   "tipo": "Geopolítico",
+   "titulo": "Drones hutíes contra la sede de los guardacostas en Adén",
+   "detalle": "Cuatro muertos, tres heridos y dos desaparecidos según las autoridades locales, dos días después de que los guardacostas interceptaran un buque sospechoso de llevar armas iraníes.",
+   "fuente": "The Express Tribune (Anadolu/Reuters/AFP)",
+   "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+   "paso": "aden",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Cartagena (Colombia)",
+   "tipo": "Crimen organizado",
+   "titulo": "978 kg de cocaína en una embarcación en el puerto de Cartagena",
+   "detalle": "La Policía Antinarcóticos halla la droga, con 83 kg de marihuana, oculta en una embarcación de 47 pies que iba de Turbo a San Andrés; tráfico de cabotaje, no contenerizado.",
+   "fuente": "El Heraldo (Policía Nacional de Colombia)",
+   "url": "https://www.elheraldo.co/colombia/2026/12/12/policia-incauto-mas-de-una-tonelada-de-cocaina-y-marihuana-hallada-dentro-de-una-embarcacion-en-el-puerto-de-cartagena/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
    "fecha": "2026-12-12",
    "zona": "Ormuz (salida del estrecho)",
    "tipo": "Geopolítico",
@@ -360,6 +415,17 @@
    "url": "https://www.elestrechodigital.com/2026/12/09/el-puerto-de-algeciras-intensifica-los-controles-de-acceso-de-camiones-con-destino-a-tanger-med-y-ceuta",
    "paso": "estrecho",
    "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Canal de Suez",
+   "tipo": "Operativo",
+   "titulo": "ONE acuerda con la Autoridad del Canal volver gradualmente a Suez",
+   "detalle": "Se suma a Maersk y Hapag-Lloyd; en noviembre cruzaron 1.550 buques (+33,6 % interanual) y la capacidad semanal por el Mar Rojo ronda el 74 % de la previa a la crisis.",
+   "fuente": "MasContainer (Autoridad del Canal de Suez, Xeneta)",
+   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/",
+   "paso": "suez",
+   "fiab": "B2"
   },
   {
    "fecha": "2026-12-08",
@@ -1280,29 +1346,29 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-14",
+   "paso": "ormuz",
+   "texto": "UKMTO informa de otro petrolero incendiado por un proyectil al salir de Ormuz, a unas 11 mn al noreste de Limah (Omán), sin víctimas. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-13",
+   "paso": "ormuz",
+   "texto": "JMIC cuenta solo 95 tránsitos por Ormuz entre el 10 y el 12 de diciembre y unos 182 buques esperando; Irán afirma, sin verificar, que otros tres petroleros chocaron con minas. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-13",
+   "paso": "aden",
+   "texto": "JMIC identifica como FOS MERCURY el petrolero tiroteado el 11 al suroeste de Adén, y drones hutíes matan a cuatro personas en la sede de los guardacostas del puerto de Adén. El Golfo de Adén sigue en alto."
+  },
+  {
+   "fecha": "2026-12-13",
+   "paso": "suez",
+   "texto": "ONE se suma a Maersk y Hapag-Lloyd en la vuelta a Suez; en noviembre cruzaron el canal 1.550 buques. Suez sigue en vigilancia."
+  },
+  {
    "fecha": "2026-12-12",
    "paso": "ormuz",
    "texto": "La India identifica el petrolero alcanzado el 11 de diciembre al salir de Ormuz: el CAPTAIN LEON, con 19 tripulantes ilesos. Irán afirma, sin confirmar, que otro superpetrolero chocó con una mina. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-12",
-   "paso": "yeda",
-   "texto": "Los hutíes reivindican un ataque al puerto de Yeda con daños materiales; Riad no lo confirma. Los puertos saudíes del Mar Rojo siguen en alto."
-  },
-  {
-   "fecha": "2026-12-11",
-   "paso": "aden",
-   "texto": "Un esquife con cinco hombres dispara contra un petrolero a 60 mn al suroeste de Adén; la seguridad armada lo repele. El Golfo de Adén sigue en alto."
-  },
-  {
-   "fecha": "2026-12-11",
-   "paso": "ormuz",
-   "texto": "UKMTO informa de otro petrolero alcanzado por un proyectil al salir de Ormuz, a 15 mn al noreste de Khasab, sin heridos. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-11",
-   "paso": "yeda",
-   "texto": "Los hutíes declaran el puerto de Yeda objetivo legítimo y piden evacuarlo; la coalición saudí derriba un dron. Los puertos saudíes del Mar Rojo siguen en alto."
   }
  ],
  "enlaces": {
