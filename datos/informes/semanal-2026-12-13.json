@@ -1,0 +1,467 @@
+{
+ "id": "semanal-2026-12-13",
+ "tipo": "semanal",
+ "fecha": "2026-12-13",
+ "desde": "2026-12-07",
+ "hasta": "2026-12-13",
+ "titulo": "Informe semanal · del 7 al 13 de diciembre de 2026",
+ "sintesis": "Sin cambios de nivel, pero el foco de los ataques en Ormuz vuelve al propio estrecho: dos buques alcanzados el 7 de diciembre frente a Khasab, entre ellos el metanero UMM SLAL, y el petrolero CAPTAIN LEON el 11, mientras el tráfico cae a unos 32 tránsitos diarios. La piratería se reactiva en el Golfo de Adén con dos ataques a tiros repelidos (8 y 11 de diciembre) y los hutíes amenazan y reivindican ataques contra el puerto saudí de Yeda.",
+ "alerta": "Ataques en una ruta hacia Algeciras: al menos tres buques alcanzados por proyectiles en el Estrecho de Ormuz entre el 7 y el 11 de diciembre, y dos ataques con disparos de esquifes piratas contra un granelero y un petrolero en el Golfo de Adén (8 y 11 de diciembre), repelidos por la seguridad armada; no hay heridos confirmados.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "7 de diciembre: el metanero catarí UMM SLAL se incendia tras ser alcanzado a 9 mn al noreste de Khasab y otro petrolero recibe un impacto dentro del estrecho; tripulaciones a salvo. Catar acusa a Irán.",
+    "8 a 10 de diciembre: buques que se dan la vuelta antes de Fujairah, trasbordos que se desplazan hacia Omán y petroleros esperando al ralentí en el Golfo de Omán, donde JMIC mantiene la amenaza en «sustancial».",
+    "11 de diciembre: el petrolero CAPTAIN LEON (Islas Marshall, 19 tripulantes indios ilesos) es alcanzado al salir de Ormuz a 15 mn al noreste de Khasab. JMIC cuenta 95 tránsitos entre el 10 y el 12 y unos 182 buques esperando al este del estrecho. Irán vuelve a afirmar, sin verificación, que varios petroleros chocaron con minas.",
+    "Golfo de Adén: la seguridad armada del granelero MANTA MERVE repele a una lancha a 103 mn al sureste de Nishtun (8 de diciembre) y la del petrolero FOS MERCURY a un esquife a 60 mn al suroeste de Adén (11 de diciembre). El 12, drones hutíes matan a cuatro personas en la sede de los guardacostas del puerto de Adén.",
+    "Mar Rojo: los hutíes declaran el puerto de Yeda «objetivo legítimo» (11 de diciembre) y reivindican ataques contra él los días 9 y 12, sin confirmación saudí ni daños a buques.",
+    "Suez: ONE acuerda volver gradualmente al canal (8 de diciembre); en noviembre cruzaron 1.550 buques.",
+    "Malaca y Singapur: segundo abordaje en una semana en el carril este del estrecho de Singapur (7 de diciembre); ReCAAP suma 31 incidentes en 2026.",
+    "Crimen organizado: Ecuador desarticula la red «Gran Fénix-Apocalipsis» (16 detenidos, 7,5 t de cocaína en banano, 8 de diciembre); la operación Spider II deja 33 detenidos por colocar estibadores al servicio del narcotráfico en Valencia, con detenciones también en Algeciras (10 de diciembre).",
+    "Estrecho de Gibraltar: un temporal obliga a cancelar rotaciones Algeciras–Ceuta (7 de diciembre) y la APBA endurece el acceso de camiones hacia Tánger Med y Ceuta (9 de diciembre)."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "texto": [
+    "Desde Jebel Ali, todas las rutas siguen expuestas a Ormuz en crítico, y el riesgo se concentra ahora en el tránsito de salida además de en los fondeaderos. La salida por Salalah evita el estrecho, pero obliga a cruzar un Golfo de Adén donde la piratería ha vuelto a disparar contra mercantes dos veces en una semana.",
+    "Para Asia, la vuelta de las grandes navieras a Suez acorta tiempos, pero la ruta sigue pasando por dos puntos en alto (Bab el-Mandeb y Golfo de Adén). Para Sudamérica y África occidental, el riesgo principal sigue siendo el crimen organizado en origen y en destino, con nuevas pruebas de captación de estibadores en puertos españoles."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones de la semana",
+   "vinetas": [
+    "Clientes con carga en el Golfo: revisar con la naviera la ruta de salida, el tiempo de espera y la cobertura de guerra antes de cada embarque, y valorar la salida por Omán.",
+    "Clientes con tránsitos por el Golfo de Adén: confirmar seguridad armada o medidas BMP y registro con MSCHOA y UKMTO durante toda la temporada entre monzones.",
+    "Clientes con escalas en Yeda: mantener un puerto alternativo y revisar cláusulas de desvío y recargos.",
+    "Clientes con contenedores de Sudamérica: reforzar precintos, trazabilidad y control de quién manipula la carga en la terminal de destino."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-13",
+   "zona": "Ormuz (este del estrecho e isla de Ghannam)",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros tres petroleros chocaron con minas",
+   "detalle": "Según Irán, ardieron en rutas que considera no autorizadas pese a ir escoltados por aviones de EE. UU.; ninguna autoridad marítima lo ha corroborado.",
+   "fuente": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "JMIC: solo 95 tránsitos en tres días y unos 182 buques esperando",
+   "detalle": "Entre el 10 y el 12 de diciembre cruzaron unos 32 buques al día, frente a unos 138 en 2025; JMIC identifica el petrolero tiroteado en Adén el 11 como FOS MERCURY.",
+   "fuente": "Gulf News (JMIC)",
+   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Puerto de Adén (Al Tawahi)",
+   "tipo": "Geopolítico",
+   "titulo": "Drones hutíes contra la sede de los guardacostas en Adén",
+   "detalle": "Cuatro muertos, tres heridos y dos desaparecidos según las autoridades locales, dos días después de que los guardacostas interceptaran un buque sospechoso de llevar armas iraníes.",
+   "fuente": "The Express Tribune (Anadolu/Reuters/AFP)",
+   "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+   "paso": "aden",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Cartagena (Colombia)",
+   "tipo": "Crimen organizado",
+   "titulo": "978 kg de cocaína en una embarcación en el puerto de Cartagena",
+   "detalle": "La Policía Antinarcóticos halla la droga, con 83 kg de marihuana, oculta en una embarcación de 47 pies que iba de Turbo a San Andrés; tráfico de cabotaje, no contenerizado.",
+   "fuente": "El Heraldo (Policía Nacional de Colombia)",
+   "url": "https://www.elheraldo.co/colombia/2026/12/12/policia-incauto-mas-de-una-tonelada-de-cocaina-y-marihuana-hallada-dentro-de-una-embarcacion-en-el-puerto-de-cartagena/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Ormuz (salida del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "La India identifica el petrolero alcanzado el 11 de diciembre: MT CAPTAIN LEON",
+   "detalle": "El ministro indio de Navegación informa de que el quimiquero-petrolero de bandera de Islas Marshall fue alcanzado por un proyectil al cruzar Ormuz; sus 19 tripulantes indios, ilesos. Probablemente es el buque del aviso de UKMTO del 11.",
+   "fuente": "The Express Tribune (Anadolu/Reuters)",
+   "url": "https://tribune.com.pk/story/2645334/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Ormuz (ruta sur)",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que un superpetrolero chocó con una mina",
+   "detalle": "Según la marina de la Guardia Revolucionaria, un petrolero con más de 2 millones de barriles que usaba una ruta no autorizada explotó y quedó abandonado en la costa sur; ninguna autoridad marítima lo ha confirmado.",
+   "fuente": "Middle East Eye (Fars)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican un nuevo ataque al puerto de Yeda",
+   "detalle": "Dentro de cinco operaciones contra Arabia Saudí (oleoducto Este-Oeste, planta de gas y distrito financiero de Riad), los hutíes afirman haber causado daños materiales en el puerto; Riad no lo ha comentado.",
+   "fuente": "Middle East Eye (Saba)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-11",
+   "zona": "Ormuz (15 mn al NE de Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO recibió con retraso el aviso: impacto en el costado de babor durante el tránsito de salida, tripulación a salvo y sin contaminación; buque sin identificar.",
+   "fuente": "Middle East Eye (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-11",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes declaran el puerto de Yeda objetivo legítimo y piden evacuarlo",
+   "detalle": "Lo justifican por los bombardeos saudíes sobre Hodeida; la coalición dice haber derribado un dron lanzado hacia la región de Yeda. Sin daños confirmados en el puerto ni en buques.",
+   "fuente": "SRN News (Reuters)",
+   "url": "https://srnnews.com/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+   "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-11",
+   "zona": "Golfo de Adén (60 mn al SO de Adén)",
+   "tipo": "Piratería",
+   "titulo": "Esquife con cinco hombres dispara contra un petrolero",
+   "detalle": "UKMTO (aviso 239-26): la seguridad armada del petrolero devolvió el fuego y el esquife se retiró; buque y tripulación a salvo.",
+   "fuente": "Ahram Online (AP, UKMTO)",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585686",
+   "paso": "aden",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-10",
+   "zona": "Golfo de Omán (Fujairah y Sohar)",
+   "tipo": "Operativo",
+   "titulo": "Seis petroleros esperan al ralentí antes de acercarse a Fujairah y Sohar",
+   "detalle": "Según datos de seguimiento de Bloomberg, seis petroleros que iban a cargar por trasbordo fuera de Ormuz aguardan en el Golfo de Omán o el mar Arábigo tras al menos cinco ataques desde el 4 de diciembre.",
+   "fuente": "OilPrice.com (Bloomberg, UKMTO)",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-10",
+   "zona": "Valencia, Oviedo y Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "Operación Spider II: 33 detenidos por colocar estibadores al servicio del narcotráfico",
+   "detalle": "La Policía Nacional detiene a la cúpula del centro de empleo portuario de Valencia por controlar contrataciones para facilitar la entrada de cocaína; hubo detenciones también en Algeciras.",
+   "fuente": "Moncloa.com",
+   "url": "https://www.moncloa.com/2026/12/12/policia-nacional-operacion-spider-valencia-33-detenidos-3485504",
+   "paso": "algeciras",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que dos petroleros ardieron durante un trasbordo no autorizado",
+   "detalle": "Según medios estatales iraníes, la Guardia Revolucionaria dice que dos petroleros se incendiaron en un trasbordo con el AIS apagado; ninguna autoridad marítima lo ha confirmado.",
+   "fuente": "Straits (medios estatales iraníes)",
+   "url": "https://straits.live/briefs/2026-12-09",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican un ataque al puerto de Yeda",
+   "detalle": "Lo incluyen en cinco ataques contra Arabia Saudí; Riad solo confirma el impacto en una torre de la capital (13 heridos) y no hay daños verificados en el puerto ni en buques.",
+   "fuente": "Iran International (Reuters)",
+   "url": "https://www.iranintl.com/en/202612093204",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-09",
+   "zona": "Puerto de Algeciras",
+   "tipo": "Operativo",
+   "titulo": "La APBA endurece el acceso de camiones hacia Tánger Med y Ceuta",
+   "detalle": "Solo entran camiones con cita del SUMC ligada a una reserva de embarque: los cargados desde 24 horas antes de la salida y los vacíos en las cuatro horas previas.",
+   "fuente": "El Estrecho Digital (Autoridad Portuaria de la Bahía de Algeciras)",
+   "url": "https://www.elestrechodigital.com/2026/12/09/el-puerto-de-algeciras-intensifica-los-controles-de-acceso-de-camiones-con-destino-a-tanger-med-y-ceuta",
+   "paso": "estrecho",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Canal de Suez",
+   "tipo": "Operativo",
+   "titulo": "ONE acuerda con la Autoridad del Canal volver gradualmente a Suez",
+   "detalle": "Se suma a Maersk y Hapag-Lloyd; en noviembre cruzaron 1.550 buques (+33,6 % interanual) y la capacidad semanal por el Mar Rojo ronda el 74 % de la previa a la crisis.",
+   "fuente": "MasContainer (Autoridad del Canal de Suez, Xeneta)",
+   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/",
+   "paso": "suez",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Golfo de Omán (Fujairah)",
+   "tipo": "Operativo",
+   "titulo": "Buques dan media vuelta y los trasbordos se alejan de Fujairah",
+   "detalle": "Al menos dos buques con destino Fujairah viraron en el mar Arábigo; los fondeados frente al puerto bajaron en más de 40 entre el 3 y el 6 de diciembre y los trasbordos se desplazan hacia Omán.",
+   "fuente": "Insurance Journal (Bloomberg)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Golfo de Adén (Nishtun)",
+   "tipo": "Piratería",
+   "titulo": "Guardias armados repelen a tiros a un esquife frente a Yemen",
+   "detalle": "Granelero MANTA MERVE, rumbo a Suez: una lancha se acercó a unos 280 m a 103 mn al sureste de Nishtun y sus ocupantes dispararon; la seguridad armada respondió y la lancha se retiró.",
+   "fuente": "The Maritime Executive (UKMTO, Vanguard Tech)",
+   "url": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen",
+   "paso": "aden",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Catar identifica el metanero alcanzado como UMM SLAL y acusa a Irán",
+   "detalle": "El Ministerio de Exteriores catarí califica de acto hostil el ataque al buque de Nakilat, que según la naviera sufrió daños sin heridos en la tripulación.",
+   "fuente": "Ministerio de Asuntos Exteriores de Catar",
+   "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-%27umm-slal%27",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Ecuador",
+   "tipo": "Crimen organizado",
+   "titulo": "Desarticulada la red «Gran Fénix-Apocalipsis»: 16 detenidos y 7,5 t de cocaína",
+   "detalle": "Operación con Europol y la policía francesa contra una red que ocultaba cocaína en contenedores de banano con destino a Europa mediante el «gancho ciego».",
+   "fuente": "El Esquiú (Ministerio del Interior de Ecuador)",
+   "url": "https://www.elesquiu.com/internacionales/2026/12/8/ecuador-desarticulan-una-estructura-narco-y-se-ve-afectada-una-empresa-de-la-familia-noboa-606369.html",
+   "paso": "origen_sudam",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz (Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero en llamas tras ser alcanzado por un proyectil frente a Khasab",
+   "detalle": "UKMTO (aviso 237-26): alcanzado a 9 mn al noreste de Khasab al salir del estrecho; incendio sin controlar al emitirse el aviso, tripulación a salvo.",
+   "fuente": "Arab Times (UKMTO)",
+   "url": "https://www.arabtimesonline.com/news/lng-tanker-catches-fire-after-projectile-strike-near-omans-khasab/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil dentro del estrecho",
+   "detalle": "UKMTO, con datos del oficial de protección de la compañía: sin daños estructurales y tripulación a salvo; buque sin identificar.",
+   "fuente": "The Tribune (ANI, UKMTO)",
+   "url": "https://www.tribuneindia.com/news/commercial-shipping/two-tankers-struck-in-strait-of-hormuz-one-catches-fire-ukmto",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que tres petroleros ardieron tras chocar con minas",
+   "detalle": "Según Irán, usaban una ruta «no autorizada» al oeste de la isla omaní de Al-Ghanam y en el este del estrecho; AP no pudo verificarlo.",
+   "fuente": "OPB (AP)",
+   "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Estrecho de Gibraltar",
+   "tipo": "Operativo",
+   "titulo": "Temporal: DFDS cancela cuatro rotaciones Algeciras–Ceuta",
+   "detalle": "Aviso amarillo y rachas de hasta 50 km/h en Algeciras; el resto de navieras operó y el servicio se normalizó el 8 de diciembre.",
+   "fuente": "Ceuta Actualidad",
+   "url": "https://www.ceutaactualidad.com/ceuta/dfds-cancela-cuatro-conexiones-maritimas-entre-ceuta-algeciras-temporal/20261207132614290690.html",
+   "paso": "estrecho",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-07",
+   "zona": "Estrecho de Singapur",
+   "tipo": "Robo armado",
+   "titulo": "Cinco intrusos abordan un granelero en el carril este",
+   "detalle": "A 6,7 mn de Pulau Iyu Kecil (Indonesia), de madrugada; no iban armados, no robaron nada y la tripulación salió ilesa. ReCAAP suma 31 incidentes en Malaca y Singapur en 2026.",
+   "fuente": "ReCAAP ISC (informe semanal 1-7 de diciembre)",
+   "url": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(01-07%20Dec%202026).pdf",
+   "paso": "malaca",
+   "fiab": "A1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Gulf News: niveles de amenaza y datos de tránsito de JMIC (13 de diciembre)",
+   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368"
+  },
+  {
+   "t": "The Express Tribune (Anadolu/Reuters): la India identifica el petrolero CAPTAIN LEON (13 de diciembre)",
+   "url": "https://tribune.com.pk/story/2645334/oil-tanker-carrying-19-indian-crew-members-targeted-in-strait-of-hormuz-india"
+  },
+  {
+   "t": "Ahram Online (AP): un esquife dispara contra un petrolero en el Golfo de Adén (11 de diciembre)",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585686"
+  },
+  {
+   "t": "The Express Tribune (Anadolu/Reuters/AFP): ataque hutí a los guardacostas de Adén (13 de diciembre)",
+   "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port"
+  },
+  {
+   "t": "Middle East Eye (Saba): los hutíes reivindican ataques al puerto de Yeda (12 de diciembre)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline"
+  },
+  {
+   "t": "MasContainer: ONE acelera su vuelta a Suez (13 de diciembre)",
+   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/"
+  },
+  {
+   "t": "Moncloa.com: segunda fase de la operación Spider, 33 detenidos (12 de diciembre)",
+   "url": "https://www.moncloa.com/2026/12/12/policia-nacional-operacion-spider-valencia-33-detenidos-3485504"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

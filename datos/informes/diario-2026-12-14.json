@@ -1,0 +1,252 @@
+{
+ "id": "diario-2026-12-14",
+ "tipo": "diario",
+ "fecha": "2026-12-14",
+ "desde": "2026-12-13",
+ "hasta": "2026-12-14",
+ "titulo": "Informe diario · 14 de diciembre de 2026",
+ "sintesis": "Nuevo ataque en Ormuz: un petrolero que salía del estrecho se incendió el 14 de diciembre tras ser alcanzado por un proyectil a unas 11 mn al noreste de Limah (Omán), sin víctimas. JMIC cifra en solo 95 los tránsitos por Ormuz entre el 10 y el 12 de diciembre, identifica al FOS MERCURY como el petrolero tiroteado en el Golfo de Adén, y drones hutíes golpean la sede de los guardacostas del puerto de Adén. No hay cambios de nivel en ningún punto de paso.",
+ "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 14 de diciembre de un petrolero alcanzado en el costado de estribor por un proyectil durante su tránsito de salida de Ormuz, a unas 11 mn al noreste de Limah (Omán), con incendio a bordo y sin víctimas. Es al menos el décimo buque alcanzado junto a Ormuz desde el 1 de diciembre.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Estrecho de Ormuz: poco después de la medianoche del 14 de diciembre (hora GMT), un petrolero sin identificar en tránsito de salida recibió un impacto en estribor a unas 11 mn al noreste de Limah, en la península de Musandam, y se declaró un incendio a bordo; UKMTO no informa de víctimas ni de contaminación. El 13, la Guardia Revolucionaria afirmó que otros tres petroleros chocaron con minas al este del estrecho y al norte de la isla de Ghannam; ninguna autoridad marítima lo ha corroborado.",
+    "Tráfico en Ormuz: según JMIC, entre el 10 y el 12 de diciembre cruzaron 95 buques (unos 32 al día, frente a unos 138 diarios en 2025) y unos 182 mercantes esperan fondeados al este del estrecho. JMIC mantiene Ormuz en amenaza «severa».",
+    "Golfo de Adén: JMIC identifica como FOS MERCURY (petrolero de bandera liberiana) el buque tiroteado por un esquife el 11 de diciembre a 60 mn al suroeste de Adén. El 12, drones hutíes alcanzaron la sede de los guardacostas en el distrito portuario de Al Tawahi (Adén), con cuatro muertos según las autoridades locales, dos días después de que interceptaran un buque sospechoso de llevar armas iraníes.",
+    "Canal de Suez: ONE acordó el 8 de diciembre con la Autoridad del Canal recuperar de forma gradual sus servicios por Suez. En noviembre cruzaron 1.550 buques, un 33,6 % más que un año antes, y la capacidad semanal de portacontenedores por el Mar Rojo ronda el 74 % de la previa a la crisis según Xeneta.",
+    "Origen: la policía colombiana intervino el 12 de diciembre 978 kg de cocaína en una embarcación de 47 pies en el puerto de Cartagena; iba de Turbo a San Andrés, por lo que no afecta directamente a contenedores con destino a Europa.",
+    "Sin novedades en las últimas 48 horas en Malaca y Singapur, Bab el-Mandeb, el Cabo, el Golfo de Guinea, Panamá, Tánger Med y el cruce del Estrecho, el puerto de Algeciras ni los puertos de origen de Ecuador, Santos, Surinam, África occidental, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo (Jebel Ali): los ataques a buques en tránsito de salida se repiten cada pocos días, ahora también en la ruta sur junto a Limah. Con el tráfico en torno a una cuarta parte de lo normal, las esperas fondeadas se alargan. Ormuz sigue en crítico.",
+    "Rutas por Suez desde Asia y Omán, y desde el Golfo: el Golfo de Adén combina la piratería de la temporada entre monzones con el conflicto armado en tierra, que ya alcanza instalaciones del puerto de Adén. El punto de paso sigue en alto.",
+    "Rutas Asia–Suez: la vuelta de más navieras a Suez confirma que el mercado da por gestionable el riesgo en el Mar Rojo, pero el paso sigue condicionado a Bab el-Mandeb y al Golfo de Adén, ambos en alto.",
+    "Sudamérica: la incautación de Cartagena no cambia la valoración de los puertos de origen, que siguen en alto."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas desde dentro del Golfo, confirmar con la naviera la ruta de salida prevista, los plazos de espera y la cobertura de guerra, y valorar sacar la carga por tierra hasta Omán.",
+    "En el Golfo de Adén, exigir seguridad armada o medidas BMP, tránsito por el corredor recomendado y registro con MSCHOA y UKMTO.",
+    "Para servicios Asia–Europa que vuelvan a Suez, pedir a la naviera el plan de contingencia y las condiciones de desvío si la amenaza en Bab el-Mandeb sube."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (11 mn al NE de Limah, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero incendiado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO: impacto en el costado de estribor durante el tránsito de salida, con incendio a bordo; sin víctimas y con las autoridades investigando. Buque sin identificar.",
+   "fuente": "Daily Sun (AFP, UKMTO)",
+   "url": "https://www.daily-sun.com/world/914758",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Ormuz (este del estrecho e isla de Ghannam)",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros tres petroleros chocaron con minas",
+   "detalle": "Según Irán, ardieron en rutas que considera no autorizadas pese a ir escoltados por aviones de EE. UU.; ninguna autoridad marítima lo ha corroborado.",
+   "fuente": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "JMIC: solo 95 tránsitos en tres días y unos 182 buques esperando",
+   "detalle": "Entre el 10 y el 12 de diciembre cruzaron unos 32 buques al día, frente a unos 138 en 2025; JMIC identifica el petrolero tiroteado en Adén el 11 como FOS MERCURY.",
+   "fuente": "Gulf News (JMIC)",
+   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Puerto de Adén (Al Tawahi)",
+   "tipo": "Geopolítico",
+   "titulo": "Drones hutíes contra la sede de los guardacostas en Adén",
+   "detalle": "Cuatro muertos, tres heridos y dos desaparecidos según las autoridades locales, dos días después de que los guardacostas interceptaran un buque sospechoso de llevar armas iraníes.",
+   "fuente": "The Express Tribune (Anadolu/Reuters/AFP)",
+   "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+   "paso": "aden",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-12",
+   "zona": "Cartagena (Colombia)",
+   "tipo": "Crimen organizado",
+   "titulo": "978 kg de cocaína en una embarcación en el puerto de Cartagena",
+   "detalle": "La Policía Antinarcóticos halla la droga, con 83 kg de marihuana, oculta en una embarcación de 47 pies que iba de Turbo a San Andrés; tráfico de cabotaje, no contenerizado.",
+   "fuente": "El Heraldo (Policía Nacional de Colombia)",
+   "url": "https://www.elheraldo.co/colombia/2026/12/12/policia-incauto-mas-de-una-tonelada-de-cocaina-y-marihuana-hallada-dentro-de-una-embarcacion-en-el-puerto-de-cartagena/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-08",
+   "zona": "Canal de Suez",
+   "tipo": "Operativo",
+   "titulo": "ONE acuerda con la Autoridad del Canal volver gradualmente a Suez",
+   "detalle": "Se suma a Maersk y Hapag-Lloyd; en noviembre cruzaron 1.550 buques (+33,6 % interanual) y la capacidad semanal por el Mar Rojo ronda el 74 % de la previa a la crisis.",
+   "fuente": "MasContainer (Autoridad del Canal de Suez, Xeneta)",
+   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/",
+   "paso": "suez",
+   "fiab": "B2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Daily Sun (AFP): petrolero incendiado por un proyectil al salir de Ormuz, según UKMTO (14 de diciembre)",
+   "url": "https://www.daily-sun.com/world/914758"
+  },
+  {
+   "t": "Al Arabiya: Irán afirma que tres petroleros chocaron con minas en Ormuz (13 de diciembre)",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
+  },
+  {
+   "t": "Gulf News: niveles de amenaza y datos de tránsito de JMIC (13 de diciembre)",
+   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368"
+  },
+  {
+   "t": "The Express Tribune (Anadolu/Reuters/AFP): ataque hutí a los guardacostas de Adén (13 de diciembre)",
+   "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port"
+  },
+  {
+   "t": "MasContainer: ONE acelera su vuelta a Suez (13 de diciembre)",
+   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/"
+  },
+  {
+   "t": "El Heraldo: 978 kg de cocaína en una embarcación en Cartagena (12 de diciembre)",
+   "url": "https://www.elheraldo.co/colombia/2026/12/12/policia-incauto-mas-de-una-tonelada-de-cocaina-y-marihuana-hallada-dentro-de-una-embarcacion-en-el-puerto-de-cartagena/"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
