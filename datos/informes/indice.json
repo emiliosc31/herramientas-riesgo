@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-15",
+  "tipo": "diario",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-15",
+  "titulo": "Informe diario · 15 de diciembre de 2026",
+  "sintesis": "Dos nuevos ataques confirmados en Ormuz: el metanero catarí AL KHARSAAH recibió un impacto el 14 de diciembre, sin heridos, y el dhow EMIRATES 5 fue atacado el 13 frente a Khasab, con dos tripulantes desaparecidos y tres heridos. Los hutíes repiten la orden de evacuar el puerto de Yeda, sin que conste un ataque posterior. No hay cambios de nivel en ningún punto de paso.",
+  "alerta": "Ataques en una ruta hacia Algeciras: el metanero AL KHARSAAH fue alcanzado el 14 de diciembre en el Estrecho de Ormuz, sin heridos, y el dhow MSV EMIRATES 5, con 11 tripulantes indios, fue atacado el 13 frente a Khasab (Omán), con dos desaparecidos y tres heridos. UKMTO informa además de un ataque el 13 a un petrolero que entraba en el estrecho. Son al menos doce los buques alcanzados junto a Ormuz desde el 1 de diciembre."
+ },
+ {
   "id": "diario-2026-12-14",
   "tipo": "diario",
   "fecha": "2026-12-14",

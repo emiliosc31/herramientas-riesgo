@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "pasos": [
   {
    "id": "malaca",
@@ -25,10 +25,10 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos diez buques alcanzados desde el 1 de diciembre; el último, un petrolero que salía del estrecho, incendiado el 14 de diciembre por un proyectil a unas 11 mn al noreste de Limah (Omán), sin víctimas. Antes cayeron el metanero catarí UMM SLAL, cuatro petroleros en los fondeaderos de Fujairah, Dibba y Jor Fakkan y el CAPTAIN LEON (11 de diciembre). JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»: solo 95 tránsitos entre el 10 y el 12 de diciembre (unos 32 al día, frente a 138 en 2025) y unos 182 buques fondeados al este del estrecho. Irán sigue afirmando, sin verificación, que petroleros en rutas «no autorizadas» chocan con minas; el último anuncio, el 13 de diciembre.",
-   "fecha": "2026-12-14",
-   "fuente": "UKMTO vía Daily Sun (AFP)",
-   "url": "https://www.daily-sun.com/world/914758",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos doce buques alcanzados desde el 1 de diciembre; los últimos, el dhow EMIRATES 5 frente a Khasab (13 de diciembre, dos desaparecidos y tres heridos), un petrolero incendiado a 11 mn al noreste de Limah y el metanero catarí AL KHARSAAH (ambos el 14, sin víctimas). También hubo ataques en los fondeaderos de Fujairah, Dibba y Jor Fakkan. JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»: solo 95 tránsitos entre el 10 y el 12 de diciembre (unos 32 al día, frente a 138 en 2025) y unos 182 buques fondeados al este del estrecho. Irán afirma que varios petroleros han chocado con minas; EE. UU. lo niega y no hay confirmación independiente.",
+   "fecha": "2026-12-15",
+   "fuente": "UKMTO y Nakilat vía Arab News (Reuters)",
+   "url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500",
    "lat": 26.5,
    "lon": 56.4,
    "fiab": "A1"
@@ -59,13 +59,13 @@
    ],
    "nivel": 3,
    "riesgo": "Conflicto hutíes–Arabia Saudí",
-   "resumen": "Los hutíes atacaron los puertos saudíes de Jazán, Yeda y Farasan y mantienen como objetivo a los buques con vínculos saudíes. JMIC no registra ningún ataque confirmado contra buques mercantes en el Mar Rojo desde el 24 de agosto y valora la amenaza como «sustancial». El tráfico sigue subiendo: 1.380 cruces en noviembre, máximo desde diciembre de 2023 según Lloyd's List Intelligence.",
-   "fecha": "2026-12-06",
-   "fuente": "JMIC (actualización 120) y Lloyd's List Intelligence vía Al Jazeera",
-   "url": "https://aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
+   "resumen": "Los hutíes atacaron los puertos saudíes de Jazán, Yeda y Farasan y mantienen como objetivo a los buques con vínculos saudíes. JMIC no registra ningún ataque confirmado contra buques mercantes en el Mar Rojo desde el 24 de agosto y valora la amenaza como «sustancial». Noviembre marcó el máximo de tráfico desde diciembre de 2023 (1.380 cruces, según Lloyd's List Intelligence), pero entre el 10 y el 12 de diciembre bajó a unos 24 cruces diarios, frente a unos 27 en los días anteriores y 61 de referencia antes de la crisis.",
+   "fecha": "2026-12-13",
+   "fuente": "JMIC (actualización 122)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf",
    "lat": 12.6,
    "lon": 43.3,
-   "fiab": "B1"
+   "fiab": "A2"
   },
   {
    "id": "yeda",
@@ -75,13 +75,13 @@
    ],
    "nivel": 3,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "Los hutíes declararon el 11 de diciembre el puerto de Yeda «objetivo legítimo», en respuesta a los bombardeos saudíes sobre Hodeida, y el 12 reivindicaron un ataque contra él con daños materiales, junto con golpes al oleoducto Este-Oeste y a Riad; Arabia Saudí no lo ha confirmado. Ya habían atacado Jazán y Yeda a finales de noviembre y un misil alcanzó el muelle de Farasan el 5 de diciembre. No hay daños confirmados en buques.",
-   "fecha": "2026-12-12",
-   "fuente": "Saba vía Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
+   "resumen": "Los hutíes volvieron a pedir el 14 de diciembre la evacuación inmediata del puerto de Yeda, al que consideran «objetivo legítimo», tras los bombardeos saudíes sobre Ras Isa; ya lo habían hecho el 11 y el 12 reivindicaron un ataque contra él que Arabia Saudí no ha confirmado. Atacaron Jazán y Yeda a finales de noviembre y un misil alcanzó el muelle de Farasan el 5 de diciembre. JMIC advierte de posibles interrupciones con poco aviso en Yeda. No hay daños confirmados en buques.",
+   "fecha": "2026-12-14",
+   "fuente": "Xinhua",
+   "url": "https://english.news.cn/20261214/f159ef18f02043958922a2093f03ceea/c.html",
    "lat": 21.5,
    "lon": 39.15,
-   "fiab": "C3"
+   "fiab": "C1"
   },
   {
    "id": "suez",
@@ -242,6 +242,39 @@
  "incidentes": [
   {
    "fecha": "2026-12-14",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero AL KHARSAAH alcanzado por un proyectil en el estrecho",
+   "detalle": "UKMTO informa de un impacto sin heridos ni daños importantes y de que el buque siguió viaje; la naviera catarí Nakilat confirma daños en su metanero y evalúa su alcance.",
+   "fuente": "Arab News (Reuters, UKMTO, Nakilat)",
+   "url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "La Armada iraní afirma que un sexto petrolero chocó con una mina",
+   "detalle": "Según Irán, navegaba por una zona restringida con el posicionamiento apagado; el mando estadounidense CENTCOM niega que ningún buque haya chocado con minas en las rutas reconocidas.",
+   "fuente": "Report (Fars, CENTCOM)",
+   "url": "https://report.az/en/other-countries/iran-claims-sixth-tanker-exploded-after-mine-strike-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes vuelven a pedir la evacuación inmediata del puerto de Yeda",
+   "detalle": "Lo vinculan a los bombardeos saudíes sobre Ras Isa y piden a las navieras que eviten el puerto, sin fijar plazo; no consta un ataque posterior al puerto.",
+   "fuente": "Xinhua",
+   "url": "https://english.news.cn/20261214/f159ef18f02043958922a2093f03ceea/c.html",
+   "paso": "yeda",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-14",
    "zona": "Ormuz (11 mn al NE de Limah, Omán)",
    "tipo": "Geopolítico",
    "titulo": "Petrolero incendiado por un proyectil al salir del estrecho",
@@ -250,6 +283,39 @@
    "url": "https://www.daily-sun.com/world/914758",
    "paso": "ormuz",
    "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Ormuz (Khasab, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Dhow MSV EMIRATES 5 atacado: dos desaparecidos y tres heridos",
+   "detalle": "Embarcación de bandera emiratí con 11 tripulantes indios; seis fueron rescatados ilesos. UKMTO lo recoge en su aviso 243-26; no se ha precisado el arma ni el autor.",
+   "fuente": "The Tribune (PTI, Ministerio de Exteriores de la India)",
+   "url": "https://www.tribuneindia.com/news/india/vessel-with-11-indians-comes-under-attack-near-omans-khasab-india-condemns-strike/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero atacado en tránsito de entrada, según un aviso tardío de UKMTO",
+   "detalle": "Aviso 242-26: sin heridos ni contaminación; UKMTO lo clasifica como ataque, pero no precisa si hubo impacto ni identifica el buque.",
+   "fuente": "ETV Bharat (UKMTO)",
+   "url": "https://www.etvbharat.com/en/bharat/india-condemns-attack-on-uae-flagged-vessel-near-oman-several-indians-rescued-and-many-missing-enn26121407067",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Surinam (18 mn de la costa)",
+   "tipo": "Crimen organizado",
+   "titulo": "Semisumergible cargado de presunta cocaína frente a Surinam",
+   "detalle": "Guardacostas y Marina detienen a tres ecuatorianos que decían venir del norte de Brasil; cantidad y destino sin confirmar. No es tráfico en contenedor.",
+   "fuente": "Suriname Herald (Fiscalía de Surinam)",
+   "url": "https://www.srherald.com/suriname/2026/12/14/drugsduikboot-voor-surinaamse-kust-tot-aan-plafond-beladen-met-vermoedelijke-cocaine/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
   },
   {
    "fecha": "2026-12-13",
@@ -1346,6 +1412,21 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-15",
+   "paso": "ormuz",
+   "texto": "El metanero catarí AL KHARSAAH fue alcanzado el 14 de diciembre en Ormuz, sin heridos, y la India confirma el ataque del 13 al dhow EMIRATES 5 frente a Khasab, con dos desaparecidos y tres heridos. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-15",
+   "paso": "yeda",
+   "texto": "Los hutíes repiten la orden de evacuar el puerto de Yeda y piden a las navieras que lo eviten. No consta un ataque posterior y el paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-15",
+   "paso": "bab",
+   "texto": "JMIC cuenta unos 24 cruces diarios por Bab el-Mandeb entre el 10 y el 12 de diciembre, algo menos que los días anteriores, sin ataques confirmados a mercantes. El paso sigue en alto."
+  },
+  {
    "fecha": "2026-12-14",
    "paso": "ormuz",
    "texto": "UKMTO informa de otro petrolero incendiado por un proyectil al salir de Ormuz, a unas 11 mn al noreste de Limah (Omán), sin víctimas. Ormuz sigue en crítico."
@@ -1354,21 +1435,6 @@
    "fecha": "2026-12-13",
    "paso": "ormuz",
    "texto": "JMIC cuenta solo 95 tránsitos por Ormuz entre el 10 y el 12 de diciembre y unos 182 buques esperando; Irán afirma, sin verificar, que otros tres petroleros chocaron con minas. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-13",
-   "paso": "aden",
-   "texto": "JMIC identifica como FOS MERCURY el petrolero tiroteado el 11 al suroeste de Adén, y drones hutíes matan a cuatro personas en la sede de los guardacostas del puerto de Adén. El Golfo de Adén sigue en alto."
-  },
-  {
-   "fecha": "2026-12-13",
-   "paso": "suez",
-   "texto": "ONE se suma a Maersk y Hapag-Lloyd en la vuelta a Suez; en noviembre cruzaron el canal 1.550 buques. Suez sigue en vigilancia."
-  },
-  {
-   "fecha": "2026-12-12",
-   "paso": "ormuz",
-   "texto": "La India identifica el petrolero alcanzado el 11 de diciembre al salir de Ormuz: el CAPTAIN LEON, con 19 tripulantes ilesos. Irán afirma, sin confirmar, que otro superpetrolero chocó con una mina. Ormuz sigue en crítico."
   }
  ],
  "enlaces": {

@@ -1,0 +1,285 @@
+{
+ "id": "diario-2026-12-15",
+ "tipo": "diario",
+ "fecha": "2026-12-15",
+ "desde": "2026-12-14",
+ "hasta": "2026-12-15",
+ "titulo": "Informe diario · 15 de diciembre de 2026",
+ "sintesis": "Dos nuevos ataques confirmados en Ormuz: el metanero catarí AL KHARSAAH recibió un impacto el 14 de diciembre, sin heridos, y el dhow EMIRATES 5 fue atacado el 13 frente a Khasab, con dos tripulantes desaparecidos y tres heridos. Los hutíes repiten la orden de evacuar el puerto de Yeda, sin que conste un ataque posterior. No hay cambios de nivel en ningún punto de paso.",
+ "alerta": "Ataques en una ruta hacia Algeciras: el metanero AL KHARSAAH fue alcanzado el 14 de diciembre en el Estrecho de Ormuz, sin heridos, y el dhow MSV EMIRATES 5, con 11 tripulantes indios, fue atacado el 13 frente a Khasab (Omán), con dos desaparecidos y tres heridos. UKMTO informa además de un ataque el 13 a un petrolero que entraba en el estrecho. Son al menos doce los buques alcanzados junto a Ormuz desde el 1 de diciembre.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Estrecho de Ormuz, 14 de diciembre: UKMTO informó de otro buque alcanzado por un proyectil dentro del estrecho, sin heridos ni daños importantes, que siguió viaje por sus medios. La naviera catarí Nakilat lo identifica como su metanero AL KHARSAAH y evalúa los daños. Es el segundo metanero de Nakilat alcanzado en una semana, tras el UMM SLAL, y se suma al petrolero incendiado ese mismo día frente a Limah, recogido en el informe anterior.",
+    "Estrecho de Ormuz, 13 de diciembre: el dhow MSV EMIRATES 5, de bandera emiratí y con 11 tripulantes indios, fue atacado frente a Khasab (Omán); seis fueron rescatados ilesos, tres están heridos y dos siguen desaparecidos. UKMTO comunicó también, con retraso, un ataque ese día contra un petrolero que entraba en el estrecho, sin heridos y sin precisar si hubo impacto.",
+    "Minas: la Armada iraní afirmó el 14 de diciembre que un sexto petrolero había chocado con una mina al este del estrecho. El mando estadounidense CENTCOM niega que haya ocurrido en las rutas reconocidas y JMIC no ha confirmado ninguno de estos casos.",
+    "Golfo Pérsico: Kuwait informó el 14 de diciembre de la interceptación de drones, que atribuye a Irán. No constan daños en puertos ni en buques.",
+    "Yeda: los hutíes volvieron a pedir el 14 de diciembre la evacuación inmediata del puerto, tras nuevos bombardeos saudíes sobre Ras Isa, y que las navieras lo eviten. No consta un ataque posterior al puerto.",
+    "Bab el-Mandeb: según JMIC cruzaron 71 buques entre el 10 y el 12 de diciembre, unos 24 al día, algo menos que los 27 de los días anteriores. Sigue sin haber ataques confirmados contra mercantes desde el 24 de agosto.",
+    "Origen: Surinam interceptó el 13 de diciembre, a 18 mn de su costa, un semisumergible lleno de presunta cocaína, con tres ecuatorianos detenidos. La cantidad y el destino no se han confirmado.",
+    "No hemos encontrado novedades en las fuentes abiertas consultadas sobre piratería en el Golfo de Adén, Malaca y Singapur, Suez, el Cabo, el Golfo de Guinea, Panamá, Tánger Med y el cruce del Estrecho, el puerto de Algeciras ni los puertos de Ecuador, Santos, Cartagena, África occidental, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo (Jebel Ali): los ataques alcanzan a metaneros, petroleros y embarcaciones menores, tanto de entrada como de salida, y vuelven a dejar víctimas. Ormuz sigue en crítico y no hay señales de mejora a corto plazo.",
+    "Ruta desde Yeda: la amenaza repetida al puerto aumenta la posibilidad de cierres o desvíos con poco aviso, aunque no hay daños confirmados en buques. El paso sigue en alto.",
+    "Rutas por Suez: el ligero descenso del tráfico en Bab el-Mandeb abarca solo tres días y no permite hablar de cambio de tendencia. El paso sigue en alto.",
+    "Sudamérica: el semisumergible de Surinam es un tráfico distinto del contenedor, por lo que no cambia la valoración de los puertos de origen."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas desde dentro del Golfo, aplazar los embarques no urgentes o sacar la carga por tierra hasta Omán; si se mantiene el tránsito, confirmar antes la cobertura de guerra y el plan de paso de la naviera.",
+    "Para cargas con escala en Yeda, pedir a la naviera confirmación diaria de la escala y un puerto alternativo acordado por escrito.",
+    "No dar por ciertas las noticias sobre minas sin confirmación de UKMTO o JMIC, y seguir sus avisos antes de cada tránsito."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 3,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-14",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero AL KHARSAAH alcanzado por un proyectil en el estrecho",
+   "detalle": "UKMTO informa de un impacto sin heridos ni daños importantes y de que el buque siguió viaje; la naviera catarí Nakilat confirma daños en su metanero y evalúa su alcance.",
+   "fuente": "Arab News (Reuters, UKMTO, Nakilat)",
+   "url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "La Armada iraní afirma que un sexto petrolero chocó con una mina",
+   "detalle": "Según Irán, navegaba por una zona restringida con el posicionamiento apagado; el mando estadounidense CENTCOM niega que ningún buque haya chocado con minas en las rutas reconocidas.",
+   "fuente": "Report (Fars, CENTCOM)",
+   "url": "https://report.az/en/other-countries/iran-claims-sixth-tanker-exploded-after-mine-strike-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes vuelven a pedir la evacuación inmediata del puerto de Yeda",
+   "detalle": "Lo vinculan a los bombardeos saudíes sobre Ras Isa y piden a las navieras que eviten el puerto, sin fijar plazo; no consta un ataque posterior al puerto.",
+   "fuente": "Xinhua",
+   "url": "https://english.news.cn/20261214/f159ef18f02043958922a2093f03ceea/c.html",
+   "paso": "yeda",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (11 mn al NE de Limah, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero incendiado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO: impacto en el costado de estribor durante el tránsito de salida, con incendio a bordo; sin víctimas y con las autoridades investigando. Buque sin identificar.",
+   "fuente": "Daily Sun (AFP, UKMTO)",
+   "url": "https://www.daily-sun.com/world/914758",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Ormuz (Khasab, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Dhow MSV EMIRATES 5 atacado: dos desaparecidos y tres heridos",
+   "detalle": "Embarcación de bandera emiratí con 11 tripulantes indios; seis fueron rescatados ilesos. UKMTO lo recoge en su aviso 243-26; no se ha precisado el arma ni el autor.",
+   "fuente": "The Tribune (PTI, Ministerio de Exteriores de la India)",
+   "url": "https://www.tribuneindia.com/news/india/vessel-with-11-indians-comes-under-attack-near-omans-khasab-india-condemns-strike/",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero atacado en tránsito de entrada, según un aviso tardío de UKMTO",
+   "detalle": "Aviso 242-26: sin heridos ni contaminación; UKMTO lo clasifica como ataque, pero no precisa si hubo impacto ni identifica el buque.",
+   "fuente": "ETV Bharat (UKMTO)",
+   "url": "https://www.etvbharat.com/en/bharat/india-condemns-attack-on-uae-flagged-vessel-near-oman-several-indians-rescued-and-many-missing-enn26121407067",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-13",
+   "zona": "Surinam (18 mn de la costa)",
+   "tipo": "Crimen organizado",
+   "titulo": "Semisumergible cargado de presunta cocaína frente a Surinam",
+   "detalle": "Guardacostas y Marina detienen a tres ecuatorianos que decían venir del norte de Brasil; cantidad y destino sin confirmar. No es tráfico en contenedor.",
+   "fuente": "Suriname Herald (Fiscalía de Surinam)",
+   "url": "https://www.srherald.com/suriname/2026/12/14/drugsduikboot-voor-surinaamse-kust-tot-aan-plafond-beladen-met-vermoedelijke-cocaine/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Arab News (Reuters): buque alcanzado en Ormuz, según UKMTO y Nakilat (15 de diciembre)",
+   "url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+  },
+  {
+   "t": "Anadolu: Nakilat confirma daños en el AL KHARSAAH (15 de diciembre)",
+   "url": "https://www.aa.com.tr/en/middle-east/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz/4159290"
+  },
+  {
+   "t": "The Tribune (PTI): la India condena el ataque al dhow EMIRATES 5 (14 de diciembre)",
+   "url": "https://www.tribuneindia.com/news/india/vessel-with-11-indians-comes-under-attack-near-omans-khasab-india-condemns-strike/"
+  },
+  {
+   "t": "ETV Bharat: aviso 242-26 de UKMTO sobre un petrolero en tránsito de entrada (14 de diciembre)",
+   "url": "https://www.etvbharat.com/en/bharat/india-condemns-attack-on-uae-flagged-vessel-near-oman-several-indians-rescued-and-many-missing-enn26121407067"
+  },
+  {
+   "t": "Report: Irán afirma que un sexto petrolero chocó con una mina (15 de diciembre)",
+   "url": "https://report.az/en/other-countries/iran-claims-sixth-tanker-exploded-after-mine-strike-in-strait-of-hormuz"
+  },
+  {
+   "t": "Marine Insight: CENTCOM niega los choques con minas (14 de diciembre)",
+   "url": "https://www.marineinsight.com/us-military-denies-iranian-report-of-5-tankers-hitting-sea-mines-in-strait-of-hormuz/"
+  },
+  {
+   "t": "Daily Sun (AFP): petrolero incendiado frente a Limah (14 de diciembre)",
+   "url": "https://www.daily-sun.com/world/914758"
+  },
+  {
+   "t": "Gulf News: drones sobre Kuwait y situación regional (14 y 15 de diciembre)",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+  },
+  {
+   "t": "Xinhua: los hutíes piden evacuar el puerto de Yeda (14 de diciembre)",
+   "url": "https://english.news.cn/20261214/f159ef18f02043958922a2093f03ceea/c.html"
+  },
+  {
+   "t": "JMIC: actualización 122 (13 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf"
+  },
+  {
+   "t": "Suriname Herald: semisumergible con presunta cocaína (14 de diciembre)",
+   "url": "https://www.srherald.com/suriname/2026/12/14/drugsduikboot-voor-surinaamse-kust-tot-aan-plafond-beladen-met-vermoedelijke-cocaine/"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
