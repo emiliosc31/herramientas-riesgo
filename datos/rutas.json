@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "pasos": [
   {
    "id": "malaca",
@@ -25,10 +25,10 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos doce buques alcanzados desde el 1 de diciembre; los últimos, el dhow EMIRATES 5 frente a Khasab (13 de diciembre, dos desaparecidos y tres heridos), un petrolero incendiado a 11 mn al noreste de Limah y el metanero catarí AL KHARSAAH (ambos el 14, sin víctimas). También hubo ataques en los fondeaderos de Fujairah, Dibba y Jor Fakkan. JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»: solo 95 tránsitos entre el 10 y el 12 de diciembre (unos 32 al día, frente a 138 en 2025) y unos 182 buques fondeados al este del estrecho. Irán afirma que varios petroleros han chocado con minas; EE. UU. lo niega y no hay confirmación independiente.",
-   "fecha": "2026-12-15",
-   "fuente": "UKMTO y Nakilat vía Arab News (Reuters)",
-   "url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500",
+   "resumen": "Escalada entre EE. UU. e Irán en torno al estrecho, la más intensa desde el verano. Al menos catorce buques alcanzados desde el 1 de diciembre, cuatro de ellos solo el día 14: el petrolero ACERS, incendiado y abandonado por su tripulación; el metanero catarí AL KHARSAAH, con fuego en la sala de máquinas; el petrolero LUCIA A, y un granelero a 17 mn al noreste de Khasab. El día 13, el ataque al dhow EMIRATES 5 dejó dos desaparecidos y tres heridos. Dentro del Golfo, un dron causó daños leves al petrolero PURE POINT frente a Basora el 15. JMIC mantiene Ormuz en «severa» y el Golfo de Omán en «sustancial»: solo 95 tránsitos entre el 10 y el 12 de diciembre (unos 32 al día, frente a 138 en 2025). Irán afirma que varios petroleros han chocado con minas; EE. UU. lo niega y no hay confirmación independiente.",
+   "fecha": "2026-12-16",
+   "fuente": "UKMTO y Nakilat vía gCaptain",
+   "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
    "lat": 26.5,
    "lon": 56.4,
    "fiab": "A1"
@@ -42,13 +42,13 @@
    ],
    "nivel": 3,
    "riesgo": "Piratería somalí",
-   "resumen": "Piratería al alza con la calma entre monzones, que según JMIC abre una ventana de ataques hasta marzo. El 11 de diciembre un esquife con cinco hombres disparó contra el petrolero FOS MERCURY a 60 mn al suroeste de Adén y se retiró ante la seguridad armada; el 8, la del granelero MANTA MERVE repelió otra lancha a 103 mn al sureste de Nishtun, y el 28 de noviembre seis piratas abordaron el portacontenedores MARSA VIRGO. UKMTO contabiliza unos 49 incidentes relacionados con la piratería en la región en 2026. Además, el 12 de diciembre drones hutíes alcanzaron la sede de los guardacostas en el puerto de Adén, con cuatro muertos.",
-   "fecha": "2026-12-13",
-   "fuente": "JMIC vía Gulf News",
-   "url": "https://gulfnews.com/world/mena/us-iran-blockade-how-risky-is-the-strait-of-hormuz-gulf-shipping-threat-levels-revealed-1.500782368",
+   "resumen": "Piratería al alza con la calma entre monzones, que según MSCIO favorece los ataques hasta marzo. El 15 de diciembre cuatro presuntos piratas abordaron un granelero en el corredor recomendado, a 98 mn al sur de Nishtun; la tripulación se refugió en la ciudadela y recuperó el control, sin heridos. Es el tercer intento fallido en una semana, tras los repelidos por la seguridad armada del petrolero FOS MERCURY (día 11) y del granelero MANTA MERVE (día 8); el 28 de noviembre ya fue abordado el portacontenedores MARSA VIRGO. UKMTO contabiliza 49 incidentes en la región entre enero y el 9 de diciembre, 13 de ellos abordajes o secuestros. Además, los hutíes han atacado con drones la base de guardacostas del puerto de Adén el 12 (cuatro muertos) y el 15 de diciembre.",
+   "fecha": "2026-12-16",
+   "fuente": "UKMTO y MSCIO vía Baird Maritime",
+   "url": "https://www.bairdmaritime.com/security/incidents/piracy/bulk-carrier-pirate-boarding-yemen",
    "lat": 13.0,
    "lon": 48.5,
-   "fiab": "A2"
+   "fiab": "A1"
   },
   {
    "id": "bab",
@@ -75,10 +75,10 @@
    ],
    "nivel": 3,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "Los hutíes volvieron a pedir el 14 de diciembre la evacuación inmediata del puerto de Yeda, al que consideran «objetivo legítimo», tras los bombardeos saudíes sobre Ras Isa; ya lo habían hecho el 11 y el 12 reivindicaron un ataque contra él que Arabia Saudí no ha confirmado. Atacaron Jazán y Yeda a finales de noviembre y un misil alcanzó el muelle de Farasan el 5 de diciembre. JMIC advierte de posibles interrupciones con poco aviso en Yeda. No hay daños confirmados en buques.",
-   "fecha": "2026-12-14",
+   "resumen": "Los hutíes reivindicaron el 15 de diciembre otro ataque al puerto de Yeda, con supuestos impactos directos que nadie ha confirmado, un día después de pedir su evacuación inmediata; ya habían reivindicado otro el 12. Lo consideran «objetivo legítimo» y amenazan con seguir mientras dure el bloqueo a Yemen. Atacaron Jazán y Yeda a finales de noviembre y un misil alcanzó el muelle de Farasan el 5 de diciembre. JMIC advierte de posibles interrupciones con poco aviso en Yeda. No hay daños confirmados en buques.",
+   "fecha": "2026-12-16",
    "fuente": "Xinhua",
-   "url": "https://english.news.cn/20261214/f159ef18f02043958922a2093f03ceea/c.html",
+   "url": "https://en.people.cn/n3/2026/1216/c90000-20529944.html",
    "lat": 21.5,
    "lon": 39.15,
    "fiab": "C1"
@@ -92,13 +92,13 @@
    ],
    "nivel": 2,
    "riesgo": "Exposición indirecta (Mar Rojo)",
-   "resumen": "Vuelta progresiva de las navieras: en noviembre cruzaron 1.550 buques, un 33,6 % más que un año antes, el máximo desde el inicio de la crisis del Mar Rojo. Maersk y Hapag-Lloyd devuelven tres servicios Asia–Europa entre diciembre y enero y ONE acordó el 8 de diciembre con la Autoridad del Canal volver de forma gradual; según Xeneta, la capacidad semanal por el Mar Rojo ronda ya el 74 % de la previa a la crisis. JMIC mantiene el norte del Mar Rojo y Suez en amenaza «moderada».",
-   "fecha": "2026-12-13",
-   "fuente": "Autoridad del Canal de Suez y Xeneta vía MasContainer",
-   "url": "https://mascontainer.com/one-acelera-su-retorno-a-suez-y-aumenta-la-amenaza-de-sobrecapacidad/",
+   "resumen": "Vuelta progresiva de las navieras: entre el 1 y el 15 de diciembre cruzaron 726 buques, un 37 % más que un año antes, tras los 1.550 de noviembre, el máximo desde el inicio de la crisis del Mar Rojo. Según la Autoridad del Canal, Maersk prevé devolver todos sus servicios en el primer trimestre de 2027 si se mantiene la seguridad; Hapag-Lloyd y ONE también regresan de forma gradual. JMIC mantiene el norte del Mar Rojo y Suez en amenaza «moderada».",
+   "fecha": "2026-12-16",
+   "fuente": "Autoridad del Canal de Suez vía Rio Times",
+   "url": "https://www.riotimesonline.com/suez-canal-revenue-doubles-as-ships-return-december-2026",
    "lat": 30.6,
    "lon": 32.35,
-   "fiab": "B2"
+   "fiab": "A2"
   },
   {
    "id": "cabo",
@@ -241,13 +241,90 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-15",
+   "zona": "Golfo de Adén (98 mn al sur de Nishtun)",
+   "tipo": "Piratería",
+   "titulo": "Cuatro presuntos piratas abordan un granelero en el corredor recomendado",
+   "detalle": "La tripulación se refugió en la ciudadela y recuperó el control, sin heridos. UKMTO habla de daños considerables en el puente; MSCIO, de daños menores, y avisa de que el esquife puede buscar otro buque.",
+   "fuente": "Baird Maritime (UKMTO, MSCIO)",
+   "url": "https://www.bairdmaritime.com/security/incidents/piracy/bulk-carrier-pirate-boarding-yemen",
+   "paso": "aden",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-15",
+   "zona": "Golfo Pérsico (Basora, Irak)",
+   "tipo": "Geopolítico",
+   "titulo": "Dron contra el petrolero PURE POINT frente a Basora",
+   "detalle": "Bandera de San Cristóbal y Nieves; daños leves en la proa, sin heridos. Autor sin identificar y con investigación abierta.",
+   "fuente": "Anadolu (autoridades iraquíes)",
+   "url": "https://www.aa.com.tr/en/middle-east/-foreign-oil-tanker-comes-under-drone-attack-in-iraq-s-basra-port/4160265",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-15",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican otro ataque al puerto de Yeda",
+   "detalle": "Aseguran haber logrado impactos directos y causado daños; ni Arabia Saudí ni fuentes independientes lo confirman. Forma parte de seis ataques reivindicados ese día.",
+   "fuente": "Xinhua",
+   "url": "https://en.people.cn/n3/2026/1216/c90000-20529944.html",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-15",
+   "zona": "Puerto de Adén (Al Tawahi)",
+   "tipo": "Geopolítico",
+   "titulo": "Segundo ataque hutí en cuatro días a la base de guardacostas de Adén",
+   "detalle": "Dron cargado de explosivos, sin víctimas según una fuente policial; el ataque del 12 de diciembre dejó cuatro muertos.",
+   "fuente": "Middle East Eye (AFP)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-target-aden-coastguard-police-source",
+   "paso": "aden",
+   "fiab": "C1"
+  },
+  {
    "fecha": "2026-12-14",
    "zona": "Estrecho de Ormuz",
    "tipo": "Geopolítico",
-   "titulo": "Metanero AL KHARSAAH alcanzado por un proyectil en el estrecho",
-   "detalle": "UKMTO informa de un impacto sin heridos ni daños importantes y de que el buque siguió viaje; la naviera catarí Nakilat confirma daños en su metanero y evalúa su alcance.",
-   "fuente": "Arab News (Reuters, UKMTO, Nakilat)",
-   "url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500",
+   "titulo": "Petrolero LUCIA A alcanzado por un proyectil en el estrecho",
+   "detalle": "Aviso 244-26 de UKMTO: daños menores en el alerón del puente, tripulación a salvo y viaje reanudado. Vanguard Tech identifica el buque.",
+   "fuente": "Seatrade Maritime (UKMTO, Vanguard Tech)",
+   "url": "https://www.seatrade-maritime.com/security/five-ships-attacked-in-hormuz-over-four-days",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (17 mn al NE de Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Granelero alcanzado por un proyectil al salir del estrecho",
+   "detalle": "Aviso tardío 247-26 de UKMTO, con el estado de la tripulación sin confirmar y sin contaminación conocida. Buque sin identificar.",
+   "fuente": "Gulf News (UKMTO)",
+   "url": "https://gulfnews.com/world/mena/hormuz-shipping-rattled-as-carrier-struck-by-unidentified-projectile-off-oman-1.500784946",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Guayaquil (Ecuador)",
+   "tipo": "Crimen organizado",
+   "titulo": "347 kg de cocaína en una vivienda de Guayaquil",
+   "detalle": "Tres detenidos. La Policía cree que iba al extranjero e investiga si saldría por el puerto o por un estero; no hay un contenedor identificado.",
+   "fuente": "El Comercio (Policía Nacional de Ecuador)",
+   "url": "https://www.elcomercio.com/actualidad/seguridad/policia-decomisa-347-kilos-cocaina-en-guayaquil/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-14",
+   "zona": "Ormuz (11 mn al oeste de Khasab)",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero AL KHARSAAH alcanzado por un proyectil, con incendio en la sala de máquinas",
+   "detalle": "Aviso 245-26 de UKMTO: impacto durante la salida, con la tripulación a salvo; Nakilat confirma daños en su buque. Corrige la ficha del 15 de diciembre, que lo confundía con otro petrolero (LUCIA A).",
+   "fuente": "gCaptain (UKMTO, Nakilat)",
+   "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
    "paso": "ormuz",
    "fiab": "A1"
   },
@@ -277,10 +354,10 @@
    "fecha": "2026-12-14",
    "zona": "Ormuz (11 mn al NE de Limah, Omán)",
    "tipo": "Geopolítico",
-   "titulo": "Petrolero incendiado por un proyectil al salir del estrecho",
-   "detalle": "UKMTO: impacto en el costado de estribor durante el tránsito de salida, con incendio a bordo; sin víctimas y con las autoridades investigando. Buque sin identificar.",
-   "fuente": "Daily Sun (AFP, UKMTO)",
-   "url": "https://www.daily-sun.com/world/914758",
+   "titulo": "Petrolero ACERS incendiado al salir del estrecho y abandonado por su tripulación",
+   "detalle": "Bandera de Antigua y Barbuda. La tripulación lo abandonó al no poder apagar el fuego, sin víctimas comunicadas; según Seatrade, quedó a la deriva y el arma fue un dron de superficie, mientras que UKMTO habla de un proyectil.",
+   "fuente": "Shipping Telegraph (OMI, WK Webster, UKMTO)",
+   "url": "https://shippingtelegraph.com/hellenic-shipping-news/greek-managed-tanker-abandoned-after-strait-of-hormuz-attack/",
    "paso": "ormuz",
    "fiab": "A1"
   },
@@ -310,10 +387,10 @@
    "fecha": "2026-12-13",
    "zona": "Surinam (18 mn de la costa)",
    "tipo": "Crimen organizado",
-   "titulo": "Semisumergible cargado de presunta cocaína frente a Surinam",
-   "detalle": "Guardacostas y Marina detienen a tres ecuatorianos que decían venir del norte de Brasil; cantidad y destino sin confirmar. No es tráfico en contenedor.",
+   "titulo": "Semisumergible con 6.268 kg de presunta cocaína frente a Surinam",
+   "detalle": "Peso comunicado por la Fiscalía el 15 de diciembre; tres detenidos y la nave se hundió al remolcarla. Destino sin confirmar. No es tráfico en contenedor.",
    "fuente": "Suriname Herald (Fiscalía de Surinam)",
-   "url": "https://www.srherald.com/suriname/2026/12/14/drugsduikboot-voor-surinaamse-kust-tot-aan-plafond-beladen-met-vermoedelijke-cocaine/",
+   "url": "https://www.srherald.com/suriname/2026/12/15/ruim-6200-kilo-vermoedelijke-cocaine-uit-drugsduikboot-gehaald-vaartuig-gezonken/",
    "paso": "origen_sudam",
    "fiab": "C1"
   },
@@ -1412,29 +1489,29 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-16",
+   "paso": "aden",
+   "texto": "Cuatro presuntos piratas abordaron el 15 de diciembre un granelero a 98 mn al sur de Nishtun; la tripulación recuperó el control, sin heridos. Es el tercer intento fallido en una semana. El paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-16",
+   "paso": "ormuz",
+   "texto": "UKMTO añade dos buques alcanzados el 14 de diciembre, el petrolero LUCIA A y un granelero, y el petrolero ACERS fue abandonado en llamas. Un dron dañó además al PURE POINT frente a Basora. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-16",
+   "paso": "yeda",
+   "texto": "Los hutíes reivindican otro ataque al puerto de Yeda el 15 de diciembre, sin confirmación saudí ni independiente. El paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-16",
+   "paso": "suez",
+   "texto": "Suez registra 726 buques en la primera quincena de diciembre, un 37 % más que hace un año, y Maersk prevé el regreso completo en el primer trimestre de 2027. El paso sigue en moderado."
+  },
+  {
    "fecha": "2026-12-15",
    "paso": "ormuz",
    "texto": "El metanero catarí AL KHARSAAH fue alcanzado el 14 de diciembre en Ormuz, sin heridos, y la India confirma el ataque del 13 al dhow EMIRATES 5 frente a Khasab, con dos desaparecidos y tres heridos. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-15",
-   "paso": "yeda",
-   "texto": "Los hutíes repiten la orden de evacuar el puerto de Yeda y piden a las navieras que lo eviten. No consta un ataque posterior y el paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-15",
-   "paso": "bab",
-   "texto": "JMIC cuenta unos 24 cruces diarios por Bab el-Mandeb entre el 10 y el 12 de diciembre, algo menos que los días anteriores, sin ataques confirmados a mercantes. El paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-14",
-   "paso": "ormuz",
-   "texto": "UKMTO informa de otro petrolero incendiado por un proyectil al salir de Ormuz, a unas 11 mn al noreste de Limah (Omán), sin víctimas. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-13",
-   "paso": "ormuz",
-   "texto": "JMIC cuenta solo 95 tránsitos por Ormuz entre el 10 y el 12 de diciembre y unos 182 buques esperando; Irán afirma, sin verificar, que otros tres petroleros chocaron con minas. Ormuz sigue en crítico."
   }
  ],
  "enlaces": {

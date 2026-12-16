@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-16",
+  "tipo": "diario",
+  "fecha": "2026-12-16",
+  "desde": "2026-12-15",
+  "hasta": "2026-12-16",
+  "titulo": "Informe diario · 16 de diciembre de 2026",
+  "sintesis": "Cuatro presuntos piratas abordaron el 15 de diciembre un granelero en el Golfo de Adén; la tripulación recuperó el control, sin heridos, en el tercer intento fallido en una semana. En Ormuz, UKMTO añade dos buques alcanzados el día 14, un petrolero y un granelero, y los hutíes reivindican otro ataque al puerto de Yeda, sin confirmar. No hay cambios de nivel en ningún punto de paso.",
+  "alerta": "Ataques en rutas hacia Algeciras: un granelero fue abordado el 15 de diciembre por cuatro presuntos piratas a 98 mn al sur de Nishtun (Yemen), dentro del corredor recomendado del Golfo de Adén; la tripulación está a salvo y MSCIO advierte de que el esquife puede buscar otro buque. En Ormuz, UKMTO informa de otros dos buques alcanzados el 14 de diciembre, el petrolero LUCIA A y un granelero cuya tripulación está sin confirmar. Son al menos catorce los buques alcanzados junto a Ormuz desde el 1 de diciembre."
+ },
+ {
   "id": "diario-2026-12-15",
   "tipo": "diario",
   "fecha": "2026-12-15",
