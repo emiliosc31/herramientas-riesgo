@@ -1,0 +1,325 @@
+{
+ "id": "diario-2026-12-17",
+ "tipo": "diario",
+ "fecha": "2026-12-17",
+ "desde": "2026-12-16",
+ "hasta": "2026-12-17",
+ "titulo": "Informe diario · 17 de diciembre de 2026",
+ "sintesis": "Bab el-Mandeb sube de alto a crítico: el 16 de diciembre un proyectil hundió el petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, con al menos cuatro desaparecidos. El mismo día fueron alcanzados al menos seis petroleros frente a Arabia Saudí, Basora y Fujairah, con tres desaparecidos en el MULBERRY, y otro al salir de Ormuz. No hay cambios de nivel en los demás puntos de paso.",
+ "alerta": "Bab el-Mandeb pasa a nivel crítico. UKMTO confirma (aviso 250-26) el hundimiento de un petrolero, identificado como LILAC, por el impacto de un proyectil el 16 de diciembre a 33 mn al noreste de Yibuti, en la ruta entre Asia y Algeciras por Suez. Faltan cuatro tripulantes según Vanguard Tech, o siete personas según las autoridades de Yibuti; nadie ha reivindicado el ataque, que los analistas atribuyen probablemente a los hutíes. En el Golfo, al menos seis petroleros fueron alcanzados ese mismo día, uno de ellos con tres desaparecidos.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Acceso sur a Bab el-Mandeb, 16 de diciembre (13:37 UTC): un proyectil causó daños graves y el hundimiento de un petrolero a 33 mn al noreste de Yibuti, según UKMTO. Vanguard Tech lo identifica como LILAC, de bandera de Dominica y operado por una naviera saudí. Un velero rescató a 19 personas. Vanguard habla de cuatro desaparecidos entre 23 tripulantes; Yibuti, de siete entre 26 personas a bordo, contando tres de seguridad.",
+    "Autoría del ataque al LILAC: nadie lo ha reivindicado y UKMTO no señala a ningún responsable. Vanguard Tech considera probable que fueran los hutíes, por el vínculo saudí del buque.",
+    "Golfo Pérsico, 16 de diciembre: el superpetrolero MULBERRY recibió un impacto a 96 mn al este de Ras Al Khafji, con incendio en la sala de máquinas y tres desaparecidos. Frente a Basora, drones alcanzaron a dos petroleros; uno se incendió y las dos tripulaciones fueron evacuadas.",
+    "Golfo de Omán, 16 de diciembre: según Marisks, drones alcanzaron a tres petroleros frente a Fujairah, el OCEAN LOYALTY (un herido), el PLATA SINGAPORE y el MOONI. UKMTO solo confirma daños menores por restos de proyectiles en buques fondeados.",
+    "Estrecho de Ormuz, 16 de diciembre: UKMTO informa de un petrolero alcanzado al salir, con la tripulación a salvo. La Guardia Revolucionaria afirma que otros cuatro ardieron, sin confirmación independiente.",
+    "Puertos saudíes del Mar Rojo: Windward contó 19 buques fondeados frente a Yeda el 15 de diciembre, un 40 % menos de lo normal. El puerto sigue operando y no consta ningún buque alcanzado. Un proyectil hutí golpeó el 16 una central eléctrica de Jazán, según la coalición saudí.",
+    "Golfo de Adén: el granelero abordado el 15 de diciembre es el FORTUNELIT, de bandera de Barbados, según Clearwater Dynamics. No hemos encontrado nuevos ataques piratas.",
+    "No hemos encontrado novedades en las fuentes abiertas consultadas sobre Malaca y Singapur, el Golfo de Guinea, los tránsitos de Suez, Panamá, el Cabo, Tánger Med y el cruce del Estrecho, el puerto de Algeciras ni los puertos de origen de Sudamérica, África occidental, Shanghái o Jebel Ali. No hemos localizado una actualización de JMIC posterior a la del 13 de diciembre, ni anuncios de navieras tras el hundimiento."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas de Asia y del Golfo por Bab el-Mandeb: es el primer hundimiento de un mercante en la zona desde que seguimos este paso y rompe la calma que JMIC describía desde el 24 de agosto. Por eso sube a crítico. El nivel podrá bajar si JMIC mantiene su valoración y no hay nuevos ataques en las próximas semanas.",
+    "El riesgo no es igual para todos: los buques con propietario, operador o carga saudíes son los más expuestos. El resto puede sufrir errores de identificación y daños colaterales.",
+    "Rutas desde dentro del Golfo (Jebel Ali): los ataques ya cubren desde Basora hasta Fujairah, así que el riesgo no se limita al cruce de Ormuz. El paso sigue en crítico.",
+    "Ruta desde Yeda: evita Bab el-Mandeb, pero la caída de buques en espera indica que los operadores ya retrasan sus llegadas. Sin daños confirmados en el puerto, sigue en alto.",
+    "Suez: el regreso de las navieras se apoyaba en la calma del Mar Rojo, por lo que este ataque puede frenarlo. Todavía no hay datos que justifiquen cambiar su nivel."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Antes de embarcar por Bab el-Mandeb, comprobar propietario, operador, escalas anteriores y destinatario de la carga. Si hay vínculos saudíes, usar la ruta del Cabo.",
+    "Para el resto de cargas de Asia, aplazar las reservas nuevas por Suez hasta conocer la próxima valoración de JMIC, o pedir a la naviera que confirme por escrito la ruta, el plan de desvío y quién paga el sobrecoste.",
+    "Confirmar con el corredor de seguros que la cobertura de guerra de la carga sigue vigente en el Mar Rojo, el Golfo de Adén y todo el Golfo Pérsico, no solo en Ormuz.",
+    "Para cargas desde el Golfo, no dar por seguros los trasbordos frente a Fujairah; valorar la salida por tierra a Omán y, desde allí, la ruta del Cabo."
+   ]
+  }
+ ],
+ "cambios": [
+  {
+   "paso": "bab",
+   "de": 3,
+   "a": 4,
+   "motivo": "Hundimiento del petrolero LILAC por un proyectil el 16 de diciembre a 33 mn al noreste de Yibuti, con al menos cuatro desaparecidos (UKMTO, aviso 250-26)."
+  }
+ ],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-16",
+   "zona": "Acceso sur a Bab el-Mandeb (33 mn al NE de Yibuti)",
+   "tipo": "Geopolítico",
+   "titulo": "Hundido el petrolero LILAC, vinculado a Arabia Saudí, tras el impacto de un proyectil",
+   "detalle": "Aviso 250-26 de UKMTO. Hay 19 rescatados; faltan cuatro tripulantes según Vanguard Tech, o siete personas según Yibuti. Nadie lo ha reivindicado; los analistas apuntan a los hutíes.",
+   "fuente": "UKMTO (aviso 250-26)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf",
+   "paso": "bab",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Golfo Pérsico (96 mn al este de Ras Al Khafji)",
+   "tipo": "Geopolítico",
+   "titulo": "Superpetrolero MULBERRY alcanzado, con incendio en la sala de máquinas y tres desaparecidos",
+   "detalle": "Aviso 248-26 de UKMTO: impacto en la aleta de babor. La prensa especializada identifica el buque, de bandera de Hong Kong, y cifra los desaparecidos.",
+   "fuente": "UKMTO (aviso 248-26)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26.pdf",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Golfo de Omán (fondeadero de Fujairah)",
+   "tipo": "Geopolítico",
+   "titulo": "Drones contra tres petroleros frente a Fujairah: OCEAN LOYALTY, PLATA SINGAPORE y MOONI",
+   "detalle": "Un tripulante herido en el OCEAN LOYALTY, daños en la proa del PLATA SINGAPORE e incendio en el MOONI, según Marisks. UKMTO solo confirma daños menores por restos de proyectiles en buques fondeados.",
+   "fuente": "Business Recorder (Reuters, Marisks)",
+   "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port",
+   "paso": "ormuz",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Golfo Pérsico (Basora, Irak)",
+   "tipo": "Geopolítico",
+   "titulo": "Drones contra dos petroleros en la zona de trasbordo de Basora",
+   "detalle": "Uno se incendió y las dos tripulaciones fueron evacuadas, sin víctimas comunicadas. Segundo día seguido de ataques en aguas iraquíes; autor sin identificar.",
+   "fuente": "Arab News (Reuters, autoridades iraquíes)",
+   "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil al salir del estrecho",
+   "detalle": "UKMTO informa de la tripulación a salvo y sin impacto ambiental; no consta la posición exacta ni el nombre del buque en las fuentes consultadas.",
+   "fuente": "Newscord (UKMTO, Mehr)",
+   "url": "https://newscord.org/article/unidentified-projectile-strikes-outbound-tanker-in-strait-of-hormuz--Story_20261217_Tankerstruckbyprojecadecac91",
+   "paso": "ormuz",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros cuatro petroleros ardieron en Ormuz",
+   "detalle": "Según Irán, dos durante trasbordos en el este del estrecho y dos por minas en el oeste; sin buques identificados ni confirmación independiente.",
+   "fuente": "Gulf News (Guardia Revolucionaria)",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil hutí contra una central eléctrica de Jazán",
+   "detalle": "Lo confirma la coalición saudí, que anuncia una respuesta; cortes de luz limitados. No consta que afectara al puerto.",
+   "fuente": "Gulf News (coalición saudí, Ministerio de Energía)",
+   "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-drone-attacks-hit-tankers-off-iraq-1.500786798",
+   "paso": "yeda",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-16",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Operativo",
+   "titulo": "Un 40 % menos de buques esperando frente a Yeda tras las amenazas hutíes",
+   "detalle": "El radar por satélite contó 19 buques fondeados el 15 de diciembre, el mínimo desde mayo. El puerto sigue operando y no hay constancia de buques alcanzados.",
+   "fuente": "Windward",
+   "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
+   "paso": "yeda",
+   "fiab": "B2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "UKMTO: aviso 250-26, petrolero hundido al noreste de Yibuti (16 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf"
+  },
+  {
+   "t": "Seatrade Maritime: el petrolero LILAC, hundido frente a Yibuti (17 de diciembre)",
+   "url": "https://seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti"
+  },
+  {
+   "t": "House of Saud: recuento de rescatados y desaparecidos del LILAC (16 de diciembre)",
+   "url": "https://houseofsaud.com/lilac-tanker-djibouti-rescue-missing-crew/"
+  },
+  {
+   "t": "UKMTO: aviso 248-26, petrolero alcanzado al este de Ras Al Khafji (16 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26.pdf"
+  },
+  {
+   "t": "UKMTO: aviso 251-26, petrolero alcanzado cerca de Basora (16 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf"
+  },
+  {
+   "t": "The Maritime Executive: ataques a petroleros frente a Irak, Arabia Saudí y Emiratos (16 de diciembre)",
+   "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+  },
+  {
+   "t": "Splash247: ataques en el Golfo y hundimiento del LILAC (17 de diciembre)",
+   "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/"
+  },
+  {
+   "t": "Arab News (Reuters): drones contra dos petroleros en Basora (16 de diciembre)",
+   "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714"
+  },
+  {
+   "t": "Business Recorder (Reuters): drones contra tres petroleros frente a Fujairah (17 de diciembre)",
+   "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
+  },
+  {
+   "t": "Arab News: UKMTO informa de daños por restos de proyectiles en Fujairah (16 de diciembre)",
+   "url": "https://www.arabnews.com/middle-east/vessels-at-uaes-fujairah-anchorage-hit-by-falling-debris-uk-military-reports-3016743"
+  },
+  {
+   "t": "Newscord: petrolero alcanzado al salir de Ormuz, según UKMTO (17 de diciembre)",
+   "url": "https://newscord.org/article/unidentified-projectile-strikes-outbound-tanker-in-strait-of-hormuz--Story_20261217_Tankerstruckbyprojecadecac91"
+  },
+  {
+   "t": "Gulf News: afirmaciones de la Guardia Revolucionaria sobre cuatro petroleros (16 de diciembre)",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+  },
+  {
+   "t": "Gulf News: proyectil hutí contra una central de Jazán (17 de diciembre)",
+   "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-drone-attacks-hit-tankers-off-iraq-1.500786798"
+  },
+  {
+   "t": "Windward: menos buques en espera frente a Yeda (16 de diciembre)",
+   "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/"
+  },
+  {
+   "t": "Marine Insight: el granelero abordado es el FORTUNELIT (16 de diciembre)",
+   "url": "https://www.marineinsight.com/fortunelit-bulk-carrier-boarded-gulf-of-aden/"
+  },
+  {
+   "t": "JMIC: actualización 122 (13 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

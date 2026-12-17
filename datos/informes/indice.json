@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-17",
+  "tipo": "diario",
+  "fecha": "2026-12-17",
+  "desde": "2026-12-16",
+  "hasta": "2026-12-17",
+  "titulo": "Informe diario · 17 de diciembre de 2026",
+  "sintesis": "Bab el-Mandeb sube de alto a crítico: el 16 de diciembre un proyectil hundió el petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, con al menos cuatro desaparecidos. El mismo día fueron alcanzados al menos seis petroleros frente a Arabia Saudí, Basora y Fujairah, con tres desaparecidos en el MULBERRY, y otro al salir de Ormuz. No hay cambios de nivel en los demás puntos de paso.",
+  "alerta": "Bab el-Mandeb pasa a nivel crítico. UKMTO confirma (aviso 250-26) el hundimiento de un petrolero, identificado como LILAC, por el impacto de un proyectil el 16 de diciembre a 33 mn al noreste de Yibuti, en la ruta entre Asia y Algeciras por Suez. Faltan cuatro tripulantes según Vanguard Tech, o siete personas según las autoridades de Yibuti; nadie ha reivindicado el ataque, que los analistas atribuyen probablemente a los hutíes. En el Golfo, al menos seis petroleros fueron alcanzados ese mismo día, uno de ellos con tres desaparecidos."
+ },
+ {
   "id": "diario-2026-12-16",
   "tipo": "diario",
   "fecha": "2026-12-16",
