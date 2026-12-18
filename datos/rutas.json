@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "pasos": [
   {
    "id": "malaca",
@@ -25,10 +25,10 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Los ataques se extienden desde el estrecho a todo el Golfo. El 16 de diciembre fueron alcanzados el superpetrolero MULBERRY, a 96 mn al este de Ras Al Khafji, con incendio y tres desaparecidos; dos petroleros frente a Basora, uno de ellos en llamas, y otros tres frente a Fujairah, con un herido. UKMTO informa además de un petrolero alcanzado al salir de Ormuz, con la tripulación a salvo. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. En su última actualización consultada (13 de diciembre), JMIC mantenía Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025. Irán afirma que varios petroleros han chocado con minas; EE. UU. lo niega.",
-   "fecha": "2026-12-17",
-   "fuente": "UKMTO y autoridades iraquíes vía The Maritime Executive",
-   "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+   "resumen": "Los ataques siguen en todo el Golfo. El 17 de diciembre el petrolero DIAMOND SHINE fue alcanzado en el estrecho, con un incendio en la zona de alojamiento y sin heridos. El 16 fue el día con más ataques desde el inicio de la guerra, con al menos ocho petroleros alcanzados según fuentes de seguridad marítima citadas por Reuters: entre ellos el MULBERRY, frente a Arabia Saudí, con tres desaparecidos; dos frente a Basora; tres frente a Fujairah, con un herido, y el NAVIG8 PRESTIGE JKB, al salir de Ormuz. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. En su última actualización consultada (13 de diciembre), JMIC mantenía Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025. Irán anuncia una «nueva fase» de control del paso y afirma que varios petroleros han chocado con minas; EE. UU. lo niega.",
+   "fecha": "2026-12-18",
+   "fuente": "UKMTO (aviso 254-26)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf",
    "lat": 26.5,
    "lon": 56.4,
    "fiab": "A1"
@@ -42,7 +42,7 @@
    ],
    "nivel": 3,
    "riesgo": "Piratería somalí",
-   "resumen": "Piratería al alza con la calma entre monzones, que según MSCIO favorece los ataques hasta marzo. El 15 de diciembre cuatro presuntos piratas abordaron el granelero FORTUNELIT en el corredor recomendado, a 98 mn al sur de Nishtun; la tripulación se refugió en la ciudadela y recuperó el control, sin heridos. Es el tercer intento fallido en una semana, tras los repelidos por la seguridad armada del petrolero FOS MERCURY (día 11) y del granelero MANTA MERVE (día 8); el 28 de noviembre ya fue abordado el portacontenedores MARSA VIRGO. UKMTO contabiliza 49 incidentes en la región entre enero y el 9 de diciembre, 13 de ellos abordajes o secuestros. Además, los hutíes han atacado con drones la base de guardacostas del puerto de Adén el 12 (cuatro muertos) y el 15 de diciembre. El 16 de diciembre un proyectil hundió el petrolero LILAC en el extremo occidental del golfo, junto a Bab el-Mandeb (véase ese paso).",
+   "resumen": "Piratería al alza con la calma entre monzones, que según MSCIO favorece los ataques hasta marzo. El 15 de diciembre cuatro presuntos piratas abordaron el granelero FORTUNELIT en el corredor recomendado, a 98 mn al sur de Nishtun; la tripulación se refugió en la ciudadela y recuperó el control, sin heridos. Es el tercer intento fallido en una semana, tras los repelidos por la seguridad armada del petrolero FOS MERCURY (día 11) y del granelero MANTA MERVE (día 8); el 28 de noviembre ya fue abordado el portacontenedores MARSA VIRGO. UKMTO contabiliza 49 incidentes en la región entre enero y el 9 de diciembre, 13 de ellos abordajes o secuestros. Además, los hutíes han atacado con drones la base de guardacostas del puerto de Adén el 12 (cuatro muertos) y el 15 de diciembre. El 16 de diciembre un proyectil incendió el petrolero LILAC en el extremo occidental del golfo, junto a Bab el-Mandeb (véase ese paso).",
    "fecha": "2026-12-17",
    "fuente": "Marine Insight (UKMTO, Clearwater Dynamics)",
    "url": "https://www.marineinsight.com/fortunelit-bulk-carrier-boarded-gulf-of-aden/",
@@ -59,10 +59,10 @@
    ],
    "nivel": 4,
    "riesgo": "Conflicto hutíes–Arabia Saudí",
-   "resumen": "Sube a crítico: el 16 de diciembre un proyectil hundió el petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. Hay 19 rescatados; faltan cuatro tripulantes según Vanguard Tech, o siete personas según las autoridades de Yibuti. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Antes de este hundimiento, JMIC no registraba ataques confirmados a mercantes en el Mar Rojo desde el 24 de agosto; su última valoración consultada, del 13 de diciembre, era «sustancial». El tráfico rondaba los 24 cruces diarios entre el 10 y el 12 de diciembre, frente a 61 antes de la crisis.",
-   "fecha": "2026-12-17",
-   "fuente": "UKMTO (aviso 250-26)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf",
+   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Antes de este ataque, JMIC no registraba ninguno confirmado contra mercantes en el Mar Rojo desde el 24 de agosto; su última valoración consultada, del 13 de diciembre, era «sustancial». El tráfico rondaba los 24 cruces diarios entre el 10 y el 12 de diciembre, frente a 61 antes de la crisis.",
+   "fecha": "2026-12-18",
+   "fuente": "UKMTO (aviso 250-26, actualización 001)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26-update-001.pdf",
    "lat": 12.6,
    "lon": 43.3,
    "fiab": "A1"
@@ -92,13 +92,13 @@
    ],
    "nivel": 2,
    "riesgo": "Exposición indirecta (Mar Rojo)",
-   "resumen": "Vuelta progresiva de las navieras: entre el 1 y el 15 de diciembre cruzaron 726 buques, un 37 % más que un año antes, tras los 1.550 de noviembre, el máximo desde el inicio de la crisis del Mar Rojo. Según la Autoridad del Canal, Maersk prevé devolver todos sus servicios en el primer trimestre de 2027 si se mantiene la seguridad; Hapag-Lloyd y ONE también regresan de forma gradual. JMIC mantiene el norte del Mar Rojo y Suez en amenaza «moderada».",
-   "fecha": "2026-12-16",
-   "fuente": "Autoridad del Canal de Suez vía Rio Times",
-   "url": "https://www.riotimesonline.com/suez-canal-revenue-doubles-as-ships-return-december-2026",
+   "resumen": "Vuelta progresiva de las navieras: en las dos semanas hasta el 6 de diciembre los portacontenedores usaron Suez tanto como el Cabo (50 %, frente al 29 % en septiembre), aunque Windward considera frágil la tendencia. Entre el 1 y el 15 de diciembre cruzaron 726 buques, un 37 % más que un año antes, según la Autoridad del Canal, y Maersk prevé devolver todos sus servicios en el primer trimestre de 2027 si se mantiene la seguridad. Son datos anteriores al ataque al LILAC del 16 de diciembre. JMIC mantenía el 13 de diciembre el norte del Mar Rojo y Suez en amenaza «moderada».",
+   "fecha": "2026-12-17",
+   "fuente": "Windward",
+   "url": "https://windward.ai/blog/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/",
    "lat": 30.6,
    "lon": 32.35,
-   "fiab": "A2"
+   "fiab": "B2"
   },
   {
    "id": "cabo",
@@ -160,13 +160,13 @@
    ],
    "nivel": 3,
    "riesgo": "Crimen organizado (cocaína)",
-   "resumen": "Ecuador sigue siendo el principal punto de salida de cocaína hacia Europa: el 8 de diciembre se desarticuló una red que la ocultaba en contenedores de banano con el «gancho ciego» (16 detenidos, 7,5 t en Ecuador y el extranjero), y el 1 de diciembre se intervinieron 1.078 kg en cajas de fruta en Posorja. En Cartagena, 885 kg vinculados a 3,2 t interceptadas en Valencia (6 de diciembre); en Santos, 153 kg con destino a Marruecos (15 de noviembre).",
-   "fecha": "2026-12-08",
-   "fuente": "Ministerio del Interior de Ecuador vía El Esquiú",
-   "url": "https://www.elesquiu.com/internacionales/2026/12/8/ecuador-desarticulan-una-estructura-narco-y-se-ve-afectada-una-empresa-de-la-familia-noboa-606369.html",
+   "resumen": "Ecuador sigue siendo el principal punto de salida de cocaína hacia Europa. El 17 de diciembre la operación Némesis Portuario dejó seis detenidos de una red que contaminaba contenedores en el puerto de Machala con destino a Europa, vinculada a 6,6 t intervenidas en Panamá y Suecia. El 8 de diciembre cayó otra red que ocultaba cocaína en contenedores de banano (16 detenidos, 7,5 t), y el 1 se intervinieron 1.078 kg en cajas de fruta en Posorja. En Cartagena, 885 kg vinculados a 3,2 t interceptadas en Valencia (6 de diciembre); en Santos, 153 kg con destino a Marruecos (15 de noviembre).",
+   "fecha": "2026-12-17",
+   "fuente": "Policía Nacional de Ecuador vía Metro Ecuador",
+   "url": "https://www.metroecuador.com.ec/noticias/2026/12/17/operacion-nemesis-portuario-seis-detenidos-por-presunto-trafico-de-65-toneladas-de-droga-hacia-europa/",
    "lat": -2.2,
    "lon": -79.9,
-   "fiab": "C2"
+   "fiab": "C1"
   },
   {
    "id": "algeciras",
@@ -241,13 +241,68 @@
  ],
  "incidentes": [
   {
+   "fecha": "2026-12-17",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero DIAMOND SHINE alcanzado por un proyectil en el estrecho",
+   "detalle": "Aviso 254-26 de UKMTO: impacto en el costado de estribor a las 09:11 UTC, sin daños ambientales. Vanguard Tech identifica el buque, de bandera de Liberia, e informa de un incendio en la zona de alojamiento, sin heridos.",
+   "fuente": "UKMTO (aviso 254-26)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros tres petroleros ardieron tras chocar con minas",
+   "detalle": "La Guardia Revolucionaria habla de dos durante un trasbordo y la Armada regular, de otro. Sin buques identificados; Reuters no pudo verificarlo.",
+   "fuente": "MarineLink (Reuters, Tasnim y Fars)",
+   "url": "https://www.marinelink.com/news/iran-claims-two-tankers-hit-mines-545163",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Ecuador (Machala y Guayaquil)",
+   "tipo": "Crimen organizado",
+   "titulo": "Operación Némesis Portuario: seis detenidos por enviar cocaína a Europa en contenedores",
+   "detalle": "Doce registros en El Oro, Guayas y Pichincha. La Policía vincula a la red con 3.659 kg intervenidos en Panamá (diciembre de 2025) y 2.981 kg en Suecia (enero de 2026).",
+   "fuente": "Metro Ecuador (Policía Nacional)",
+   "url": "https://www.metroecuador.com.ec/noticias/2026/12/17/operacion-nemesis-portuario-seis-detenidos-por-presunto-trafico-de-65-toneladas-de-droga-hacia-europa/",
+   "paso": "origen_sudam",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Puerto de Algeciras",
+   "tipo": "Crimen organizado",
+   "titulo": "97 detenidos en 2026 por llevar hachís dentro del cuerpo",
+   "detalle": "Balance de la Guardia Civil: 94 actuaciones y 160,8 kg. Las tres últimas, con pasajeros llegados de Ceuta. No afecta a la carga.",
+   "fuente": "Algeciras al Minuto (Guardia Civil)",
+   "url": "https://algecirasalminuto.com/articulo/actualidad-algeciras/bajarse-al-moro-en-2026-97-detenidos-por-transportar-droga-en-el-interior-del-cuerpo/",
+   "paso": "algeciras",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Canal de Suez",
+   "tipo": "Operativo",
+   "titulo": "Los portacontenedores ya usan Suez tanto como el Cabo",
+   "detalle": "Cuota del 50 % en las dos semanas hasta el 6 de diciembre, frente al 29 % en septiembre. Datos anteriores al ataque al LILAC.",
+   "fuente": "Windward",
+   "url": "https://windward.ai/blog/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/",
+   "paso": "suez",
+   "fiab": "B2"
+  },
+  {
    "fecha": "2026-12-16",
    "zona": "Acceso sur a Bab el-Mandeb (33 mn al NE de Yibuti)",
    "tipo": "Geopolítico",
-   "titulo": "Hundido el petrolero LILAC, vinculado a Arabia Saudí, tras el impacto de un proyectil",
-   "detalle": "Aviso 250-26 de UKMTO. Hay 19 rescatados; faltan cuatro tripulantes según Vanguard Tech, o siete personas según Yibuti. Nadie lo ha reivindicado; los analistas apuntan a los hutíes.",
-   "fuente": "UKMTO (aviso 250-26)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf",
+   "titulo": "Petrolero LILAC, vinculado a Arabia Saudí, en llamas tras el impacto de un proyectil",
+   "detalle": "UKMTO corrige su primer aviso: no se ha hundido, sigue ardiendo y faltan cuatro tripulantes. Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado; los analistas apuntan a los hutíes.",
+   "fuente": "UKMTO (aviso 250-26, actualización 001)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26-update-001.pdf",
    "paso": "bab",
    "fiab": "A1"
   },
@@ -288,12 +343,12 @@
    "fecha": "2026-12-16",
    "zona": "Estrecho de Ormuz",
    "tipo": "Geopolítico",
-   "titulo": "Petrolero alcanzado por un proyectil al salir del estrecho",
-   "detalle": "UKMTO informa de la tripulación a salvo y sin impacto ambiental; no consta la posición exacta ni el nombre del buque en las fuentes consultadas.",
-   "fuente": "Newscord (UKMTO, Mehr)",
-   "url": "https://newscord.org/article/unidentified-projectile-strikes-outbound-tanker-in-strait-of-hormuz--Story_20261217_Tankerstruckbyprojecadecac91",
+   "titulo": "Petrolero NAVIG8 PRESTIGE JKB alcanzado por un proyectil al salir del estrecho",
+   "detalle": "Incendio en la sala de máquinas, según Vanguard Tech, que identifica el buque, de bandera de Singapur. UKMTO informa de la tripulación a salvo y sin impacto ambiental.",
+   "fuente": "Seatrade Maritime (UKMTO, Vanguard Tech)",
+   "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
    "paso": "ormuz",
-   "fiab": "A2"
+   "fiab": "A1"
   },
   {
    "fecha": "2026-12-16",
@@ -326,6 +381,17 @@
    "fuente": "Windward",
    "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
    "paso": "yeda",
+   "fiab": "B2"
+  },
+  {
+   "fecha": "2026-12-15",
+   "zona": "Tema (Ghana) y Abiyán (Costa de Marfil)",
+   "tipo": "Operativo",
+   "titulo": "Esperas de más de cuatro días en los puertos de Tema y Abiyán",
+   "detalle": "Media semanal de 4,9 días en Tema, por el pico de importaciones de fin de año, y de 4,3 en Abiyán, por falta de atraques y camiones.",
+   "fuente": "Kuehne+Nagel",
+   "url": "https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-09-12-2026",
+   "paso": "origen_afro",
    "fiab": "B2"
   },
   {
@@ -1185,17 +1251,6 @@
    "url": "https://www.legaltoday.com/?p=169164",
    "paso": "algeciras",
    "fiab": "B1"
-  },
-  {
-   "fecha": "2026-06-20",
-   "zona": "Tánger Med",
-   "tipo": "Crimen organizado",
-   "titulo": "753 kg de hachís en un vehículo de transporte internacional",
-   "detalle": "El alijo iba oculto en un vehículo que pretendía cruzar hacia Europa.",
-   "fuente": "El Faro de Ceuta",
-   "url": "https://elfarodeceuta.es/bandidos-impresos-droga-kilos-hachis-intervenidos-tanger-med/",
-   "paso": "tanger",
-   "fiab": "C2"
   }
  ],
  "rutas": {
@@ -1577,29 +1632,29 @@
  ],
  "novedades": [
   {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "paso": "bab",
-   "texto": "El petrolero LILAC, vinculado a Arabia Saudí, se hundió el 16 de diciembre tras el impacto de un proyectil a 33 mn al noreste de Yibuti, con al menos cuatro desaparecidos. Bab el-Mandeb sube de alto a crítico."
+   "texto": "UKMTO corrige el aviso del LILAC: el petrolero atacado el 16 de diciembre frente a Yibuti no se ha hundido; sigue en llamas, con al menos cuatro desaparecidos. El paso sigue en crítico."
   },
   {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "paso": "ormuz",
-   "texto": "Al menos seis petroleros alcanzados el 16 de diciembre frente a Arabia Saudí, Basora y Fujairah, con tres desaparecidos en el MULBERRY, y otro al salir del estrecho. Ormuz sigue en crítico."
+   "texto": "El petrolero DIAMOND SHINE fue alcanzado el 17 de diciembre en el estrecho, sin heridos, un día después del récord de al menos ocho petroleros atacados. Ormuz sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-18",
+   "paso": "origen_sudam",
+   "texto": "Seis detenidos en Ecuador de una red que contaminaba contenedores con cocaína en el puerto de Machala, vinculada a 6,6 t intervenidas en Panamá y Suecia. El paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-18",
+   "paso": "suez",
+   "texto": "Los portacontenedores ya usan Suez tanto como el Cabo, según datos anteriores al ataque al LILAC. El paso sigue en moderado."
   },
   {
    "fecha": "2026-12-17",
    "paso": "yeda",
    "texto": "Frente a Yeda esperan un 40 % menos de buques de lo normal tras las amenazas hutíes, aunque el puerto sigue operando. El paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-16",
-   "paso": "aden",
-   "texto": "Cuatro presuntos piratas abordaron el 15 de diciembre un granelero a 98 mn al sur de Nishtun; la tripulación recuperó el control, sin heridos. Es el tercer intento fallido en una semana. El paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-16",
-   "paso": "suez",
-   "texto": "Suez registra 726 buques en la primera quincena de diciembre, un 37 % más que hace un año, y Maersk prevé el regreso completo en el primer trimestre de 2027. El paso sigue en moderado."
   }
  ],
  "enlaces": {

@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-18",
+  "tipo": "diario",
+  "fecha": "2026-12-18",
+  "desde": "2026-12-17",
+  "hasta": "2026-12-18",
+  "titulo": "Informe diario · 18 de diciembre de 2026",
+  "sintesis": "UKMTO corrige el dato principal del informe de ayer: el petrolero LILAC, atacado el 16 de diciembre frente a Yibuti, no se ha hundido; sigue en llamas y faltan al menos cuatro tripulantes. En Ormuz, otro petrolero fue alcanzado el 17 de diciembre, sin heridos, un día después del mayor número de ataques desde el inicio de la guerra. No hay cambios de nivel.",
+  "alerta": "Ataque en una ruta hacia Algeciras: UKMTO informó el 17 de diciembre (aviso 254-26) de un petrolero alcanzado por un proyectil en el Estrecho de Ormuz, identificado como DIAMOND SHINE, con incendio a bordo y sin heridos. Corrección sobre Bab el-Mandeb: el LILAC no se ha hundido, como se indicó ayer a partir del primer aviso de UKMTO, sino que sigue en llamas, con cuatro desaparecidos según UKMTO y siete según Yibuti."
+ },
+ {
   "id": "diario-2026-12-17",
   "tipo": "diario",
   "fecha": "2026-12-17",
