@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-19",
+  "tipo": "diario",
+  "fecha": "2026-12-19",
+  "desde": "2026-12-18",
+  "hasta": "2026-12-19",
+  "titulo": "Informe diario · 19 de diciembre de 2026",
+  "sintesis": "No hemos encontrado nuevos ataques confirmados contra mercantes desde el informe de ayer y no hay cambios de nivel. JMIC mantiene sus valoraciones tras el ataque al LILAC: «sustancial» en Bab el-Mandeb, donde no prevé ataques contra todo el tráfico, y «severa» en Ormuz. Se corrige un dato anterior: el último balance de la operación Spider II no recoge detenciones en Algeciras.",
+  "alerta": null
+ },
+ {
   "id": "diario-2026-12-18",
   "tipo": "diario",
   "fecha": "2026-12-18",

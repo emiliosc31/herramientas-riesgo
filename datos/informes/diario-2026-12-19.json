@@ -1,0 +1,261 @@
+{
+ "id": "diario-2026-12-19",
+ "tipo": "diario",
+ "fecha": "2026-12-19",
+ "desde": "2026-12-18",
+ "hasta": "2026-12-19",
+ "titulo": "Informe diario · 19 de diciembre de 2026",
+ "sintesis": "No hemos encontrado nuevos ataques confirmados contra mercantes desde el informe de ayer y no hay cambios de nivel. JMIC mantiene sus valoraciones tras el ataque al LILAC: «sustancial» en Bab el-Mandeb, donde no prevé ataques contra todo el tráfico, y «severa» en Ormuz. Se corrige un dato anterior: el último balance de la operación Spider II no recoge detenciones en Algeciras.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Bab el-Mandeb: la actualización 123 de JMIC (17 de diciembre), la primera tras el ataque al LILAC, mantiene la amenaza en «sustancial». Considera muy posibles nuevos ataques, sobre todo contra buques vinculados a Israel, Arabia Saudí o el Gobierno yemení, y poco probable que se dirijan contra todo el tráfico. Contó 97 cruces entre el 13 y el 16 de diciembre, unos 24 al día.",
+    "LILAC: sin novedades en las fuentes consultadas. Según el último dato de UKMTO y JMIC, sigue a flote y en llamas, con cuatro tripulantes desaparecidos. Nadie ha reivindicado el ataque.",
+    "Estrecho de Ormuz y Golfo: JMIC registra 14 incidentes en la región en cuatro días, ocho en el estrecho, y unos 171 buques esperando al este del paso. El último ataque confirmado que hemos encontrado es el del DIAMOND SHINE, el 17 de diciembre. El recuento de AFP llega a 200 ataques confirmados desde el inicio de la guerra.",
+    "Versión iraní: la Guardia Revolucionaria eleva a cuatro los petroleros que dice que chocaron con minas el 17 de diciembre, y la Armada habló el 18 de otros dos, que pueden ser los mismos. No hay confirmación independiente y EE. UU. rechaza la versión de las minas.",
+    "Trasbordos de crudo: la Guardia Revolucionaria anuncia más vigilancia sobre los que considera no autorizados. Orbital Risk Intelligence ve muy probable otro ataque en siete días contra buques que trasbordan frente a Fujairah, Jor Fakkan, Dibba u Omán. Windward cuenta diez ataques en los fondeaderos de Emiratos en un mes, frente a uno el mes anterior.",
+    "Puertos saudíes del Mar Rojo: un proyectil hutí incendió el 18 de diciembre un transformador de una subestación de Jazán, sin heridos. JMIC señala que ninguno de los ataques reivindicados contra el puerto de Yeda está confirmado.",
+    "Canal de Suez: JMIC indica que funciona con normalidad en los dos sentidos. No hemos encontrado anuncios de las navieras tras el ataque al LILAC.",
+    "Estrecho de Singapur: ReCAAP no recibió avisos de nuevos robos entre el 8 y el 14 de diciembre; el único incidente en Asia fue en un portacontenedores fondeado en Manila.",
+    "Corrección sobre la operación Spider II: el balance de la Policía Nacional es de 37 detenidos (34 en Valencia, dos en Tenerife y uno en Sevilla), no 33, y no recoge las detenciones en Algeciras que citaban las primeras noticias.",
+    "Cruce del Estrecho: AEMET mantiene para hoy en Ceuta avisos amarillos por viento del oeste de hasta 70 km/h (de 12:00 a 24:00) y por mala mar con fuerza 7 (desde las 18:00). Al cierre de este informe no hemos encontrado cancelaciones.",
+    "No hemos encontrado novedades en las fuentes abiertas consultadas sobre nuevos ataques piratas en el Golfo de Adén, el Golfo de Guinea, los puertos de África occidental, Panamá, el Cabo, el hachís en camiones en Tánger Med, nuevas incautaciones en el puerto de Algeciras ni los puertos de Ecuador, Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas por Bab el-Mandeb: la valoración de JMIC apunta a un riesgo selectivo, mayor para los buques con vínculos saudíes. Es una de las dos condiciones que pusimos el día 17 para bajar el nivel; la otra, que pasen semanas sin nuevos ataques, aún no se cumple. El paso sigue en crítico.",
+    "Rutas desde dentro del Golfo (Jebel Ali): un día sin ataques confirmados no indica una mejora. JMIC considera muy probables nuevos ataques en Ormuz y la amenaza se extiende a los fondeaderos del Golfo de Omán. El paso sigue en crítico.",
+    "Suez: el canal no tiene problemas propios; la duda es si las navieras mantendrán la ruta por el Mar Rojo. Sigue en vigilancia.",
+    "Puerto de Algeciras: la corrección de Spider II no rebaja el riesgo. La operación Uroboros (octubre) y las detenciones de noviembre ya mostraron la colaboración de estibadores en este puerto. Sigue en alto."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "En Bab el-Mandeb, comprobar propietario, operador, escalas anteriores y destinatario antes de embarcar. Si hay vínculos saudíes, israelíes o con el Gobierno yemení, usar la ruta del Cabo.",
+    "Evitar en los próximos días esperas y trasbordos frente a Fujairah, Jor Fakkan y Dibba, y confirmar que el seguro de guerra cubre también esos fondeaderos.",
+    "Pedir a la naviera confirmación por escrito de la ruta (Suez o Cabo) en las reservas de Asia: no hemos encontrado una postura pública de las navieras tras el ataque al LILAC.",
+    "En los cruces entre Algeciras, Ceuta y Tánger Med, consultar las salidas antes de enviar camiones esta tarde y esta noche, y dejar margen en las entregas del domingo.",
+    "Si se ha citado Spider II en informes a terceros como operación con detenidos en Algeciras, rectificarlo."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-18",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "La Armada iraní afirma que dos petroleros ardieron tras chocar con minas",
+   "detalle": "Sin nombres ni confirmación independiente. Puede coincidir con el balance de la Guardia Revolucionaria, que habla de cuatro petroleros el 17 de diciembre; EE. UU. rechaza la versión de las minas.",
+   "fuente": "Morung Express (IANS, Ejército de Irán)",
+   "url": "https://www.morungexpress.com/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-18",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil hutí contra una subestación eléctrica en Al Madaya, Jazán",
+   "detalle": "Lo confirma la coalición saudí: incendio en un transformador y corte temporal, sin heridos. No consta que afectara al puerto.",
+   "fuente": "Gulf News (coalición saudí)",
+   "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+   "paso": "yeda",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Bab el-Mandeb y Mar Rojo sur",
+   "tipo": "Operativo",
+   "titulo": "JMIC mantiene la amenaza en «sustancial» tras el ataque al LILAC",
+   "detalle": "97 cruces entre el 13 y el 16 de diciembre (unos 24 al día, frente a 61 en 2023). Ve probables más ataques selectivos, pero no contra todo el tráfico.",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "paso": "bab",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Estrecho de Ormuz y Golfo",
+   "tipo": "Operativo",
+   "titulo": "JMIC mantiene Ormuz en «severa»: 14 incidentes en cuatro días y 171 buques esperando",
+   "detalle": "Son los avisos 241-26 a 254-26 de UKMTO para toda la región, ocho de ellos en el estrecho. Unos 32 tránsitos diarios, frente a 138 en 2025.",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "paso": "ormuz",
+   "fiab": "A1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "JMIC: actualización 123 (17 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf"
+  },
+  {
+   "t": "Gulf News: informe semanal de UKMTO, recuento de AFP y ataque en Jazán (19 de diciembre)",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+  },
+  {
+   "t": "Gulf News: resumen del 19 de diciembre, con el ataque a la subestación de Jazán",
+   "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+  },
+  {
+   "t": "Free Malaysia Today (AFP): al menos 200 ataques desde el inicio de la guerra (19 de diciembre)",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war"
+  },
+  {
+   "t": "gCaptain: aviso de Orbital sobre los trasbordos de crudo (18 de diciembre)",
+   "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+  },
+  {
+   "t": "Euronews: la Guardia Revolucionaria habla de cuatro petroleros y respuesta de EE. UU. (18 de diciembre)",
+   "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+  },
+  {
+   "t": "Morung Express (IANS): comunicado de la Armada iraní (19 de diciembre)",
+   "url": "https://www.morungexpress.com/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait"
+  },
+  {
+   "t": "Windward: seguimiento de los pasos marítimos (18 de diciembre)",
+   "url": "https://insights.windward.ai/"
+  },
+  {
+   "t": "UKMTO: aviso 250-26, actualización 001, sobre el LILAC",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26-update-001.pdf"
+  },
+  {
+   "t": "Safety4Sea: informe semanal de ReCAAP, 8-14 de diciembre",
+   "url": "https://safety4sea.com/recaap-isc-one-incident-of-armed-robbery-8-to-14-december/"
+  },
+  {
+   "t": "El Canal: balance de la Policía Nacional sobre la red de Valencia (15 de diciembre)",
+   "url": "https://www.diarioelcanal.com/la-red-que-actuaba-en-puerto-de-valencia-corrompio-la-contratacion-de-estibadores-para-facilitar-el-narcotrafico/"
+  },
+  {
+   "t": "Ceuta al Día: avisos amarillos de AEMET para el 19 de diciembre",
+   "url": "https://www.ceutaldia.com/al-dia/en-comunidad/que-viento-llevara-alerta-amarilla-atencion-ocio-barcos/20261218123226325780.html"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

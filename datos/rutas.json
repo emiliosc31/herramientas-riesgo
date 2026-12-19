@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-19",
  "pasos": [
   {
    "id": "malaca",
@@ -9,10 +9,10 @@
    ],
    "nivel": 2,
    "riesgo": "Robo armado a bordo",
-   "resumen": "Repunte de robos tras diez meses tranquilos: cinco buques abordados en marcha en el carril este del dispositivo de separación de tráfico desde noviembre (2, 4, 10 de noviembre y 3 y 7 de diciembre), con un tripulante herido. ReCAAP contabiliza 31 incidentes en Malaca y Singapur en 2026 y pide más patrullas a los Estados ribereños.",
-   "fecha": "2026-12-07",
-   "fuente": "ReCAAP ISC (informe semanal 1-7 de diciembre)",
-   "url": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(01-07%20Dec%202026).pdf",
+   "resumen": "Repunte de robos tras diez meses tranquilos: cinco buques abordados en marcha en el carril este del dispositivo de separación de tráfico desde noviembre (2, 4, 10 de noviembre y 3 y 7 de diciembre), con un tripulante herido. Entre el 8 y el 14 de diciembre ReCAAP no recibió avisos de nuevos robos en el estrecho. Contabilizaba 31 incidentes en Malaca y Singapur en 2026 hasta el 7 de diciembre y pide más patrullas a los Estados ribereños.",
+   "fecha": "2026-12-14",
+   "fuente": "ReCAAP ISC (informe semanal 8-14 de diciembre) vía Safety4Sea",
+   "url": "https://safety4sea.com/recaap-isc-one-incident-of-armed-robbery-8-to-14-december/",
    "lat": 1.2,
    "lon": 103.8,
    "fiab": "A1"
@@ -25,10 +25,10 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Los ataques siguen en todo el Golfo. El 17 de diciembre el petrolero DIAMOND SHINE fue alcanzado en el estrecho, con un incendio en la zona de alojamiento y sin heridos. El 16 fue el día con más ataques desde el inicio de la guerra, con al menos ocho petroleros alcanzados según fuentes de seguridad marítima citadas por Reuters: entre ellos el MULBERRY, frente a Arabia Saudí, con tres desaparecidos; dos frente a Basora; tres frente a Fujairah, con un herido, y el NAVIG8 PRESTIGE JKB, al salir de Ormuz. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. En su última actualización consultada (13 de diciembre), JMIC mantenía Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025. Irán anuncia una «nueva fase» de control del paso y afirma que varios petroleros han chocado con minas; EE. UU. lo niega.",
-   "fecha": "2026-12-18",
-   "fuente": "UKMTO (aviso 254-26)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf",
+   "resumen": "Los ataques siguen en todo el Golfo. El 17 de diciembre el petrolero DIAMOND SHINE fue alcanzado en el estrecho, con un incendio en la zona de alojamiento y sin heridos. El 16 fue el día con más ataques desde el inicio de la guerra, con al menos ocho petroleros alcanzados según fuentes de seguridad marítima citadas por Reuters: entre ellos el MULBERRY, frente a Arabia Saudí, con tres desaparecidos; dos frente a Basora; tres frente a Fujairah, con un herido, y el NAVIG8 PRESTIGE JKB, al salir de Ormuz. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. JMIC mantenía el 17 de diciembre Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025 y unos 171 buques esperando al este del estrecho. Irán anuncia una «nueva fase» de control del paso, amenaza con vigilar más los trasbordos de crudo y afirma que varios petroleros han chocado con minas; EE. UU. lo niega.",
+   "fecha": "2026-12-19",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
    "lat": 26.5,
    "lon": 56.4,
    "fiab": "A1"
@@ -59,10 +59,10 @@
    ],
    "nivel": 4,
    "riesgo": "Conflicto hutíes–Arabia Saudí",
-   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Antes de este ataque, JMIC no registraba ninguno confirmado contra mercantes en el Mar Rojo desde el 24 de agosto; su última valoración consultada, del 13 de diciembre, era «sustancial». El tráfico rondaba los 24 cruces diarios entre el 10 y el 12 de diciembre, frente a 61 antes de la crisis.",
-   "fecha": "2026-12-18",
-   "fuente": "UKMTO (aviso 250-26, actualización 001)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26-update-001.pdf",
+   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Es el primer ataque confirmado contra un mercante en la zona desde el 24 de agosto. JMIC mantuvo el 17 de diciembre la amenaza en «sustancial»: ve muy posibles nuevos ataques selectivos, pero poco probable que se dirijan contra todo el tráfico. Cruzan unos 24 buques al día (13-16 de diciembre), frente a 61 en 2023.",
+   "fecha": "2026-12-19",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
    "lat": 12.6,
    "lon": 43.3,
    "fiab": "A1"
@@ -75,13 +75,13 @@
    ],
    "nivel": 3,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "El puerto sigue operando, pero los buques retrasan la llegada: el radar por satélite contó 19 fondeados el 15 de diciembre, un 40 % menos de lo normal y el mínimo desde mayo. Los hutíes lo consideran «objetivo legítimo», pidieron evacuarlo el 11 y el 14 de diciembre y han reivindicado ataques los días 9, 12 y 15, sin confirmación independiente ni buques alcanzados. El 16 un proyectil hutí golpeó una central eléctrica de Jazán, según la coalición saudí. Jazán y Yeda ya fueron atacados a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre.",
-   "fecha": "2026-12-17",
-   "fuente": "Windward",
-   "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
+   "resumen": "El puerto sigue operando, pero los buques retrasan la llegada: el radar por satélite contó 19 fondeados el 15 de diciembre, un 40 % menos de lo normal y el mínimo desde mayo. Los hutíes lo consideran «objetivo legítimo», pidieron evacuarlo el 11 y el 14 de diciembre y han reivindicado ataques los días 9, 12 y 15, sin confirmación independiente ni buques alcanzados. JMIC indicaba el 17 que ningún ataque al puerto está confirmado. Los días 16 y 18 proyectiles hutíes golpearon instalaciones eléctricas de Jazán, según la coalición saudí. Jazán y Yeda ya fueron atacados a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre.",
+   "fecha": "2026-12-19",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
    "lat": 21.5,
    "lon": 39.15,
-   "fiab": "B2"
+   "fiab": "A1"
   },
   {
    "id": "suez",
@@ -92,7 +92,7 @@
    ],
    "nivel": 2,
    "riesgo": "Exposición indirecta (Mar Rojo)",
-   "resumen": "Vuelta progresiva de las navieras: en las dos semanas hasta el 6 de diciembre los portacontenedores usaron Suez tanto como el Cabo (50 %, frente al 29 % en septiembre), aunque Windward considera frágil la tendencia. Entre el 1 y el 15 de diciembre cruzaron 726 buques, un 37 % más que un año antes, según la Autoridad del Canal, y Maersk prevé devolver todos sus servicios en el primer trimestre de 2027 si se mantiene la seguridad. Son datos anteriores al ataque al LILAC del 16 de diciembre. JMIC mantenía el 13 de diciembre el norte del Mar Rojo y Suez en amenaza «moderada».",
+   "resumen": "Vuelta progresiva de las navieras: en las dos semanas hasta el 6 de diciembre los portacontenedores usaron Suez tanto como el Cabo (50 %, frente al 29 % en septiembre), aunque Windward considera frágil la tendencia. Entre el 1 y el 15 de diciembre cruzaron 726 buques, un 37 % más que un año antes, según la Autoridad del Canal, y Maersk prevé devolver todos sus servicios en el primer trimestre de 2027 si se mantiene la seguridad. Son datos anteriores al ataque al LILAC del 16 de diciembre. JMIC indicaba el 17 de diciembre que el canal funciona con normalidad en los dos sentidos y mantenía la zona en amenaza «moderada».",
    "fecha": "2026-12-17",
    "fuente": "Windward",
    "url": "https://windward.ai/blog/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/",
@@ -240,6 +240,50 @@
   }
  ],
  "incidentes": [
+  {
+   "fecha": "2026-12-18",
+   "zona": "Ormuz (este del estrecho)",
+   "tipo": "Geopolítico",
+   "titulo": "La Armada iraní afirma que dos petroleros ardieron tras chocar con minas",
+   "detalle": "Sin nombres ni confirmación independiente. Puede coincidir con el balance de la Guardia Revolucionaria, que habla de cuatro petroleros el 17 de diciembre; EE. UU. rechaza la versión de las minas.",
+   "fuente": "Morung Express (IANS, Ejército de Irán)",
+   "url": "https://www.morungexpress.com/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-18",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil hutí contra una subestación eléctrica en Al Madaya, Jazán",
+   "detalle": "Lo confirma la coalición saudí: incendio en un transformador y corte temporal, sin heridos. No consta que afectara al puerto.",
+   "fuente": "Gulf News (coalición saudí)",
+   "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+   "paso": "yeda",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Bab el-Mandeb y Mar Rojo sur",
+   "tipo": "Operativo",
+   "titulo": "JMIC mantiene la amenaza en «sustancial» tras el ataque al LILAC",
+   "detalle": "97 cruces entre el 13 y el 16 de diciembre (unos 24 al día, frente a 61 en 2023). Ve probables más ataques selectivos, pero no contra todo el tráfico.",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "paso": "bab",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-17",
+   "zona": "Estrecho de Ormuz y Golfo",
+   "tipo": "Operativo",
+   "titulo": "JMIC mantiene Ormuz en «severa»: 14 incidentes en cuatro días y 171 buques esperando",
+   "detalle": "Son los avisos 241-26 a 254-26 de UKMTO para toda la región, ocho de ellos en el estrecho. Unos 32 tránsitos diarios, frente a 138 en 2025.",
+   "fuente": "JMIC (actualización 123, vía UKMTO)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "paso": "ormuz",
+   "fiab": "A1"
+  },
   {
    "fecha": "2026-12-17",
    "zona": "Estrecho de Ormuz",
@@ -670,15 +714,15 @@
    "fiab": "B2"
   },
   {
-   "fecha": "2026-12-10",
-   "zona": "Valencia, Oviedo y Algeciras",
+   "fecha": "2026-12-09",
+   "zona": "Valencia, Tenerife y Sevilla",
    "tipo": "Crimen organizado",
-   "titulo": "Operación Spider II: 33 detenidos por colocar estibadores al servicio del narcotráfico",
-   "detalle": "La Policía Nacional detiene a la cúpula del centro de empleo portuario de Valencia por controlar contrataciones para facilitar la entrada de cocaína; hubo detenciones también en Algeciras.",
-   "fuente": "Moncloa.com",
-   "url": "https://www.moncloa.com/2026/12/12/policia-nacional-operacion-spider-valencia-33-detenidos-3485504",
+   "titulo": "Operación Spider II: 37 detenidos por colocar estibadores al servicio del narcotráfico",
+   "detalle": "Policía Nacional: 34 detenidos en Valencia, dos en Tenerife y uno en Sevilla por controlar contrataciones para facilitar la entrada de cocaína. El último balance no recoge las detenciones en Algeciras que citaban las primeras noticias.",
+   "fuente": "El Canal (Policía Nacional)",
+   "url": "https://www.diarioelcanal.com/la-red-que-actuaba-en-puerto-de-valencia-corrompio-la-contratacion-de-estibadores-para-facilitar-el-narcotrafico/",
    "paso": "algeciras",
-   "fiab": "C2"
+   "fiab": "C1"
   },
   {
    "fecha": "2026-12-09",
@@ -1632,29 +1676,29 @@
  ],
  "novedades": [
   {
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "paso": "bab",
-   "texto": "UKMTO corrige el aviso del LILAC: el petrolero atacado el 16 de diciembre frente a Yibuti no se ha hundido; sigue en llamas, con al menos cuatro desaparecidos. El paso sigue en crítico."
+   "texto": "JMIC mantiene la amenaza en «sustancial» tras el ataque al LILAC y no prevé ataques contra todo el tráfico. El paso sigue en crítico, a la espera de más días sin ataques."
   },
   {
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "paso": "ormuz",
-   "texto": "El petrolero DIAMOND SHINE fue alcanzado el 17 de diciembre en el estrecho, sin heridos, un día después del récord de al menos ocho petroleros atacados. Ormuz sigue en crítico."
+   "texto": "No hemos encontrado nuevos ataques confirmados desde el 17 de diciembre. Irán amenaza con vigilar los trasbordos de crudo y una consultora ve muy probable otro ataque en esa zona en siete días. Ormuz sigue en crítico."
   },
   {
-   "fecha": "2026-12-18",
-   "paso": "origen_sudam",
-   "texto": "Seis detenidos en Ecuador de una red que contaminaba contenedores con cocaína en el puerto de Machala, vinculada a 6,6 t intervenidas en Panamá y Suecia. El paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-18",
-   "paso": "suez",
-   "texto": "Los portacontenedores ya usan Suez tanto como el Cabo, según datos anteriores al ataque al LILAC. El paso sigue en moderado."
-  },
-  {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-19",
    "paso": "yeda",
-   "texto": "Frente a Yeda esperan un 40 % menos de buques de lo normal tras las amenazas hutíes, aunque el puerto sigue operando. El paso sigue en alto."
+   "texto": "Un proyectil hutí golpeó una subestación eléctrica de Jazán el 18 de diciembre, sin heridos. No consta ningún ataque confirmado al puerto de Yeda. El paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-19",
+   "paso": "algeciras",
+   "texto": "Corrección sobre la operación Spider II: son 37 detenidos, en Valencia, Tenerife y Sevilla. El último balance no recoge detenciones en Algeciras. El paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-19",
+   "paso": "malaca",
+   "texto": "Semana sin nuevos robos comunicados a ReCAAP en el Estrecho de Singapur (8-14 de diciembre). El paso sigue en vigilancia."
   }
  ],
  "enlaces": {
