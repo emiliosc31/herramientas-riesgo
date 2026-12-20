@@ -1,0 +1,292 @@
+{
+ "id": "diario-2026-12-20",
+ "tipo": "diario",
+ "fecha": "2026-12-20",
+ "desde": "2026-12-19",
+ "hasta": "2026-12-20",
+ "titulo": "Informe diario · 20 de diciembre de 2026",
+ "sintesis": "Los hutíes vuelven a amenazar a todos los puertos saudíes del Mar Rojo y piden a las navieras que retiren sus buques, después de que la coalición saudí actuara contra tres buques y atacara instalaciones en el puerto de Ras Isa. Irán afirma que otros cuatro petroleros ardieron el 19 de diciembre en Ormuz, sin confirmación independiente, y suspendió allí la navegación hasta la mañana del 20 por temporal. No hemos encontrado nuevos ataques confirmados contra mercantes en las rutas hacia Algeciras y no hay cambios de nivel.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Puertos saudíes del Mar Rojo: los hutíes declararon el 19 de diciembre objetivo el puerto de Yeda y todos los demás puertos saudíes de esa costa, y pidieron evacuarlos. Ya habían amenazado a toda la costa a finales de noviembre, antes de los ataques a Jazán y Yeda; las del 11 y el 14 de diciembre se centraban en Yeda. No consta ningún ataque posterior a un puerto.",
+    "Ras Isa (Yemen): es el motivo que alegan los hutíes. La coalición saudí dice que atacó depósitos de suministros en ese puerto y que actuó contra tres buques que habrían eludido la inspección de la ONU. No ha dado nombres ni ha explicado qué hizo con ellos.",
+    "Jazán: los hutíes reivindican ataques a tres centrales eléctricas el 19 de diciembre. Arabia Saudí solo ha confirmado el del día 18.",
+    "Estrecho de Ormuz: la Guardia Revolucionaria afirma que cuatro petroleros ardieron el 19 de diciembre, dos por minas y dos durante trasbordos. No los identifica y Reuters no pudo verificarlo. El último ataque confirmado que consta es el del DIAMOND SHINE, el día 17.",
+    "Minas: AFP revisó los informes de unos 200 ataques en Ormuz y en ninguno consta un choque con una mina. BIMCO y la consultora Orbital atribuyen los daños a drones y misiles.",
+    "Temporal en Ormuz: las autoridades de Hormozgán suspendieron la navegación desde la tarde del sábado hasta la mañana del domingo. Al cierre no hemos podido confirmar la reanudación.",
+    "Tráfico: UKMTO contó 174 tránsitos por Ormuz en siete días, alrededor de un 80 % menos que antes de la guerra. En Bab el-Mandeb, el tráfico está un 23 % por debajo del nivel anterior al bloqueo hutí de julio.",
+    "Golfo de Adén: no hemos encontrado nuevos ataques. UKMTO suma 51 incidentes de piratería en el año y recuerda que el petrolero ASANA sigue secuestrado desde el 17 de julio; este caso no figuraba en el panel y se ha añadido.",
+    "Petrolero LILAC: sin novedades. Los últimos datos lo sitúan a flote y en llamas, con cuatro desaparecidos según UKMTO y siete según Yibuti. Nadie ha reivindicado el ataque.",
+    "Cruce del Estrecho: la borrasca Diane canceló el sábado las salidas Tarifa–Tánger desde las 11:00. Algeciras mantenía programadas las de Tánger Med, con incidencias, y las de Ceuta. El aviso costero que hemos podido consultar terminaba a medianoche.",
+    "No hemos encontrado novedades en las fuentes abiertas consultadas sobre Malaca y Singapur, el Golfo de Guinea, los puertos de África occidental, Suez, Panamá, el Cabo, el hachís en camiones en Tánger Med, nuevas incautaciones en el puerto de Algeciras ni los puertos de Ecuador, Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Ruta desde puertos saudíes del Mar Rojo: es la más afectada hoy, porque la amenaza incluye también los puertos alternativos a Yeda en esa costa. El paso sigue en alto; subiría a crítico con un ataque confirmado a un puerto comercial o a un buque en sus accesos.",
+    "Rutas por Bab el-Mandeb: la operación de Ras Isa puede provocar represalias hutíes, sobre todo contra buques con vínculos saudíes. El paso sigue en crítico.",
+    "Rutas desde dentro del Golfo (Jebel Ali): aunque la versión iraní no esté confirmada, no hay señales de mejora. A la amenaza se suma un posible retraso por el temporal. El paso sigue en crítico.",
+    "Ruta Asia–Suez: el primer buque del servicio AE3 de Maersk y Hapag-Lloyd que vuelve a Suez, el ALETTE MAERSK, tenía prevista para hoy su escala en Shanghái. No hemos podido confirmar si el plan se mantiene tras el ataque al LILAC.",
+    "Tánger Med–Algeciras: el temporal del sábado desvió viajeros de Tarifa a Algeciras en plena operación de Navidad, lo que puede alargar las esperas."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Si hay carga prevista por Yeda u otro puerto saudí del Mar Rojo, preguntar hoy a la naviera si mantiene la escala y acordar un puerto alternativo fuera de esa costa.",
+    "Confirmar con el corredor de seguros que la cobertura de guerra incluye la estancia en los puertos saudíes del Mar Rojo, y no solo el tránsito.",
+    "En Bab el-Mandeb, revisar también las escalas recientes en puertos yemeníes: la coalición saudí avisa de que actuará contra los buques que eludan la inspección de la ONU.",
+    "En los embarques desde Jebel Ali, pedir una nueva fecha estimada de salida y no dar por hecha la reanudación del tráfico en Ormuz.",
+    "En los cruces entre Algeciras, Ceuta y Tánger Med, consultar las salidas antes de enviar los camiones y dejar margen en las entregas previas a Nochebuena."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-19",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros cuatro petroleros ardieron en Ormuz",
+   "detalle": "Según Irán, dos por minas y dos durante trasbordos. Sin buques identificados y Reuters no pudo verificarlo; AFP no halló ningún choque con minas en los informes de unos 200 ataques.",
+   "fuente": "The Express Tribune (Reuters, IRNA)",
+   "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "Irán suspende la navegación en Ormuz hasta la mañana del domingo por temporal",
+   "detalle": "Medida de la provincia de Hormozgán, con avisos rojos en Bandar Abás, Qeshm y Larak. No consta todavía la reanudación.",
+   "fuente": "Yeni Safak (Anadolu, Mehr)",
+   "url": "https://en.yenisafak.com/world/iran-closes-strait-of-hormuz-temporarily-over-storms-3726919",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Puertos saudíes del Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes amenazan a todos los puertos saudíes del Mar Rojo y piden evacuarlos",
+   "detalle": "Responden a la operación de la coalición en Ras Isa y piden a las navieras que retiren sus buques. No consta ningún ataque posterior a un puerto.",
+   "fuente": "Yahoo News (Reuters)",
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html",
+   "paso": "yeda",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican ataques a tres centrales eléctricas de Jazán",
+   "detalle": "Incluyen un segundo ataque a la de Al Madaya. Arabia Saudí solo ha confirmado el del viernes 18. No consta que afectara al puerto.",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Ras Isa (Yemen)",
+   "tipo": "Geopolítico",
+   "titulo": "La coalición saudí actúa contra tres buques y ataca instalaciones en el puerto hutí de Ras Isa",
+   "detalle": "Los acusa de llevar suministros de contrabando sin pasar la inspección de la ONU. No da nombres ni aclara qué hizo con ellos, y avisa de que actuará contra otros.",
+   "fuente": "Asharq Al-Awsat (coalición saudí)",
+   "url": "https://english.aawsat.com/gulf/5354751-coalition-targets-vital-houthi-assets-ras-isa-port",
+   "paso": "bab",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Estrecho de Gibraltar (Tarifa)",
+   "tipo": "Operativo",
+   "titulo": "Borrasca Diane: canceladas desde las 11:00 las salidas Tarifa–Tánger",
+   "detalle": "Algeciras mantenía sus salidas a Tánger Med, con incidencias, y a Ceuta. Aviso amarillo costero hasta la medianoche del sábado.",
+   "fuente": "Diario Área (APBA, AEMET)",
+   "url": "https://www.diarioarea.com/tarifa/borrasca-diane-cancelacion-ferris-tanger-temporal-poniente/",
+   "paso": "estrecho",
+   "fiab": "C1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Yahoo News (Reuters): amenaza hutí a los puertos saudíes (19 de diciembre)",
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
+  },
+  {
+   "t": "The Defense Post: alcance de la amenaza, Ras Isa y Jazán (19 de diciembre)",
+   "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+  },
+  {
+   "t": "Asharq Al-Awsat: comunicado de la coalición sobre Ras Isa (20 de diciembre)",
+   "url": "https://english.aawsat.com/gulf/5354751-coalition-targets-vital-houthi-assets-ras-isa-port"
+  },
+  {
+   "t": "Al Jazeera: centrales eléctricas de Jazán y evacuación de puertos (19 de diciembre)",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+  },
+  {
+   "t": "The Express Tribune (Reuters, IRNA): cuatro petroleros en Ormuz según Irán (19 de diciembre)",
+   "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+  },
+  {
+   "t": "BSC News: detalle de los dos comunicados de la Guardia Revolucionaria (19 de diciembre)",
+   "url": "https://bsc.news/news/iran-four-hormuz-tankers-mines-fire"
+  },
+  {
+   "t": "The New Arab (AFP): análisis de los ataques atribuidos a minas (19 de diciembre)",
+   "url": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+  },
+  {
+   "t": "Yeni Safak: suspensión de la navegación en Ormuz por temporal (19 de diciembre)",
+   "url": "https://en.yenisafak.com/world/iran-closes-strait-of-hormuz-temporarily-over-storms-3726919"
+  },
+  {
+   "t": "UKMTO: informe semanal, con datos hasta el 16 de diciembre",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e"
+  },
+  {
+   "t": "Gulf News: seguimiento del 19 de diciembre",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+  },
+  {
+   "t": "HeyDay: situación del LILAC (19 de diciembre)",
+   "url": "https://heyday.news/articles/lilac-tanker-afloat-burning-djibouti-missing-crew-1323125f"
+  },
+  {
+   "t": "Diario Área: cancelaciones en Tarifa por la borrasca Diane (19 de diciembre)",
+   "url": "https://www.diarioarea.com/tarifa/borrasca-diane-cancelacion-ferris-tanger-temporal-poniente/"
+  },
+  {
+   "t": "El Mira: aviso costero de AEMET en el Estrecho (18 de diciembre)",
+   "url": "https://www.elmira.es/articulo/cadiz/provincia-cadiz-encara-fin-semana-mas-lluvioso-antes-nochebuena-aviso-amarillo/20261218134212636157.html"
+  },
+  {
+   "t": "El Estrecho Digital: calendario de vuelta a Suez de Maersk y Hapag-Lloyd (9 de diciembre)",
+   "url": "https://www.elestrechodigital.com/en/2026/12/09/maersk-warns-of-new-disruptions-in-european-logistics-chains-as-it-completes-its-return-to-the-suez-canal"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

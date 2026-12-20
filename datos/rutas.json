@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "pasos": [
   {
    "id": "malaca",
@@ -25,8 +25,8 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "Los ataques siguen en todo el Golfo. El 17 de diciembre el petrolero DIAMOND SHINE fue alcanzado en el estrecho, con un incendio en la zona de alojamiento y sin heridos. El 16 fue el día con más ataques desde el inicio de la guerra, con al menos ocho petroleros alcanzados según fuentes de seguridad marítima citadas por Reuters: entre ellos el MULBERRY, frente a Arabia Saudí, con tres desaparecidos; dos frente a Basora; tres frente a Fujairah, con un herido, y el NAVIG8 PRESTIGE JKB, al salir de Ormuz. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. JMIC mantenía el 17 de diciembre Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025 y unos 171 buques esperando al este del estrecho. Irán anuncia una «nueva fase» de control del paso, amenaza con vigilar más los trasbordos de crudo y afirma que varios petroleros han chocado con minas; EE. UU. lo niega.",
-   "fecha": "2026-12-19",
+   "resumen": "El 19 de diciembre la Guardia Revolucionaria afirmó que otros cuatro petroleros habían ardido, sin confirmación independiente, e Irán suspendió la navegación hasta la mañana del 20 por temporal. El último ataque confirmado que consta es el del 17 de diciembre contra el petrolero DIAMOND SHINE, en el estrecho, con un incendio en la zona de alojamiento y sin heridos. El 16 fue el día con más ataques desde el inicio de la guerra, con al menos ocho petroleros alcanzados según fuentes de seguridad marítima citadas por Reuters: entre ellos el MULBERRY, frente a Arabia Saudí, con tres desaparecidos; dos frente a Basora; tres frente a Fujairah, con un herido, y el NAVIG8 PRESTIGE JKB, al salir de Ormuz. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. JMIC mantenía el 17 de diciembre Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025 y unos 171 buques esperando al este del estrecho. Irán atribuye los incendios a minas; EE. UU. lo niega y AFP no halló ningún choque con minas en los informes de unos 200 ataques.",
+   "fecha": "2026-12-20",
    "fuente": "JMIC (actualización 123, vía UKMTO)",
    "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
    "lat": 26.5,
@@ -42,10 +42,10 @@
    ],
    "nivel": 3,
    "riesgo": "Piratería somalí",
-   "resumen": "Piratería al alza con la calma entre monzones, que según MSCIO favorece los ataques hasta marzo. El 15 de diciembre cuatro presuntos piratas abordaron el granelero FORTUNELIT en el corredor recomendado, a 98 mn al sur de Nishtun; la tripulación se refugió en la ciudadela y recuperó el control, sin heridos. Es el tercer intento fallido en una semana, tras los repelidos por la seguridad armada del petrolero FOS MERCURY (día 11) y del granelero MANTA MERVE (día 8); el 28 de noviembre ya fue abordado el portacontenedores MARSA VIRGO. UKMTO contabiliza 49 incidentes en la región entre enero y el 9 de diciembre, 13 de ellos abordajes o secuestros. Además, los hutíes han atacado con drones la base de guardacostas del puerto de Adén el 12 (cuatro muertos) y el 15 de diciembre. El 16 de diciembre un proyectil incendió el petrolero LILAC en el extremo occidental del golfo, junto a Bab el-Mandeb (véase ese paso).",
-   "fecha": "2026-12-17",
-   "fuente": "Marine Insight (UKMTO, Clearwater Dynamics)",
-   "url": "https://www.marineinsight.com/fortunelit-bulk-carrier-boarded-gulf-of-aden/",
+   "resumen": "Piratería al alza con la calma entre monzones, que según MSCIO favorece los ataques hasta marzo. El 15 de diciembre cuatro presuntos piratas abordaron el granelero FORTUNELIT en el corredor recomendado, a 98 mn al sur de Nishtun; la tripulación se refugió en la ciudadela y recuperó el control, sin heridos. Es el tercer intento fallido en una semana, tras los repelidos por la seguridad armada del petrolero FOS MERCURY (día 11) y del granelero MANTA MERVE (día 8); el 28 de noviembre ya fue abordado el portacontenedores MARSA VIRGO. UKMTO contabiliza 51 incidentes en la región en lo que va de año, 14 de ellos abordajes o secuestros, y el petrolero ASANA sigue en manos de los piratas desde el 17 de julio. Además, los hutíes han atacado con drones la base de guardacostas del puerto de Adén el 12 (cuatro muertos) y el 15 de diciembre. El 16 de diciembre un proyectil incendió el petrolero LILAC en el extremo occidental del golfo, junto a Bab el-Mandeb (véase ese paso).",
+   "fecha": "2026-12-18",
+   "fuente": "UKMTO (informe semanal, 18 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
    "lat": 13.0,
    "lon": 48.5,
    "fiab": "A1"
@@ -59,8 +59,8 @@
    ],
    "nivel": 4,
    "riesgo": "Conflicto hutíes–Arabia Saudí",
-   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Es el primer ataque confirmado contra un mercante en la zona desde el 24 de agosto. JMIC mantuvo el 17 de diciembre la amenaza en «sustancial»: ve muy posibles nuevos ataques selectivos, pero poco probable que se dirijan contra todo el tráfico. Cruzan unos 24 buques al día (13-16 de diciembre), frente a 61 en 2023.",
-   "fecha": "2026-12-19",
+   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Es el primer ataque confirmado contra un mercante en la zona desde el 24 de agosto. JMIC mantuvo el 17 de diciembre la amenaza en «sustancial»: ve muy posibles nuevos ataques selectivos, pero poco probable que se dirijan contra todo el tráfico. El 19 de diciembre la coalición saudí actuó contra tres buques que acusa de abastecer al puerto hutí de Ras Isa y avisó de que hará lo mismo con otros que eludan la inspección de la ONU. Cruzan unos 24 buques al día (13-16 de diciembre), frente a 61 en 2023.",
+   "fecha": "2026-12-20",
    "fuente": "JMIC (actualización 123, vía UKMTO)",
    "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
    "lat": 12.6,
@@ -75,13 +75,13 @@
    ],
    "nivel": 3,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "El puerto sigue operando, pero los buques retrasan la llegada: el radar por satélite contó 19 fondeados el 15 de diciembre, un 40 % menos de lo normal y el mínimo desde mayo. Los hutíes lo consideran «objetivo legítimo», pidieron evacuarlo el 11 y el 14 de diciembre y han reivindicado ataques los días 9, 12 y 15, sin confirmación independiente ni buques alcanzados. JMIC indicaba el 17 que ningún ataque al puerto está confirmado. Los días 16 y 18 proyectiles hutíes golpearon instalaciones eléctricas de Jazán, según la coalición saudí. Jazán y Yeda ya fueron atacados a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre.",
-   "fecha": "2026-12-19",
-   "fuente": "JMIC (actualización 123, vía UKMTO)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "resumen": "El 19 de diciembre los hutíes volvieron a amenazar a todos los puertos saudíes del Mar Rojo, pidieron evacuarlos y reclamaron a las navieras que retiren sus buques, en respuesta a la operación de la coalición en Ras Isa. No consta ningún ataque posterior a un puerto. El de Yeda seguía operando en los últimos datos disponibles, pero los buques retrasan la llegada: el radar por satélite contó 19 fondeados el 15 de diciembre, un 40 % menos de lo normal y el mínimo desde mayo. Los hutíes ya habían pedido evacuarlo el 11 y el 14 de diciembre y han reivindicado ataques los días 9, 12 y 15, sin confirmación independiente ni buques alcanzados. JMIC indicaba el 17 que ningún ataque al puerto está confirmado. Los días 16 y 18 proyectiles hutíes golpearon instalaciones eléctricas de Jazán, según la coalición saudí. Jazán y Yeda ya fueron atacados a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre.",
+   "fecha": "2026-12-20",
+   "fuente": "Yahoo News (Reuters)",
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html",
    "lat": 21.5,
    "lon": 39.15,
-   "fiab": "A1"
+   "fiab": "C1"
   },
   {
    "id": "suez",
@@ -240,6 +240,72 @@
   }
  ],
  "incidentes": [
+  {
+   "fecha": "2026-12-19",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros cuatro petroleros ardieron en Ormuz",
+   "detalle": "Según Irán, dos por minas y dos durante trasbordos. Sin buques identificados y Reuters no pudo verificarlo; AFP no halló ningún choque con minas en los informes de unos 200 ataques.",
+   "fuente": "The Express Tribune (Reuters, IRNA)",
+   "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "Irán suspende la navegación en Ormuz hasta la mañana del domingo por temporal",
+   "detalle": "Medida de la provincia de Hormozgán, con avisos rojos en Bandar Abás, Qeshm y Larak. No consta todavía la reanudación.",
+   "fuente": "Yeni Safak (Anadolu, Mehr)",
+   "url": "https://en.yenisafak.com/world/iran-closes-strait-of-hormuz-temporarily-over-storms-3726919",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Puertos saudíes del Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes amenazan a todos los puertos saudíes del Mar Rojo y piden evacuarlos",
+   "detalle": "Responden a la operación de la coalición en Ras Isa y piden a las navieras que retiren sus buques. No consta ningún ataque posterior a un puerto.",
+   "fuente": "Yahoo News (Reuters)",
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html",
+   "paso": "yeda",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican ataques a tres centrales eléctricas de Jazán",
+   "detalle": "Incluyen un segundo ataque a la de Al Madaya. Arabia Saudí solo ha confirmado el del viernes 18. No consta que afectara al puerto.",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Ras Isa (Yemen)",
+   "tipo": "Geopolítico",
+   "titulo": "La coalición saudí actúa contra tres buques y ataca instalaciones en el puerto hutí de Ras Isa",
+   "detalle": "Los acusa de llevar suministros de contrabando sin pasar la inspección de la ONU. No da nombres ni aclara qué hizo con ellos, y avisa de que actuará contra otros.",
+   "fuente": "Asharq Al-Awsat (coalición saudí)",
+   "url": "https://english.aawsat.com/gulf/5354751-coalition-targets-vital-houthi-assets-ras-isa-port",
+   "paso": "bab",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-19",
+   "zona": "Estrecho de Gibraltar (Tarifa)",
+   "tipo": "Operativo",
+   "titulo": "Borrasca Diane: canceladas desde las 11:00 las salidas Tarifa–Tánger",
+   "detalle": "Algeciras mantenía sus salidas a Tánger Med, con incidencias, y a Ceuta. Aviso amarillo costero hasta la medianoche del sábado.",
+   "fuente": "Diario Área (APBA, AEMET)",
+   "url": "https://www.diarioarea.com/tarifa/borrasca-diane-cancelacion-ferris-tanger-temporal-poniente/",
+   "paso": "estrecho",
+   "fiab": "C1"
+  },
   {
    "fecha": "2026-12-18",
    "zona": "Ormuz (este del estrecho)",
@@ -1295,6 +1361,17 @@
    "url": "https://www.legaltoday.com/?p=169164",
    "paso": "algeciras",
    "fiab": "B1"
+  },
+  {
+   "fecha": "2026-07-17",
+   "zona": "Golfo de Adén",
+   "tipo": "Piratería",
+   "titulo": "Secuestro del petrolero ASANA, que sigue en manos de los piratas",
+   "detalle": "Retenido desde el 17 de julio: unos 152 días a 16 de diciembre. Es el único buque que UKMTO da por secuestrado en la región.",
+   "fuente": "UKMTO (informe semanal, 18 de diciembre)",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
+   "paso": "aden",
+   "fiab": "A1"
   }
  ],
  "rutas": {
@@ -1676,29 +1753,29 @@
  ],
  "novedades": [
   {
-   "fecha": "2026-12-19",
-   "paso": "bab",
-   "texto": "JMIC mantiene la amenaza en «sustancial» tras el ataque al LILAC y no prevé ataques contra todo el tráfico. El paso sigue en crítico, a la espera de más días sin ataques."
-  },
-  {
-   "fecha": "2026-12-19",
-   "paso": "ormuz",
-   "texto": "No hemos encontrado nuevos ataques confirmados desde el 17 de diciembre. Irán amenaza con vigilar los trasbordos de crudo y una consultora ve muy probable otro ataque en esa zona en siete días. Ormuz sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "paso": "yeda",
-   "texto": "Un proyectil hutí golpeó una subestación eléctrica de Jazán el 18 de diciembre, sin heridos. No consta ningún ataque confirmado al puerto de Yeda. El paso sigue en alto."
+   "texto": "Los hutíes vuelven a amenazar a todos los puertos saudíes del Mar Rojo, como en noviembre, y piden a las navieras que retiren sus buques. No consta ningún ataque confirmado a un puerto. El paso sigue en alto."
   },
   {
-   "fecha": "2026-12-19",
-   "paso": "algeciras",
-   "texto": "Corrección sobre la operación Spider II: son 37 detenidos, en Valencia, Tenerife y Sevilla. El último balance no recoge detenciones en Algeciras. El paso sigue en alto."
+   "fecha": "2026-12-20",
+   "paso": "ormuz",
+   "texto": "Irán afirma que otros cuatro petroleros ardieron el 19 de diciembre, sin confirmación independiente, y suspendió la navegación hasta la mañana del 20 por temporal. Ormuz sigue en crítico."
   },
   {
-   "fecha": "2026-12-19",
-   "paso": "malaca",
-   "texto": "Semana sin nuevos robos comunicados a ReCAAP en el Estrecho de Singapur (8-14 de diciembre). El paso sigue en vigilancia."
+   "fecha": "2026-12-20",
+   "paso": "bab",
+   "texto": "La coalición saudí actuó contra tres buques que acusa de abastecer al puerto hutí de Ras Isa y avisa de que habrá más intervenciones. El paso sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-20",
+   "paso": "aden",
+   "texto": "UKMTO eleva a 51 los incidentes de piratería del año. El petrolero ASANA sigue secuestrado desde el 17 de julio. El paso sigue en alto."
+  },
+  {
+   "fecha": "2026-12-20",
+   "paso": "estrecho",
+   "texto": "La borrasca Diane canceló el sábado las salidas Tarifa–Tánger desde las 11:00. Algeciras mantuvo su programa, con incidencias hacia Tánger Med. El paso sigue en vigilancia."
   }
  ],
  "enlaces": {

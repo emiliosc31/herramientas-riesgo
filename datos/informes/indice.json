@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-20",
+  "tipo": "diario",
+  "fecha": "2026-12-20",
+  "desde": "2026-12-19",
+  "hasta": "2026-12-20",
+  "titulo": "Informe diario · 20 de diciembre de 2026",
+  "sintesis": "Los hutíes vuelven a amenazar a todos los puertos saudíes del Mar Rojo y piden a las navieras que retiren sus buques, después de que la coalición saudí actuara contra tres buques y atacara instalaciones en el puerto de Ras Isa. Irán afirma que otros cuatro petroleros ardieron el 19 de diciembre en Ormuz, sin confirmación independiente, y suspendió allí la navegación hasta la mañana del 20 por temporal. No hemos encontrado nuevos ataques confirmados contra mercantes en las rutas hacia Algeciras y no hay cambios de nivel.",
+  "alerta": null
+ },
+ {
   "id": "diario-2026-12-19",
   "tipo": "diario",
   "fecha": "2026-12-19",
