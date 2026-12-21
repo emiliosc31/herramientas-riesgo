@@ -1,5 +1,25 @@
 [
  {
+  "id": "diario-2026-12-21",
+  "tipo": "diario",
+  "fecha": "2026-12-21",
+  "desde": "2026-12-20",
+  "hasta": "2026-12-21",
+  "titulo": "Informe diario · 21 de diciembre de 2026",
+  "sintesis": "Dos nuevos ataques confirmados en Ormuz: UKMTO informó el 20 de diciembre de un granelero y un petrolero alcanzados por proyectiles en el estrecho, ambos con incendios a bordo y sin heridos. En Yeda, la coalición saudí afirma que un dron hutí alcanzó una empresa de gas de la ciudad, un día después de la amenaza a todos los puertos saudíes del Mar Rojo, sin daños conocidos en el puerto. No hay cambios de nivel.",
+  "alerta": "Ataques en una ruta hacia Algeciras: UKMTO informó el 20 de diciembre de dos buques alcanzados por proyectiles en el Estrecho de Ormuz, un granelero con incendio en la popa y un petrolero alcanzado en la proa, sin heridos comunicados. Además, un dron hutí alcanzó una instalación de gas en la ciudad de Yeda, sin efectos conocidos en el puerto."
+ },
+ {
+  "id": "semanal-2026-12-20",
+  "tipo": "semanal",
+  "fecha": "2026-12-20",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-20",
+  "titulo": "Informe semanal · del 14 al 20 de diciembre de 2026",
+  "sintesis": "Bab el-Mandeb subió de alto a crítico el 17 de diciembre tras el ataque con un proyectil al petrolero LILAC frente a Yibuti, que sigue en llamas con al menos cuatro desaparecidos. Ormuz vivió su peor semana desde el inicio de la guerra, con al menos ocho petroleros alcanzados solo el 16 y nuevos ataques confirmados el 17 y el 20, y en el Golfo de Adén cuatro piratas abordaron un granelero el 15. Los hutíes amenazan ya a todos los puertos saudíes del Mar Rojo tras la operación saudí en Ras Isa.",
+  "alerta": "Bab el-Mandeb en crítico y ataques en rutas hacia Algeciras: el petrolero LILAC fue alcanzado el 16 de diciembre a 33 mn al noreste de Yibuti, con cuatro desaparecidos según UKMTO; en Ormuz hubo ataques confirmados contra buques los días 14, 16, 17 y 20, con tres desaparecidos en el MULBERRY; y el 15 cuatro presuntos piratas abordaron el granelero FORTUNELIT en el Golfo de Adén, sin heridos."
+ },
+ {
   "id": "diario-2026-12-20",
   "tipo": "diario",
   "fecha": "2026-12-20",

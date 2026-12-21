@@ -1,0 +1,224 @@
+{
+ "id": "diario-2026-12-21",
+ "tipo": "diario",
+ "fecha": "2026-12-21",
+ "desde": "2026-12-20",
+ "hasta": "2026-12-21",
+ "titulo": "Informe diario · 21 de diciembre de 2026",
+ "sintesis": "Dos nuevos ataques confirmados en Ormuz: UKMTO informó el 20 de diciembre de un granelero y un petrolero alcanzados por proyectiles en el estrecho, ambos con incendios a bordo y sin heridos. En Yeda, la coalición saudí afirma que un dron hutí alcanzó una empresa de gas de la ciudad, un día después de la amenaza a todos los puertos saudíes del Mar Rojo, sin daños conocidos en el puerto. No hay cambios de nivel.",
+ "alerta": "Ataques en una ruta hacia Algeciras: UKMTO informó el 20 de diciembre de dos buques alcanzados por proyectiles en el Estrecho de Ormuz, un granelero con incendio en la popa y un petrolero alcanzado en la proa, sin heridos comunicados. Además, un dron hutí alcanzó una instalación de gas en la ciudad de Yeda, sin efectos conocidos en el puerto.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Estrecho de Ormuz: UKMTO comunicó entre la noche del 20 y la madrugada del 21 dos ataques con proyectiles en el estrecho. Un granelero recibió el impacto en la aleta de estribor y sufrió un incendio; un petrolero fue alcanzado en la proa y apagó el fuego. No se han identificado los buques ni el autor, y no hay heridos ni contaminación comunicados.",
+    "JMIC mantuvo el 20 de diciembre Ormuz en amenaza «severa» y el Golfo Pérsico en «sustancial». Según UKMTO, son 12 los buques alcanzados en el estrecho desde el 1 de diciembre; nuestro recuento, que incluye la salida del estrecho y las aguas cercanas, es más alto.",
+    "Ninguna autoridad marítima vincula estos ataques con las afirmaciones iraníes de petroleros que chocaron con minas entre el 17 y el 19 de diciembre, que siguen sin confirmar.",
+    "Yeda: la coalición saudí dice que un dron hutí alcanzó el domingo la empresa Khazeen Gas, que almacena y envasa gas licuado. No ha dado datos de daños ni de víctimas, los hutíes no lo han reivindicado y no consta que afectara al puerto ni a buques. La coalición afirma además que derribó un misil de crucero lanzado hacia la región de Riad.",
+    "No hemos encontrado novedades en las fuentes abiertas consultadas sobre Bab el-Mandeb (más allá de lo ya publicado sobre Ras Isa y el LILAC), el Golfo de Adén, Malaca y Singapur, el Golfo de Guinea, los puertos de África occidental, Suez, Panamá, el Cabo, el hachís en camiones en Tánger Med, nuevas incautaciones en el puerto de Algeciras ni los puertos de Ecuador, Santos, Cartagena, Surinam, Shanghái o Jebel Ali. La operación Uroboros de Algeciras, que la prensa ha vuelto a citar el 19 y el 20 de diciembre, ya figuraba en el panel."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde dentro del Golfo (Jebel Ali): los ataques se mantienen en el propio estrecho y afectan tanto a petroleros como a graneleros. El paso sigue en crítico.",
+    "Ruta desde puertos saudíes del Mar Rojo: el ataque en Yeda es el primero sobre la ciudad tras la amenaza a todos los puertos de esa costa, aunque no afectó al puerto. El paso sigue en alto; subiría a crítico con un ataque confirmado a un puerto comercial o a un buque en sus accesos.",
+    "Resto de rutas: sin cambios desde el informe de ayer."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "En los embarques desde Jebel Ali, pedir a la naviera la fecha estimada de salida y su plan de tránsito por Ormuz, y confirmar con el corredor que la cobertura de guerra sigue vigente para el viaje.",
+    "Si hay carga prevista por Yeda u otro puerto saudí del Mar Rojo, mantener un puerto alternativo acordado y revisar las cláusulas de desvío y los recargos.",
+    "En los cruces entre Algeciras, Ceuta y Tánger Med, consultar las salidas antes de enviar los camiones y dejar margen en las entregas previas a Nochebuena."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-20",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Granelero alcanzado por un proyectil en el estrecho, con incendio a bordo",
+   "detalle": "UKMTO sitúa el impacto en la aleta de estribor, cerca de la popa; no identifica el buque ni al autor y no hay heridos comunicados.",
+   "fuente": "Khaama Press (UKMTO)",
+   "url": "https://www.khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz/",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado en la proa por un proyectil en el estrecho",
+   "detalle": "El incendio se extinguió; el capitán no comunica heridos ni contaminación. Segundo buque atacado ese día según UKMTO, sin autor identificado.",
+   "fuente": "Aaj English TV (UKMTO)",
+   "url": "https://english.aaj.tv/news/330485774/projectile-hits-oil-tanker-in-strait-of-hormuz-sparks-fire",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "JMIC mantiene Ormuz en «severa» y cuenta 12 buques alcanzados desde el 1 de diciembre",
+   "detalle": "Valoración del 20 de diciembre: el Golfo Pérsico sigue en «sustancial»; el recuento procede de UKMTO.",
+   "fuente": "Gulf News (JMIC)",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Un dron hutí alcanza la empresa de gas Khazeen en Yeda, según la coalición saudí",
+   "detalle": "Llega un día después de la amenaza a todos los puertos saudíes del Mar Rojo. Sin datos de daños ni víctimas, sin reivindicación y sin constancia de efectos en el puerto o en buques.",
+   "fuente": "Cyprus Mail (Reuters)",
+   "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+   "paso": "yeda",
+   "fiab": "C2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Khaama Press (UKMTO): granelero alcanzado en Ormuz (21 de diciembre)",
+   "url": "https://www.khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz/"
+  },
+  {
+   "t": "Aaj English TV (UKMTO): petrolero alcanzado en la proa en Ormuz (21 de diciembre)",
+   "url": "https://english.aaj.tv/news/330485774/projectile-hits-oil-tanker-in-strait-of-hormuz-sparks-fire"
+  },
+  {
+   "t": "Gulf News: valoración de JMIC del 20 de diciembre y ataques en Ormuz",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051"
+  },
+  {
+   "t": "Cyprus Mail (Reuters): dron hutí contra una empresa de gas en Yeda (20 de diciembre)",
+   "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+  },
+  {
+   "t": "Moncloa.com: balance de operaciones en puertos españoles, incluida Uroboros (19 de diciembre)",
+   "url": "https://www.moncloa.com/2026/12/19/narcopuertos-espana-detenidos-3489333"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
