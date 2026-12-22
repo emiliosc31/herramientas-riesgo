@@ -1,0 +1,230 @@
+{
+ "id": "diario-2026-12-22",
+ "tipo": "diario",
+ "fecha": "2026-12-22",
+ "desde": "2026-12-21",
+ "hasta": "2026-12-22",
+ "titulo": "Informe diario · 22 de diciembre de 2026",
+ "sintesis": "Un tercer buque atacado en menos de un día en la salida de Ormuz: UKMTO informó el 21 de diciembre de un petrolero alcanzado por un proyectil a 8 mn al norte de Sohar (Omán), con la tripulación a salvo. En el Mar Rojo, un proyectil hutí mató a un trabajador en un muelle del puerto industrial de Jazán, sin detener las operaciones, y los hutíes reivindican impactos en el puerto de Yeda que nadie ha confirmado. No hay cambios de nivel.",
+ "alerta": "Ataques en una ruta hacia Algeciras: un petrolero fue alcanzado por un proyectil a 8 mn al norte de Sohar (Golfo de Omán) el 21 de diciembre, sin heridos, y un proyectil hutí alcanzó el 20 un muelle del puerto industrial de Jazán (Arabia Saudí), con un trabajador muerto y dos heridos.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Golfo de Omán: UKMTO (aviso 258-26) recibió el 21 de diciembre, a las 09:55 UTC, el aviso de un petrolero alcanzado por un proyectil a 8 mn al norte de Sohar. La tripulación está a salvo; los daños y el posible vertido no se conocían. No se ha identificado el buque ni al autor.",
+    "Con este ataque son tres los buques alcanzados desde la noche del 20 (un granelero y un petrolero dentro del estrecho, ya recogidos en el informe de ayer). JMIC mantiene la amenaza en «severa» y señala que las minas que denuncia Irán siguen sin confirmar. Los tránsitos facilitados por EE. UU. rondaban los 33 diarios del 17 al 19 de diciembre.",
+    "Jazán: el Ministerio de Energía saudí informó de que el domingo 20 un proyectil alcanzó un muelle del puerto de la Ciudad de Industrias Primarias y Transformadoras de Jazán. Murió un trabajador filipino y hubo dos heridos; el fuego fue limitado y el puerto siguió operando. La coalición culpa a los hutíes y promete respuesta.",
+    "Yeda: los hutíes reivindican impactos con daños e incendios en el puerto de Yeda, además de la empresa de gas ya conocida y una estación de bombeo del oleoducto Este–Oeste. No hay confirmación independiente: la coalición no reconoce daños en el puerto ni en buques, y ninguna gran naviera ha suspendido sus escalas.",
+    "Estrecho de Gibraltar: la borrasca Diane obligó el lunes 21 a cancelar dos salidas de Tánger Med a Algeciras y retrasó otras tres hasta casi dos horas. Se esperaba mejoría desde la tarde.",
+    "No hemos encontrado novedades de las últimas 48 horas en las fuentes abiertas consultadas sobre Bab el-Mandeb, el Golfo de Adén, Malaca y Singapur (ReCAAP aún no ha publicado su informe del 15 al 21 de diciembre), el Golfo de Guinea, los puertos de África occidental, Suez, Panamá, el Cabo, el hachís en camiones en Tánger Med, incautaciones en el puerto de Algeciras ni los puertos de Ecuador, Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde dentro del Golfo (Jebel Ali): los ataques ya no se limitan al estrecho y alcanzan el Golfo de Omán a la altura de Sohar, en la zona de espera y salida de los buques. El paso sigue en crítico.",
+    "Ruta desde puertos saudíes del Mar Rojo: es el primer ataque con víctimas en un puerto saudí desde la amenaza del 19. Lo mantenemos en alto porque el muelle alcanzado es industrial y energético, el puerto siguió operando y no hay ataque confirmado al puerto de Yeda ni a buques; un ataque confirmado en Yeda o contra un buque en sus accesos lo llevaría a crítico.",
+    "Cruce Tánger Med–Algeciras: cancelaciones puntuales por temporal, sin cierre del puerto. El paso sigue en vigilancia.",
+    "Resto de rutas: sin cambios desde el informe de ayer."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "En los embarques desde Jebel Ali, pedir a la naviera su plan de tránsito y la zona de espera en el Golfo de Omán, y confirmar con el corredor de seguros la cobertura de guerra y el recargo vigente para el viaje.",
+    "Si hay carga prevista por Yeda, Jazán u otro puerto saudí del Mar Rojo, revisar con la naviera las escalas previstas y las cláusulas de desvío, y mantener un puerto alternativo acordado.",
+    "En los cruces del Estrecho, consultar el estado de las salidas antes de enviar los camiones y dejar margen en las entregas previas a Nochebuena."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 3,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-21",
+   "zona": "Golfo de Omán (Sohar)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 8 mn al norte de Sohar",
+   "detalle": "Aviso 258-26 de UKMTO, a las 09:55 UTC: la tripulación está a salvo y se desconocen los daños y el posible impacto ambiental; no se identifica el buque ni al autor.",
+   "fuente": "Sabq (UKMTO)",
+   "url": "https://sabq.org/en/article/unknown-projectile-strikes-tanker-off-omans-sohar-coast-crew-unharmed",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Estrecho de Gibraltar",
+   "tipo": "Operativo",
+   "titulo": "Borrasca Diane: canceladas dos salidas Tánger Med–Algeciras y retrasos de hasta casi dos horas",
+   "detalle": "El panel de salidas de Tánger Med daba por canceladas el lunes una salida de AML y otra de DFDS, con otras tres de DFDS retrasadas; se esperaba mejoría desde la tarde.",
+   "fuente": "Hespress (panel de salidas de Tánger Med)",
+   "url": "https://en.hespress.com/151550-morocco-spain-ferry-disruptions-continue-after-storm-diane-generates-21-meter-waves-off-galicia.html",
+   "paso": "estrecho",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil hutí contra un muelle del puerto industrial de Jazán: un trabajador muerto y dos heridos",
+   "detalle": "Según el Ministerio de Energía saudí, el incendio fue limitado y no afectó a las operaciones del puerto; la coalición atribuye el ataque a los hutíes y promete respuesta.",
+   "fuente": "The National (Ministerio de Energía saudí)",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
+   "paso": "yeda",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Puertos saudíes del Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican ataques a los puertos de Yeda y Jazán y al oleoducto Este–Oeste",
+   "detalle": "Dicen haber causado daños e incendios en el puerto de Yeda; no hay confirmación independiente y la coalición solo reconoce el impacto en la empresa de gas de la ciudad.",
+   "fuente": "Xinhua (Al Masirah)",
+   "url": "https://english.news.cn/20261221/44351a554ca2465a8d3f497409e3dc0a/c.html",
+   "paso": "yeda",
+   "fiab": "C3"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Sabq (UKMTO, aviso 258-26): petrolero alcanzado frente a Sohar (21 de diciembre)",
+   "url": "https://sabq.org/en/article/unknown-projectile-strikes-tanker-off-omans-sohar-coast-crew-unharmed"
+  },
+  {
+   "t": "gCaptain: tres buques atacados en Ormuz y el Golfo de Omán y valoración de JMIC (21 de diciembre)",
+   "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+  },
+  {
+   "t": "The National: trabajador muerto en el ataque hutí al puerto de Jazán (21 de diciembre)",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+  },
+  {
+   "t": "Xinhua: los hutíes reivindican ataques a los puertos de Yeda y Jazán (20 de diciembre)",
+   "url": "https://english.news.cn/20261221/44351a554ca2465a8d3f497409e3dc0a/c.html"
+  },
+  {
+   "t": "Utopian Express: reacción de la coalición, JMIC y navieras a las reivindicaciones hutíes (21 de diciembre)",
+   "url": "https://utopianexpress.com/en/news/houthi-strikes-jeddah-jazan-saudi-red-sea-ports-december-2026/"
+  },
+  {
+   "t": "Hespress: cancelaciones Tánger Med–Algeciras por la borrasca Diane (21 de diciembre)",
+   "url": "https://en.hespress.com/151550-morocco-spain-ferry-disruptions-continue-after-storm-diane-generates-21-meter-waves-off-galicia.html"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

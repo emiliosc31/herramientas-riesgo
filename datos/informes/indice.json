@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-22",
+  "tipo": "diario",
+  "fecha": "2026-12-22",
+  "desde": "2026-12-21",
+  "hasta": "2026-12-22",
+  "titulo": "Informe diario · 22 de diciembre de 2026",
+  "sintesis": "Un tercer buque atacado en menos de un día en la salida de Ormuz: UKMTO informó el 21 de diciembre de un petrolero alcanzado por un proyectil a 8 mn al norte de Sohar (Omán), con la tripulación a salvo. En el Mar Rojo, un proyectil hutí mató a un trabajador en un muelle del puerto industrial de Jazán, sin detener las operaciones, y los hutíes reivindican impactos en el puerto de Yeda que nadie ha confirmado. No hay cambios de nivel.",
+  "alerta": "Ataques en una ruta hacia Algeciras: un petrolero fue alcanzado por un proyectil a 8 mn al norte de Sohar (Golfo de Omán) el 21 de diciembre, sin heridos, y un proyectil hutí alcanzó el 20 un muelle del puerto industrial de Jazán (Arabia Saudí), con un trabajador muerto y dos heridos."
+ },
+ {
   "id": "diario-2026-12-21",
   "tipo": "diario",
   "fecha": "2026-12-21",
