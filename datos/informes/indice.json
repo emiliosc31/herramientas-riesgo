@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-24",
+  "tipo": "diario",
+  "fecha": "2026-12-24",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-24",
+  "titulo": "Informe diario · 24 de diciembre de 2026",
+  "sintesis": "Los ataques se extienden al norte del Golfo: tres petroleros fueron alcanzados por drones cerca de Basora el 23 de diciembre, sin víctimas, e Irak no pudo exportar crudo ese día. El 22 un objeto no identificado dañó el metanero qatarí AL SHAMAL en el Golfo Pérsico y se confirmó que el buque de carga alcanzado frente a Jor Fakkan era el portacontenedores CHARLOTTE MAERSK, con daños superficiales. No hay cambios de nivel: Ormuz y los puertos saudíes del Mar Rojo siguen en crítico.",
+  "alerta": "Nuevos ataques en rutas hacia Algeciras desde el Golfo: tres petroleros alcanzados por drones cerca de Basora (23 de diciembre), el metanero AL SHAMAL dañado en el Golfo Pérsico y el portacontenedores CHARLOTTE MAERSK alcanzado fondeado frente a Jor Fakkan (22 de diciembre). No constan heridos."
+ },
+ {
   "id": "diario-2026-12-23",
   "tipo": "diario",
   "fecha": "2026-12-23",

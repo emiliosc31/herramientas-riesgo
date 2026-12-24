@@ -1,0 +1,271 @@
+{
+ "id": "diario-2026-12-24",
+ "tipo": "diario",
+ "fecha": "2026-12-24",
+ "desde": "2026-12-23",
+ "hasta": "2026-12-24",
+ "titulo": "Informe diario · 24 de diciembre de 2026",
+ "sintesis": "Los ataques se extienden al norte del Golfo: tres petroleros fueron alcanzados por drones cerca de Basora el 23 de diciembre, sin víctimas, e Irak no pudo exportar crudo ese día. El 22 un objeto no identificado dañó el metanero qatarí AL SHAMAL en el Golfo Pérsico y se confirmó que el buque de carga alcanzado frente a Jor Fakkan era el portacontenedores CHARLOTTE MAERSK, con daños superficiales. No hay cambios de nivel: Ormuz y los puertos saudíes del Mar Rojo siguen en crítico.",
+ "alerta": "Nuevos ataques en rutas hacia Algeciras desde el Golfo: tres petroleros alcanzados por drones cerca de Basora (23 de diciembre), el metanero AL SHAMAL dañado en el Golfo Pérsico y el portacontenedores CHARLOTTE MAERSK alcanzado fondeado frente a Jor Fakkan (22 de diciembre). No constan heridos.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Basora (Irak): el 23 de diciembre drones alcanzaron tres petroleros en aguas territoriales iraquíes al sur del puerto. El servicio de seguridad iraquí confirma dos, uno con daños leves; fuentes portuarias hablan de un tercero en llamas. No hay víctimas. Una fuente de seguridad dijo a Al Jazeera que Irak no pudo exportar crudo ese día. Bagdad ha enviado una comisión a Teherán y nadie ha reivindicado los ataques.",
+    "Golfo Pérsico: Nakilat confirmó que el metanero AL SHAMAL fue alcanzado el 22 por un objeto no identificado; la tripulación está ilesa y se evalúan los daños. UKMTO recibió el aviso con retraso (265-26). Catar acusa a Irán y se reserva el derecho a responder.",
+    "Jor Fakkan (EAU): los buques alcanzados el 22 eran el metanero GASLOG GREECE y el portacontenedores CHARLOTTE MAERSK, fondeado a unas 10 mn a la espera de entrar en el puerto. Maersk habla de restos de origen desconocido y daños superficiales; el buque mantuvo la capacidad de maniobra.",
+    "Golfo de Omán: EE. UU. inmovilizó el 22 el granelero KEN G con un ataque aéreo a la popa por intentar romper el bloqueo a los puertos iraníes tras salir de Bandar Abbas. Es el octavo buque inmovilizado desde julio, y CENTCOM no comunica heridos.",
+    "Irán afirma que otros seis petroleros chocaron con minas al este de Ormuz entre el 22 y el 23 porque navegaban sin coordinarse con sus fuerzas. No identifica ninguno y no hay confirmación independiente.",
+    "Mar Rojo: el petrolero alcanzado el 20 en la terminal de Jazán ha sido identificado como el ELKA COSMOS. Un tripulante filipino herido por metralla ya ha sido repatriado. Algunas fuentes especializadas hablan además de un tripulante muerto, que podría ser el trabajador fallecido que comunicó Arabia Saudí; no está confirmado.",
+    "Origen y Estrecho: 80 kg de cocaína ocultos en la estructura de un contenedor que iba a entrar al puerto de Guayaquil (21 de diciembre) y 398 kg de hachís en el remolque de un camión en Tánger Med (21 de diciembre), sin destino conocido en ninguno de los dos casos.",
+    "No hemos encontrado novedades de las últimas 48 horas en las fuentes abiertas consultadas sobre Bab el-Mandeb, el Golfo de Adén y la cuenca somalí, Malaca y Singapur (ReCAAP aún no ha publicado su informe del 15 al 21 de diciembre), el Golfo de Guinea, Tema, Abiyán, Lomé, Dakar, Suez, Panamá (se mantiene el calado de 49 pies desde el 27 de diciembre), el Cabo, el cruce del Estrecho, incautaciones en el puerto de Algeciras ni los puertos de Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo: los ataques afectan ya a todo el recorrido, desde las terminales iraquíes hasta los fondeaderos de Jor Fakkan y Fujairah. Un portacontenedores de una gran naviera alcanzado mientras esperaba para entrar en el puerto muestra que tampoco son seguras las esperas fuera de Ormuz. Ormuz sigue en crítico.",
+    "El bloqueo estadounidense añade otro riesgo para los buques que hacen escala en puertos iraníes o que tienen vínculos con ellos: pueden quedar inmovilizados aunque la carga sea lícita.",
+    "Ruta desde los puertos saudíes del Mar Rojo: sin nuevos ataques en las últimas 48 horas. La identificación del ELKA COSMOS confirma que hubo daños personales a bordo. El paso sigue en crítico.",
+    "Resto de rutas: sin cambios desde el informe de ayer. Las incautaciones en Guayaquil y Tánger Med confirman los patrones ya conocidos (contaminación de la estructura del contenedor y hachís oculto en remolques)."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas desde Jebel Ali o con transbordo en Jor Fakkan o Fujairah, pedir a la naviera el tiempo previsto de espera en el fondeadero y confirmar con el corredor que la cobertura de guerra incluye esa espera.",
+    "Comprobar que ni el buque ni las escalas previas tienen relación con puertos iraníes, para evitar retenciones por el bloqueo estadounidense.",
+    "En los envíos desde Ecuador, pedir la inspección de la estructura del contenedor (parantes y travesaños) antes del precinto.",
+    "Mantener el seguimiento diario de los avisos de UKMTO y JMIC antes de cada salida."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 4,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-23",
+   "zona": "Basora (Irak)",
+   "tipo": "Geopolítico",
+   "titulo": "Tres petroleros alcanzados por drones en aguas iraquíes cerca de Basora",
+   "detalle": "El servicio de seguridad iraquí confirma dos impactos, uno con daños leves, y fuentes portuarias citan un tercero en llamas; sin víctimas. Según Al Jazeera, Irak no pudo exportar crudo ese día.",
+   "fuente": "Arab News (Reuters)",
+   "url": "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-23",
+   "zona": "Estrecho de Ormuz (este)",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros seis petroleros chocaron con minas al este de Ormuz",
+   "detalle": "El Ejército y la Guardia Revolucionaria aseguran que los buques navegaban con el AIS apagado y sin coordinarse con Irán; no identifica ninguno y no hay confirmación independiente.",
+   "fuente": "Tasnim",
+   "url": "https://tasnimnews.ir/en/news/2026/12/23/3779633/iranian-army-reports-three-more-tankers-hit-naval-mines-near-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Golfo Pérsico",
+   "tipo": "Geopolítico",
+   "titulo": "El metanero qatarí AL SHAMAL, alcanzado por un objeto no identificado",
+   "detalle": "Nakilat confirma daños aún sin evaluar y tripulación ilesa; UKMTO recibió el aviso con retraso (265-26) y Catar acusa a Irán del ataque.",
+   "fuente": "Baird Maritime (Reuters)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/nakilat-says-lng-carrier-hit-in-persian-gulf-waters-damage-unclear",
+   "paso": "ormuz",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "EE. UU. inmoviliza el granelero KEN G por intentar romper el bloqueo a Irán",
+   "detalle": "Un avión estadounidense alcanzó la popa tras su salida de Bandar Abbas, sin heridos según CENTCOM; es el octavo buque inmovilizado desde julio (UKMTO 263-26).",
+   "fuente": "Baird Maritime (CENTCOM)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/us-disables-ken-g-iran",
+   "paso": "ormuz",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Tánger Med",
+   "tipo": "Crimen organizado",
+   "titulo": "Intervenidos 398 kg de hachís en el remolque de un camión en Tánger Med",
+   "detalle": "Policía y Aduanas marroquíes detuvieron al conductor en una inspección rutinaria; no consta el destino del camión.",
+   "fuente": "El Faro de Ceuta",
+   "url": "https://elfarodeceuta.es/marruecos/camion-esconde-sorpresa-kilos-hachis-puerto-tanger-med",
+   "paso": "tanger",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Guayaquil (Ecuador)",
+   "tipo": "Crimen organizado",
+   "titulo": "80 kg de cocaína en los parantes de un contenedor que iba a entrar al puerto de Guayaquil",
+   "detalle": "La Policía detectó modificaciones en la estructura del contenedor y detuvo al conductor del cabezal; no consta el destino.",
+   "fuente": "Policía Nacional del Ecuador",
+   "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/",
+   "paso": "origen_sudam",
+   "fiab": "A1"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Arab News (Reuters): tres petroleros atacados cerca de Basora (23 de diciembre)",
+   "url": "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552"
+  },
+  {
+   "t": "Al Jazeera: Irak no puede exportar crudo tras los ataques con drones (23 de diciembre)",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+  },
+  {
+   "t": "Baird Maritime (Reuters): Nakilat confirma el ataque al metanero AL SHAMAL (23 de diciembre)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/nakilat-says-lng-carrier-hit-in-persian-gulf-waters-damage-unclear"
+  },
+  {
+   "t": "Gulf News: avisos de UKMTO del 22 y 23 de diciembre (263-26 y siguientes)",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+  },
+  {
+   "t": "MarineLink (Reuters): Maersk confirma el incidente del CHARLOTTE MAERSK (22 de diciembre)",
+   "url": "https://www.marinelink.com/news/maersk-container-ship-struck-debris-off-545287"
+  },
+  {
+   "t": "Baird Maritime (CENTCOM): EE. UU. inmoviliza el granelero KEN G (23 de diciembre)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/us-disables-ken-g-iran"
+  },
+  {
+   "t": "Tasnim: el Ejército iraní afirma que otros tres petroleros chocaron con minas (23 de diciembre)",
+   "url": "https://tasnimnews.ir/en/news/2026/12/23/3779633/iranian-army-reports-three-more-tankers-hit-naval-mines-near-strait-of-hormuz"
+  },
+  {
+   "t": "The Filipino Times: repatriado el tripulante herido del ELKA COSMOS (24 de diciembre)",
+   "url": "https://filipinotimes.net/latest-news/2026/12/24/filipino-seafarer-wounded-aboard-tanker-in-saudi-arabia-returns-home/"
+  },
+  {
+   "t": "Policía Nacional del Ecuador: 80 kg de cocaína en un contenedor en Guayaquil (22 de diciembre)",
+   "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/"
+  },
+  {
+   "t": "El Faro de Ceuta: 398 kg de hachís en un camión en Tánger Med (22 de diciembre)",
+   "url": "https://elfarodeceuta.es/marruecos/camion-esconde-sorpresa-kilos-hachis-puerto-tanger-med"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
