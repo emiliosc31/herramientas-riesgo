@@ -1,0 +1,224 @@
+{
+ "id": "diario-2026-12-26",
+ "tipo": "diario",
+ "fecha": "2026-12-26",
+ "desde": "2026-12-25",
+ "hasta": "2026-12-26",
+ "titulo": "Informe diario · 26 de diciembre de 2026",
+ "sintesis": "Los ataques llegan al norte del Golfo: el 25 de diciembre un proyectil incendió un petrolero a 66 mn al noreste de Jubail (Arabia Saudí), sin heridos, y la Guardia Revolucionaria afirma que otros cuatro petroleros chocaron con minas, sin confirmación. En el Estrecho, el levante cerró el puerto de Tarifa el 24 por la tarde, aunque Algeciras mantuvo las salidas a Ceuta y Tánger Med. No hay cambios de nivel: Ormuz y los puertos saudíes del Mar Rojo siguen en crítico.",
+ "alerta": "Nuevo ataque en la ruta hacia Algeciras desde el Golfo (25 de diciembre): petrolero alcanzado por un proyectil a 66 mn al noreste de Jubail (Arabia Saudí), con incendio a bordo ya extinguido y la tripulación a salvo.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Jubail (Golfo Pérsico): el 25 de diciembre, hacia las 12:30 UTC, un petrolero fue alcanzado por un proyectil de origen desconocido a 66 mn al noreste de Jubail. UKMTO (aviso 270-26) informa de que el incendio se apagó, la tripulación está a salvo y no hay impacto ambiental comunicado. No se ha identificado el buque ni al autor; es el tercer petrolero atacado en el norte del Golfo desde el 22.",
+    "Ormuz: la Guardia Revolucionaria afirma que el 25 otros cuatro petroleros chocaron con minas, dos al este del estrecho (al norte de la isla de Ghanam) y dos al oeste. No da nombres ni hay confirmación independiente, y EE. UU. rechaza estas afirmaciones. Irán anuncia además más control del tráfico y avisa de que perseguirá a los infractores también fuera del estrecho.",
+    "Corrección sobre los ataques del 24 en el golfo de Omán: fueron dos petroleros fondeados distintos. En el AL TARF, a 22 mn al norte de Sohar (aviso 268-26), la India cuenta tres heridos y dos desaparecidos; frente a Shinas (aviso 267-26) el proyectil dio en un remolcador abarloado a otro petrolero, sin víctimas. Hemos corregido el registro.",
+    "Estrecho de Gibraltar: el 24 de diciembre el levante cerró el puerto de Tarifa desde las 13:00 y canceló todas las salidas a Tánger. La Autoridad Portuaria de la Bahía de Algeciras mantuvo las conexiones con Ceuta y Tánger Med, con la última salida a las 19:30 condicionada al viento, y se esperaba mucha carga en Algeciras el 25 y el 26.",
+    "Guayaquil: añadimos una intervención que no figuraba en informes anteriores. La Policía de Ecuador halló el 21 de diciembre 80 kg de cocaína en los parantes de un contenedor que iba a entrar al puerto.",
+    "No hemos encontrado novedades de las últimas 48 horas en las fuentes abiertas consultadas sobre Bab el-Mandeb y el Mar Rojo (incluidos los puertos saudíes), el Golfo de Adén y la cuenca somalí, Malaca y Singapur (ReCAAP sigue sin publicar su informe del 15 al 21 de diciembre), el Golfo de Guinea, Tema, Abiyán, Lomé, Dakar, Suez, Panamá (el calado de 49 pies entra en vigor el 27 de diciembre), el Cabo, Tánger Med, incautaciones en el puerto de Algeciras ni los puertos de Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo: el riesgo ya no se limita al estrecho y a los fondeaderos del golfo de Omán; el ataque frente a Jubail muestra que los petroleros que cargan en el norte del Golfo también están expuestos. Ormuz sigue en crítico.",
+    "El aviso iraní de actuar fuera del estrecho y sus afirmaciones sobre minas, aunque sin confirmar, apuntan a más presión sobre los buques que no se coordinan con Irán y sobre los trasbordos entre petroleros.",
+    "Norte de África: el levante no ha interrumpido el enlace Algeciras–Tánger Med, pero los cierres de Tarifa desvían tráfico a Algeciras y pueden alargar las esperas de camiones en estos días festivos. El paso sigue en vigilancia.",
+    "Resto de rutas: sin cambios desde el informe de ayer."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas que salen de puertos del norte del Golfo (Jubail, Ras Tanura, Kuwait, Basora), confirmar con el corredor que la cobertura de guerra incluye la estancia en terminal y el tránsito interior del Golfo, no solo Ormuz.",
+    "Mantener al mínimo el tiempo de espera fondeado en el golfo de Omán y pedir a la naviera su plan de paso por Ormuz antes de cada salida.",
+    "Para camiones por el Estrecho, planificar embarques desde Algeciras y no desde Tarifa mientras dure el levante, y consultar el estado de las salidas en la web de la Autoridad Portuaria antes de llegar.",
+    "Seguir a diario los avisos de UKMTO y JMIC."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 4,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-25",
+   "zona": "Golfo Pérsico (Jubail, Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 66 mn al noreste de Jubail",
+   "detalle": "Aviso 270-26 de UKMTO, hacia las 12:30 UTC: el incendio se extinguió, la tripulación está a salvo y no hay impacto ambiental comunicado; ni el buque ni el autor se han identificado.",
+   "fuente": "UKMTO (aviso 270-26) vía Sabq",
+   "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-25",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros cuatro petroleros chocaron con minas",
+   "detalle": "Dos al este del estrecho, al norte de la isla de Ghanam, y dos al oeste; no identifica los buques, no hay confirmación independiente y avisa de que perseguirá a los infractores también fuera del estrecho.",
+   "fuente": "Business Standard (IRNA)",
+   "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Estrecho de Gibraltar (Tarifa)",
+   "tipo": "Operativo",
+   "titulo": "El levante cierra el puerto de Tarifa y cancela las salidas a Tánger desde las 13:00",
+   "detalle": "Algeciras mantuvo las conexiones con Ceuta y Tánger Med, con la última salida a las 19:30 condicionada al viento, y se esperaba mucha carga los días 25 y 26.",
+   "fuente": "Deep Arrival (APBA y prensa local)",
+   "url": "https://deeparrival.com/news/strait-of-gibraltar-ferries-levante-december-24-25-2026/",
+   "paso": "estrecho",
+   "fiab": "C2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Sabq: UKMTO informa de un petrolero alcanzado a 66 mn al noreste de Jubail (25 de diciembre)",
+   "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and"
+  },
+  {
+   "t": "Gulf News: directo de la guerra en Oriente Medio, 25 de diciembre",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+  },
+  {
+   "t": "Business Standard: Irán afirma que cuatro petroleros chocaron con minas (26 de diciembre)",
+   "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html"
+  },
+  {
+   "t": "Dawn (Reuters): UKMTO informa de dos petroleros atacados frente a Omán (24 de diciembre)",
+   "url": "https://www.dawn.com/news/2053471"
+  },
+  {
+   "t": "Andalucía Información: la APBA avisa del levante en la operación salida de Navidad (24 de diciembre)",
+   "url": "https://www.andaluciainformacion.es/campo-gibraltar/campo-gibraltar-bahia/puertos-algeciras-tarifa-pendientes-levante-operacion-salida-navidad/202612241218053574957.html"
+  },
+  {
+   "t": "Deep Arrival: cierre del puerto de Tarifa por levante (24 y 25 de diciembre)",
+   "url": "https://deeparrival.com/news/strait-of-gibraltar-ferries-levante-december-24-25-2026/"
+  },
+  {
+   "t": "Policía Nacional del Ecuador: 80 kg de cocaína en un contenedor en Guayaquil (22 de diciembre)",
+   "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

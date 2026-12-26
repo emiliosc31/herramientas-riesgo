@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20",
+ "asof": "2026-12-26",
  "pasos": [
   {
    "id": "malaca",
@@ -25,13 +25,13 @@
    ],
    "nivel": 4,
    "riesgo": "Guerra (Irán)",
-   "resumen": "El 19 de diciembre la Guardia Revolucionaria afirmó que otros cuatro petroleros habían ardido, sin confirmación independiente, e Irán suspendió la navegación hasta la mañana del 20 por temporal. El último ataque confirmado que consta es el del 17 de diciembre contra el petrolero DIAMOND SHINE, en el estrecho, con un incendio en la zona de alojamiento y sin heridos. El 16 fue el día con más ataques desde el inicio de la guerra, con al menos ocho petroleros alcanzados según fuentes de seguridad marítima citadas por Reuters: entre ellos el MULBERRY, frente a Arabia Saudí, con tres desaparecidos; dos frente a Basora; tres frente a Fujairah, con un herido, y el NAVIG8 PRESTIGE JKB, al salir de Ormuz. Se suman a los al menos catorce buques alcanzados junto al estrecho entre el 1 y el 14 de diciembre. JMIC mantenía el 17 de diciembre Ormuz en «severa» y el Golfo Pérsico y el de Omán en «sustancial», con unos 32 tránsitos diarios frente a 138 en 2025 y unos 171 buques esperando al este del estrecho. Irán atribuye los incendios a minas; EE. UU. lo niega y AFP no halló ningún choque con minas en los informes de unos 200 ataques.",
-   "fecha": "2026-12-20",
-   "fuente": "JMIC (actualización 123, vía UKMTO)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "resumen": "Los ataques siguen sin pausa y alcanzan ya a los fondeaderos y al norte del Golfo. El 25 de diciembre un proyectil incendió un petrolero a 66 mn al noreste de Jubail (Arabia Saudí), sin heridos. El 24 hubo dos ataques a petroleros fondeados en el golfo de Omán: en uno, a 22 mn al norte de Sohar, la India cuenta tres heridos y dos desaparecidos del AL TARF; en el otro, frente a Shinas, el proyectil dio en un remolcador abarloado. Ese día UKMTO clasificó también como ataque un incidente con otro petrolero a la salida del estrecho, a 19 mn al noreste de Jasab. El 23 tres petroleros fueron alcanzados por drones cerca de Basora; el 22, el metanero qatarí AL SHAMAL y, frente a Jor Fakkan, un metanero y el portacontenedores CHARLOTTE MAERSK. EE. UU. inmovilizó el 22 el granelero KEN G, octavo buque detenido por su bloqueo a Irán desde julio. Irán afirma que más petroleros chocaron con minas por usar rutas que no autoriza (cuatro más el 25), sin confirmación independiente y con el desmentido de EE. UU., y avisa de que perseguirá a los infractores también fuera del estrecho. JMIC mantiene Ormuz en «severa» y suben los seguros de los petroleros que salen del Golfo.",
+   "fecha": "2026-12-25",
+   "fuente": "UKMTO (aviso 270-26) vía Sabq",
+   "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and",
    "lat": 26.5,
    "lon": 56.4,
-   "fiab": "A1"
+   "fiab": "C1"
   },
   {
    "id": "aden",
@@ -73,15 +73,15 @@
    "corredores": [
     "golfo"
    ],
-   "nivel": 3,
+   "nivel": 4,
    "riesgo": "Ataques hutíes a puertos",
-   "resumen": "El 19 de diciembre los hutíes volvieron a amenazar a todos los puertos saudíes del Mar Rojo, pidieron evacuarlos y reclamaron a las navieras que retiren sus buques, en respuesta a la operación de la coalición en Ras Isa. No consta ningún ataque posterior a un puerto. El de Yeda seguía operando en los últimos datos disponibles, pero los buques retrasan la llegada: el radar por satélite contó 19 fondeados el 15 de diciembre, un 40 % menos de lo normal y el mínimo desde mayo. Los hutíes ya habían pedido evacuarlo el 11 y el 14 de diciembre y han reivindicado ataques los días 9, 12 y 15, sin confirmación independiente ni buques alcanzados. JMIC indicaba el 17 que ningún ataque al puerto está confirmado. Los días 16 y 18 proyectiles hutíes golpearon instalaciones eléctricas de Jazán, según la coalición saudí. Jazán y Yeda ya fueron atacados a finales de noviembre, y un misil alcanzó el muelle de Farasan el 5 de diciembre.",
-   "fecha": "2026-12-20",
-   "fuente": "Yahoo News (Reuters)",
-   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html",
+   "resumen": "Primer buque mercante alcanzado en un puerto saudí del Mar Rojo desde la amenaza hutí: UKMTO informó el 22 de diciembre, con retraso, de un petrolero alcanzado por un proyectil el 20 mientras estaba atracado en la terminal petrolera de la refinería de Jazán; los daños y el posible vertido siguen sin evaluar. Ese mismo día otro proyectil alcanzó un muelle del puerto industrial de Jazán, con un trabajador muerto y dos heridos, sin detener las operaciones, y un dron alcanzó la empresa de gas Khazeen en la ciudad de Yeda. Los hutíes reivindican impactos en el puerto de Yeda, sin confirmación. Los ataques siguen a la amenaza hutí del 19 contra todos los puertos saudíes del Mar Rojo, con petición a las navieras de retirar sus buques, tras la operación de la coalición en Ras Isa. Los buques ya retrasaban la llegada a Yeda: 19 fondeados el 15 de diciembre, un 40 % menos de lo normal.",
+   "fecha": "2026-12-22",
+   "fuente": "Baird Maritime (aviso de UKMTO)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-unknown-projectile-at-saudis-jazan-oil-terminal-full-impact-still-unknown",
    "lat": 21.5,
    "lon": 39.15,
-   "fiab": "C1"
+   "fiab": "B1"
   },
   {
    "id": "suez",
@@ -214,13 +214,13 @@
    ],
    "nivel": 2,
    "riesgo": "Meteorológico (temporales)",
-   "resumen": "En invierno los temporales cancelan salidas y saturan el puerto. Con la borrasca Leonardo (4 de febrero de 2026), Algeciras cerró a los camiones por tener llenas las zonas de estacionamiento y canceló las salidas a Ceuta y Tánger Med.",
-   "fecha": "2026-02-04",
-   "fuente": "El Faro de Ceuta (Autoridad Portuaria)",
-   "url": "https://elfarodeceuta.es/ceuta-alerta-borrasca-leonardo-tiempo-aemet/",
+   "resumen": "En invierno los temporales cancelan salidas y saturan el puerto. El levante cerró el puerto de Tarifa el 24 de diciembre desde las 13:00 y canceló todas las salidas a Tánger, mientras Algeciras mantenía las de Ceuta y Tánger Med condicionadas al viento; se esperaba mucha carga en Algeciras el 25 y el 26. La borrasca Diane ya obligó a cancelar salidas Tarifa–Tánger el 19 de diciembre y dos Tánger Med–Algeciras el 21. Con la borrasca Leonardo (4 de febrero de 2026), Algeciras llegó a cerrar a los camiones por tener llenas las zonas de estacionamiento.",
+   "fecha": "2026-12-24",
+   "fuente": "Deep Arrival (APBA y prensa local)",
+   "url": "https://deeparrival.com/news/strait-of-gibraltar-ferries-levante-december-24-25-2026/",
    "lat": 35.97,
    "lon": -5.6,
-   "fiab": "B1"
+   "fiab": "C2"
   },
   {
    "id": "origen_afro",
@@ -240,6 +240,292 @@
   }
  ],
  "incidentes": [
+  {
+   "fecha": "2026-12-25",
+   "zona": "Golfo Pérsico (Jubail, Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 66 mn al noreste de Jubail",
+   "detalle": "Aviso 270-26 de UKMTO, hacia las 12:30 UTC: el incendio se extinguió, la tripulación está a salvo y no hay impacto ambiental comunicado; ni el buque ni el autor se han identificado.",
+   "fuente": "UKMTO (aviso 270-26) vía Sabq",
+   "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-25",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Guardia Revolucionaria afirma que otros cuatro petroleros chocaron con minas",
+   "detalle": "Dos al este del estrecho, al norte de la isla de Ghanam, y dos al oeste; no identifica los buques, no hay confirmación independiente y avisa de que perseguirá a los infractores también fuera del estrecho.",
+   "fuente": "Business Standard (IRNA)",
+   "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Estrecho de Gibraltar (Tarifa)",
+   "tipo": "Operativo",
+   "titulo": "El levante cierra el puerto de Tarifa y cancela las salidas a Tánger desde las 13:00",
+   "detalle": "Algeciras mantuvo las conexiones con Ceuta y Tánger Med, con la última salida a las 19:30 condicionada al viento, y se esperaba mucha carga los días 25 y 26.",
+   "fuente": "Deep Arrival (APBA y prensa local)",
+   "url": "https://deeparrival.com/news/strait-of-gibraltar-ferries-levante-december-24-25-2026/",
+   "paso": "estrecho",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Guayaquil (Ecuador)",
+   "tipo": "Crimen organizado",
+   "titulo": "80 kg de cocaína ocultos en los parantes de un contenedor que entraba al puerto de Guayaquil",
+   "detalle": "Operativo nocturno de la Unidad de Investigación de Puertos y Aeropuertos (UIPA); detenido el conductor del cabezal.",
+   "fuente": "Policía Nacional del Ecuador",
+   "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/",
+   "paso": "origen_sudam",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Golfo de Omán (Shinas, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil contra el petrolero AL TARF fondeado frente a Shinas: dos tripulantes desaparecidos",
+   "detalle": "La India informa de tres heridos y dos desaparecidos entre sus 13 marinos; UKMTO (268-26) cita varias víctimas en un petrolero fondeado a 22 mn al norte de Sohar, y en otro aviso (267-26) precisa que frente a Shinas el proyectil dio en un remolcador abarloado a otro petrolero.",
+   "fuente": "Gulf News (Gobierno de la India y UKMTO)",
+   "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Estrecho de Ormuz (Jasab, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "UKMTO clasifica como ataque un incidente con un petrolero a 19 mn al noreste de Jasab",
+   "detalle": "El buque completaba la salida del estrecho; la tripulación está a salvo y no hay daños ambientales comunicados.",
+   "fuente": "Iran International (aviso de UKMTO)",
+   "url": "https://www.iranintl.com/en/202612241188",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros tres petroleros chocaron con minas en rutas «no autorizadas»",
+   "detalle": "No identifica los buques ni hay confirmación independiente; EE. UU. niega estas afirmaciones.",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-23",
+   "zona": "Basora (Irak)",
+   "tipo": "Geopolítico",
+   "titulo": "Tres petroleros alcanzados por drones en aguas iraquíes cerca de Basora",
+   "detalle": "El servicio de seguridad iraquí confirma dos impactos, uno con daños leves, y fuentes portuarias citan un tercero en llamas; sin víctimas. Según Al Jazeera, Irak no pudo exportar crudo ese día.",
+   "fuente": "Arab News (Reuters)",
+   "url": "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-23",
+   "zona": "Estrecho de Ormuz (este)",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros seis petroleros chocaron con minas al este de Ormuz",
+   "detalle": "El Ejército y la Guardia Revolucionaria aseguran que los buques navegaban con el AIS apagado y sin coordinarse con Irán; no identifica ninguno y no hay confirmación independiente.",
+   "fuente": "Tasnim",
+   "url": "https://tasnimnews.ir/en/news/2026/12/23/3779633/iranian-army-reports-three-more-tankers-hit-naval-mines-near-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Golfo Pérsico",
+   "tipo": "Geopolítico",
+   "titulo": "El metanero qatarí AL SHAMAL, alcanzado por un objeto no identificado",
+   "detalle": "Nakilat confirma daños aún sin evaluar y tripulación ilesa; UKMTO recibió el aviso con retraso (265-26) y Catar acusa a Irán del ataque.",
+   "fuente": "Baird Maritime (Reuters)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/nakilat-says-lng-carrier-hit-in-persian-gulf-waters-damage-unclear",
+   "paso": "ormuz",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Golfo de Omán",
+   "tipo": "Geopolítico",
+   "titulo": "EE. UU. inmoviliza el granelero KEN G por intentar romper el bloqueo a Irán",
+   "detalle": "Un avión estadounidense alcanzó la popa tras su salida de Bandar Abbas, sin heridos según CENTCOM; es el octavo buque inmovilizado desde julio (UKMTO 263-26).",
+   "fuente": "Baird Maritime (CENTCOM)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/us-disables-ken-g-iran",
+   "paso": "ormuz",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Tánger Med",
+   "tipo": "Crimen organizado",
+   "titulo": "Intervenidos 398 kg de hachís en el remolque de un camión en Tánger Med",
+   "detalle": "Policía y Aduanas marroquíes detuvieron al conductor en una inspección rutinaria; no consta el destino del camión.",
+   "fuente": "El Faro de Ceuta",
+   "url": "https://elfarodeceuta.es/marruecos/camion-esconde-sorpresa-kilos-hachis-puerto-tanger-med",
+   "paso": "tanger",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Guayaquil (Ecuador)",
+   "tipo": "Crimen organizado",
+   "titulo": "80 kg de cocaína en los parantes de un contenedor que iba a entrar al puerto de Guayaquil",
+   "detalle": "La Policía detectó modificaciones en la estructura del contenedor y detuvo al conductor del cabezal; no consta el destino.",
+   "fuente": "Policía Nacional del Ecuador",
+   "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/",
+   "paso": "origen_sudam",
+   "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil mientras estaba atracado en la terminal petrolera de Jazán",
+   "detalle": "UKMTO lo comunicó el 22 con retraso, a partir del aviso del buque: impacto en la terminal de la refinería, a unas 35 mn al noroeste de la ciudad; daños e impacto ambiental aún sin evaluar y sin autor reconocido.",
+   "fuente": "Baird Maritime (UKMTO)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-unknown-projectile-at-saudis-jazan-oil-terminal-full-impact-still-unknown",
+   "paso": "yeda",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Golfo Pérsico (Faw, Irak)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por dos proyectiles a 32 mn al sureste de Faw",
+   "detalle": "Impactos en el costado de estribor, sin heridos ni vertido según UKMTO, que lo comunicó el 22; no se identifica el buque ni al autor.",
+   "fuente": "The Jerusalem Post (UKMTO)",
+   "url": "https://www.jpost.com/middle-east/article-918959",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Golfo de Omán (Jor Fakkan)",
+   "tipo": "Geopolítico",
+   "titulo": "Metanero alcanzado por un proyectil frente a Jor Fakkan, con incendio a bordo",
+   "detalle": "Aviso 261-26 de UKMTO: el fuego se extinguió y toda la tripulación está localizada; daños e impacto ambiental por determinar.",
+   "fuente": "Safety4Sea (UKMTO)",
+   "url": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan",
+   "paso": "ormuz",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Golfo de Omán (Jor Fakkan)",
+   "tipo": "Geopolítico",
+   "titulo": "Buque de carga alcanzado por un proyectil frente a Jor Fakkan",
+   "detalle": "Aviso 262-26 de UKMTO: tripulación a salvo y sin impacto ambiental comunicado; ni el buque ni el autor se han identificado.",
+   "fuente": "Safety4Sea (UKMTO)",
+   "url": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan",
+   "paso": "ormuz",
+   "fiab": "B1"
+  },
+  {
+   "fecha": "2026-12-22",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "La Armada de la Guardia Revolucionaria afirma que dos petroleros ardieron tras chocar con minas",
+   "detalle": "Irán habla de un buque en el este y otro en el oeste del estrecho y advierte a quien transite sin coordinarse con él; no hay confirmación independiente.",
+   "fuente": "IranWire",
+   "url": "https://iranwire.com/en/news/161929-attacks-on-ships-near-the-strait-of-hormuz-average-about-one-a-day/",
+   "paso": "ormuz",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Golfo de Omán (Sohar)",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil a 8 mn al norte de Sohar",
+   "detalle": "Aviso 258-26 de UKMTO, a las 09:55 UTC: la tripulación está a salvo y se desconocen los daños y el posible impacto ambiental; no se identifica el buque ni al autor.",
+   "fuente": "Sabq (UKMTO)",
+   "url": "https://sabq.org/en/article/unknown-projectile-strikes-tanker-off-omans-sohar-coast-crew-unharmed",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-21",
+   "zona": "Estrecho de Gibraltar",
+   "tipo": "Operativo",
+   "titulo": "Borrasca Diane: canceladas dos salidas Tánger Med–Algeciras y retrasos de hasta casi dos horas",
+   "detalle": "El panel de salidas de Tánger Med daba por canceladas el lunes una salida de AML y otra de DFDS, con otras tres de DFDS retrasadas; se esperaba mejoría desde la tarde.",
+   "fuente": "Hespress (panel de salidas de Tánger Med)",
+   "url": "https://en.hespress.com/151550-morocco-spain-ferry-disruptions-continue-after-storm-diane-generates-21-meter-waves-off-galicia.html",
+   "paso": "estrecho",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Jazán (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil hutí contra un muelle del puerto industrial de Jazán: un trabajador muerto y dos heridos",
+   "detalle": "Según el Ministerio de Energía saudí, el incendio fue limitado y no afectó a las operaciones del puerto; la coalición atribuye el ataque a los hutíes y promete respuesta.",
+   "fuente": "The National (Ministerio de Energía saudí)",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
+   "paso": "yeda",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Puertos saudíes del Mar Rojo",
+   "tipo": "Geopolítico",
+   "titulo": "Los hutíes reivindican ataques a los puertos de Yeda y Jazán y al oleoducto Este–Oeste",
+   "detalle": "Dicen haber causado daños e incendios en el puerto de Yeda; no hay confirmación independiente y la coalición solo reconoce el impacto en la empresa de gas de la ciudad.",
+   "fuente": "Xinhua (Al Masirah)",
+   "url": "https://english.news.cn/20261221/44351a554ca2465a8d3f497409e3dc0a/c.html",
+   "paso": "yeda",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Granelero alcanzado por un proyectil en el estrecho, con incendio a bordo",
+   "detalle": "UKMTO sitúa el impacto en la aleta de estribor, cerca de la popa; no identifica el buque ni al autor y no hay heridos comunicados.",
+   "fuente": "Khaama Press (UKMTO)",
+   "url": "https://www.khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz/",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado en la proa por un proyectil en el estrecho",
+   "detalle": "El incendio se extinguió; el capitán no comunica heridos ni contaminación. Segundo buque atacado ese día según UKMTO, sin autor identificado.",
+   "fuente": "Aaj English TV (UKMTO)",
+   "url": "https://english.aaj.tv/news/330485774/projectile-hits-oil-tanker-in-strait-of-hormuz-sparks-fire",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Operativo",
+   "titulo": "JMIC mantiene Ormuz en «severa» y cuenta 12 buques alcanzados desde el 1 de diciembre",
+   "detalle": "Valoración del 20 de diciembre: el Golfo Pérsico sigue en «sustancial»; el recuento procede de UKMTO.",
+   "fuente": "Gulf News (JMIC)",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-20",
+   "zona": "Yeda (Arabia Saudí)",
+   "tipo": "Geopolítico",
+   "titulo": "Un dron hutí alcanza la empresa de gas Khazeen en Yeda, según la coalición saudí",
+   "detalle": "Llega un día después de la amenaza a todos los puertos saudíes del Mar Rojo. Sin datos de daños ni víctimas, sin reivindicación y sin constancia de efectos en el puerto o en buques.",
+   "fuente": "Cyprus Mail (Reuters)",
+   "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+   "paso": "yeda",
+   "fiab": "C2"
+  },
   {
    "fecha": "2026-12-19",
    "zona": "Estrecho de Ormuz",
@@ -1753,29 +2039,29 @@
  ],
  "novedades": [
   {
-   "fecha": "2026-12-20",
-   "paso": "yeda",
-   "texto": "Los hutíes vuelven a amenazar a todos los puertos saudíes del Mar Rojo, como en noviembre, y piden a las navieras que retiren sus buques. No consta ningún ataque confirmado a un puerto. El paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-26",
    "paso": "ormuz",
-   "texto": "Irán afirma que otros cuatro petroleros ardieron el 19 de diciembre, sin confirmación independiente, y suspendió la navegación hasta la mañana del 20 por temporal. Ormuz sigue en crítico."
+   "texto": "Un proyectil incendió el 25 de diciembre un petrolero a 66 mn al noreste de Jubail (Arabia Saudí), sin heridos, y la Guardia Revolucionaria afirma que otros cuatro petroleros chocaron con minas, sin confirmación. El paso sigue en crítico."
   },
   {
-   "fecha": "2026-12-20",
-   "paso": "bab",
-   "texto": "La coalición saudí actuó contra tres buques que acusa de abastecer al puerto hutí de Ras Isa y avisa de que habrá más intervenciones. El paso sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-20",
-   "paso": "aden",
-   "texto": "UKMTO eleva a 51 los incidentes de piratería del año. El petrolero ASANA sigue secuestrado desde el 17 de julio. El paso sigue en alto."
-  },
-  {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-26",
    "paso": "estrecho",
-   "texto": "La borrasca Diane canceló el sábado las salidas Tarifa–Tánger desde las 11:00. Algeciras mantuvo su programa, con incidencias hacia Tánger Med. El paso sigue en vigilancia."
+   "texto": "El levante cerró el puerto de Tarifa el 24 de diciembre desde las 13:00 y canceló las salidas a Tánger; Algeciras mantuvo las conexiones con Ceuta y Tánger Med. El paso sigue en vigilancia."
+  },
+  {
+   "fecha": "2026-12-25",
+   "paso": "ormuz",
+   "texto": "Un proyectil alcanzó el 24 de diciembre junto al petrolero AL TARF, fondeado frente a Shinas (Omán), con tres heridos y dos desaparecidos según la India; UKMTO sitúa el impacto en un remolcador abarloado. Otro petrolero fue atacado a la salida del estrecho, sin heridos. El paso sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-24",
+   "paso": "ormuz",
+   "texto": "Tres petroleros alcanzados por drones cerca de Basora el 23 de diciembre e Irak sin poder exportar crudo ese día; el 22, el metanero qatarí AL SHAMAL dañado en el Golfo Pérsico y el CHARLOTTE MAERSK alcanzado fondeado frente a Jor Fakkan. El paso sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-23",
+   "paso": "yeda",
+   "texto": "UKMTO confirma que un petrolero fue alcanzado por un proyectil el 20 de diciembre mientras estaba atracado en la terminal petrolera de Jazán. Es el primer buque atacado en un puerto saudí del Mar Rojo tras la amenaza hutí: el paso sube de alto a crítico."
   }
  ],
  "enlaces": {

@@ -1,0 +1,217 @@
+{
+ "id": "diario-2026-12-25",
+ "tipo": "diario",
+ "fecha": "2026-12-25",
+ "desde": "2026-12-24",
+ "hasta": "2026-12-25",
+ "titulo": "Informe diario · 25 de diciembre de 2026",
+ "sintesis": "Los ataques alcanzan ya a buques fondeados en el golfo de Omán con víctimas: el 24 de diciembre un proyectil impactó junto al petrolero AL TARF frente a Shinas y la India cuenta tres heridos y dos desaparecidos, aunque UKMTO sitúa el impacto en un remolcador abarloado. Ese mismo día otro petrolero fue atacado a la salida de Ormuz, sin heridos. No hay cambios de nivel: Ormuz y los puertos saudíes del Mar Rojo siguen en crítico, y no hemos encontrado novedades en el resto de pasos.",
+ "alerta": "Nuevos ataques en la ruta hacia Algeciras desde el Golfo (24 de diciembre): proyectil junto al petrolero AL TARF, fondeado frente a Shinas (Omán), con tres heridos y dos desaparecidos según la India, y ataque a otro petrolero a 19 mn al noreste de Jasab al salir de Ormuz, sin heridos.",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Shinas (golfo de Omán): el 24 de diciembre, hacia las 05:00 UTC, un proyectil alcanzó la zona del petrolero AL TARF, de bandera nicaragüense, mientras estaba fondeado. El Gobierno indio informa de que, de sus 13 marinos, ocho fueron evacuados, tres están hospitalizados en Sohar y Shinas y dos siguen desaparecidos; la guardia costera omaní los busca. UKMTO (267-26) precisó después que el impacto fue en un remolcador abarloado y que el petrolero y su tripulación estaban a salvo. La discrepancia no se ha aclarado.",
+    "Jasab (Omán): esa tarde UKMTO clasificó como ataque un incidente comunicado por el capitán de un petrolero que completaba la salida del estrecho, a 19 mn al noreste de Jasab. La tripulación está a salvo y no hay daños ambientales comunicados; UKMTO no detalla qué ocurrió.",
+    "Irán afirma que otros tres petroleros chocaron el 24 con minas por navegar fuera de las rutas que autoriza, y medios indios recogen un total de 14 casos en dos días según el Ejército iraní. No identifica ningún buque y EE. UU. niega estas afirmaciones.",
+    "No hemos encontrado novedades de las últimas 48 horas en las fuentes abiertas consultadas sobre Bab el-Mandeb y el Mar Rojo (incluidos los puertos saudíes), el Golfo de Adén y la cuenca somalí, Malaca y Singapur (ReCAAP sigue sin publicar su informe del 15 al 21 de diciembre), el Golfo de Guinea, Tema, Abiyán, Lomé, Dakar, Suez, Panamá (el calado de 49 pies entra en vigor el 27 de diciembre), el Cabo, el cruce del Estrecho, Tánger Med, incautaciones en el puerto de Algeciras ni los puertos de Guayaquil, Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo: los fondeaderos del golfo de Omán, donde esperan los buques y se hacen los trasbordos entre petroleros, ya no son zona segura y ahora hay heridos y desaparecidos. El riesgo para tripulaciones y cargas en espera es tan alto como en el propio estrecho. Ormuz sigue en crítico.",
+    "Las afirmaciones iraníes sobre minas, aunque no confirmadas, indican que Irán quiere obligar a usar sus rutas: un buque que no se coordine con él puede ser atacado, y uno que sí lo haga puede tener problemas con el bloqueo estadounidense.",
+    "Resto de rutas: sin cambios desde el informe de ayer."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas desde Jebel Ali o con trasbordo en Fujairah, Jor Fakkan, Sohar o Shinas, reducir al mínimo el tiempo de espera fondeado y confirmar con el corredor que la cobertura de guerra incluye la espera y los remolcadores y lanchas de apoyo.",
+    "Pedir a la naviera su plan de paso por Ormuz (ruta, coordinación con las fuerzas estadounidenses y contactos con UKMTO) antes de cada salida.",
+    "Mantener la comprobación de que ni el buque ni sus escalas previas tienen relación con puertos iraníes.",
+    "Seguir a diario los avisos de UKMTO y JMIC."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 4,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-24",
+   "zona": "Golfo de Omán (Shinas, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "Proyectil contra el petrolero AL TARF fondeado frente a Shinas: dos tripulantes desaparecidos",
+   "detalle": "La India informa de tres heridos y dos desaparecidos entre sus 13 marinos; UKMTO (267-26) precisó después que el impacto fue en un remolcador abarloado y no en el petrolero.",
+   "fuente": "Gulf News (Gobierno de la India y UKMTO)",
+   "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Estrecho de Ormuz (Jasab, Omán)",
+   "tipo": "Geopolítico",
+   "titulo": "UKMTO clasifica como ataque un incidente con un petrolero a 19 mn al noreste de Jasab",
+   "detalle": "El buque completaba la salida del estrecho; la tripulación está a salvo y no hay daños ambientales comunicados.",
+   "fuente": "Iran International (aviso de UKMTO)",
+   "url": "https://www.iranintl.com/en/202612241188",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-24",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros tres petroleros chocaron con minas en rutas «no autorizadas»",
+   "detalle": "No identifica los buques ni hay confirmación independiente; EE. UU. niega estas afirmaciones.",
+   "fuente": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+   "paso": "ormuz",
+   "fiab": "C3"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Gulf News: dos marinos indios desaparecidos tras el ataque al AL TARF frente a Shinas (24 de diciembre)",
+   "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
+  },
+  {
+   "t": "ANI: la India condena el ataque al AL TARF (24 de diciembre)",
+   "url": "https://www.aninews.in/news/world/asia/these-attacks-must-end-india-condemns-strike-as-2-indian-seafarers-go-missing-after-ship-attacked-in-gulf-of-oman20261224195456/"
+  },
+  {
+   "t": "Iran International: UKMTO informa de un ataque a un petrolero al noreste de Jasab (24 de diciembre)",
+   "url": "https://www.iranintl.com/en/202612241188"
+  },
+  {
+   "t": "APA: UKMTO clasifica como ataque el incidente frente a Jasab (24 de diciembre)",
+   "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+  },
+  {
+   "t": "Al Jazeera: Irán afirma que tres petroleros chocaron con minas (24 de diciembre)",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+  },
+  {
+   "t": "National Herald: EE. UU. niega las afirmaciones iraníes sobre minas (25 de diciembre)",
+   "url": "https://nationalheraldindia.com/international/tanker-attacks-missing-indian-sailors-iraq-blasts-escalate-west-asia-tensions"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
