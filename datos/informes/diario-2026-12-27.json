@@ -1,0 +1,225 @@
+{
+ "id": "diario-2026-12-27",
+ "tipo": "diario",
+ "fecha": "2026-12-27",
+ "desde": "2026-12-26",
+ "hasta": "2026-12-27",
+ "titulo": "Informe diario · 27 de diciembre de 2026",
+ "sintesis": "Día sin ataques confirmados contra el tráfico mercante: UKMTO no ha emitido nuevos avisos desde el petrolero alcanzado frente a Jubail el 25. Irán afirma que otros tres petroleros ardieron el 26 tras chocar con minas en Ormuz, sin confirmación, y en el Mar Rojo la coalición saudí aprieta el cerco al puerto hutí de Ras Isa, donde un ataque aéreo alcanzó el 25 un buque que descargaba combustible. No hay cambios de nivel: Ormuz, Bab el-Mandeb y los puertos saudíes del Mar Rojo siguen en crítico.",
+ "alerta": null,
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Ormuz: la Armada iraní dice que el 26 de diciembre un tercer petrolero se incendió tras chocar con una mina en la parte este del estrecho desde la noche del viernes, y la Guardia Revolucionaria habla de otros dos en la parte oeste. No hay nombres, banderas ni confirmación independiente, y EE. UU. ha negado afirmaciones anteriores de este tipo. La Guardia Revolucionaria insiste en que vigila todo el estrecho y que no limitará sus actuaciones a zonas concretas.",
+    "UKMTO no ha publicado avisos nuevos desde el 270-26 (petrolero alcanzado a 66 mn al noreste de Jubail el 25 de diciembre). Su resumen semanal hasta el 25 de diciembre recoge 13 incidentes en su zona.",
+    "Ras Isa (Yemen): según Reuters, un ataque aéreo alcanzó el 25 de diciembre un buque que descargaba combustible en este puerto hutí; la televisión hutí cuenta dos muertos y diez heridos y culpa a Arabia Saudí, que niega atacar a civiles. El 26 la coalición anunció medidas contra otros cuatro buques que acusa de eludir la inspección de la ONU, y avisa de que seguirá haciéndolo.",
+    "Arabia Saudí: el 26 los restos de un misil de crucero hutí interceptado mataron a dos mujeres e hirieron a 24 personas en la región de Riad, las primeras víctimas en la capital desde octubre. Los hutíes mantienen su amenaza contra los puertos saudíes del Mar Rojo, aunque no hemos encontrado nuevos ataques a Yeda, Jazán o Yanbu.",
+    "Canal de Panamá: desde hoy rige el calado máximo de 49 pies en las esclusas neopanamax, ya previsto; la ACP mantiene 34 tránsitos diarios y no descarta bajar a 32 entre enero y febrero si sigue la sequía.",
+    "Registro: hemos quitado un apunte duplicado de la intervención de 80 kg de cocaína en Guayaquil (21 de diciembre).",
+    "No hemos encontrado novedades de las últimas 48 horas en las fuentes abiertas consultadas sobre el Golfo de Adén y la cuenca somalí, Malaca y Singapur (ReCAAP sigue sin publicar su informe del 15 al 21 de diciembre), el Golfo de Guinea, Tema, Abiyán, Lomé, Dakar, Suez, el Cabo, el cruce del Estrecho y Tánger Med, incautaciones en el puerto de Algeciras ni los puertos de Guayaquil, Santos, Cartagena, Surinam, Shanghái o Jebel Ali. Descartamos dos noticias con fecha engañosa (8 t de hachís en Tánger Med y 2,4 t de cocaína en Puerto Bolívar), que son de 2025 y de julio de 2026."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo: una pausa de 48 horas sin ataques confirmados no cambia el panorama tras la oleada del 21 al 25 de diciembre. Las afirmaciones iraníes sobre minas, aunque sin verificar, buscan disuadir a los buques que no se coordinan con Irán. Ormuz sigue en crítico.",
+    "Mar Rojo: la presión saudí sobre Ras Isa y la respuesta hutí con misiles contra Arabia Saudí mantienen el riesgo de represalias contra buques con vínculos saudíes y contra los puertos saudíes. Bab el-Mandeb y los puertos saudíes siguen en crítico.",
+    "Sudamérica pacífica vía Panamá: el nuevo calado obliga a algunos neopanamax a cargar menos; conviene confirmarlo con la naviera, sin efecto sobre el nivel del paso.",
+    "Resto de rutas: sin cambios desde el informe de ayer."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Mantener las precauciones de los últimos días en el Golfo y el golfo de Omán: estancias fondeadas mínimas, plan de paso por Ormuz pedido a la naviera y cobertura de guerra que incluya la estancia en terminal.",
+    "Evitar buques y fletes que hayan escalado en Ras Isa u otros puertos hutíes, o que lo vayan a hacer: pueden ser objeto de medidas de la coalición saudí.",
+    "Para cargas desde la costa pacífica sudamericana por Panamá, pedir a la naviera el calado previsto y si habrá carga reducida o trasbordo.",
+    "Seguir a diario los avisos de UKMTO y JMIC."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 4,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-25",
+   "zona": "Ras Isa (Yemen, Mar Rojo)",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque aéreo contra un buque que descargaba combustible en el puerto hutí de Ras Isa",
+   "detalle": "Según Reuters, con fuentes militares yemeníes; la televisión hutí cuenta dos muertos y diez heridos y culpa a Arabia Saudí, y la coalición niega atacar a civiles. El buque no se ha identificado.",
+   "fuente": "Antigua News (Reuters, Al Masirah)",
+   "url": "https://antigua.news/2026/12/26/yemen-ras-isa-fuel-ship-strike-houthis-saudi-ports",
+   "paso": "bab",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-26",
+   "zona": "Ras Isa (Yemen, Mar Rojo)",
+   "tipo": "Geopolítico",
+   "titulo": "La coalición saudí actúa contra otros cuatro buques que abastecían a Ras Isa",
+   "detalle": "Los acusa de eludir la inspección de la ONU y fondear en aguas yemeníes sin permiso; no aclara qué medida tomó y avisa de que hará lo mismo con otros.",
+   "fuente": "Arab News (coalición saudí)",
+   "url": "https://arabnews.com/middle-east/yemeni-armed-forces-target-houthi-tankers-moving-fuel-from-taiz-3017894",
+   "paso": "bab",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-26",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros tres petroleros ardieron tras chocar con minas",
+   "detalle": "La Armada habla de un tercer caso en el este del estrecho desde el viernes y la Guardia Revolucionaria, de dos en el oeste; sin buques identificados ni confirmación independiente.",
+   "fuente": "Tehran Times (Armada iraní y Guardia Revolucionaria)",
+   "url": "https://www.tehrantimes.com/news/533509/Iran-reports-more-tanker-fires-after-mine-strikes-in-Strait-of",
+   "paso": "ormuz",
+   "fiab": "C3"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Tehran Times: Irán informa de más petroleros incendiados por minas en Ormuz (26 de diciembre)",
+   "url": "https://www.tehrantimes.com/news/533509/Iran-reports-more-tanker-fires-after-mine-strikes-in-Strait-of"
+  },
+  {
+   "t": "Global Intelligence Briefing: avisos de UKMTO y resumen semanal hasta el 25 de diciembre",
+   "url": "https://intelligenceoriginal.com/2026/12/26/global-intelligence-briefing-26-december-2026/"
+  },
+  {
+   "t": "Antigua News (Reuters): ataque a un buque en el puerto de Ras Isa (26 de diciembre)",
+   "url": "https://antigua.news/2026/12/26/yemen-ras-isa-fuel-ship-strike-houthis-saudi-ports"
+  },
+  {
+   "t": "Arab News: la coalición actúa contra cuatro buques que abastecían a Ras Isa (27 de diciembre)",
+   "url": "https://arabnews.com/middle-east/yemeni-armed-forces-target-houthi-tankers-moving-fuel-from-taiz-3017894"
+  },
+  {
+   "t": "The National: víctimas en Riad por los restos de un misil hutí (26 de diciembre)",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
+  },
+  {
+   "t": "Canal de Panamá: aviso sobre el calado de 49 pies desde el 27 de diciembre",
+   "url": "https://pancanal.com/canal-de-panama-anuncia-ajuste-de-calado-como-parte-de-la-estrategia-hidrica-operacional/"
+  },
+  {
+   "t": "Seatrade Maritime: la ACP prevé bajar a 32 tránsitos diarios en enero o febrero",
+   "url": "https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}

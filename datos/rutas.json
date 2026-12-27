@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "pasos": [
   {
    "id": "malaca",
@@ -59,13 +59,13 @@
    ],
    "nivel": 4,
    "riesgo": "Conflicto hutíes–Arabia Saudí",
-   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Es el primer ataque confirmado contra un mercante en la zona desde el 24 de agosto. JMIC mantuvo el 17 de diciembre la amenaza en «sustancial»: ve muy posibles nuevos ataques selectivos, pero poco probable que se dirijan contra todo el tráfico. El 19 de diciembre la coalición saudí actuó contra tres buques que acusa de abastecer al puerto hutí de Ras Isa y avisó de que hará lo mismo con otros que eludan la inspección de la ONU. Cruzan unos 24 buques al día (13-16 de diciembre), frente a 61 en 2023.",
-   "fecha": "2026-12-20",
-   "fuente": "JMIC (actualización 123, vía UKMTO)",
-   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf",
+   "resumen": "El 16 de diciembre un proyectil alcanzó al petrolero LILAC, vinculado a Arabia Saudí, a 33 mn al noreste de Yibuti, junto al acceso sur del estrecho. UKMTO ha corregido su primer aviso: el buque no se ha hundido, sigue en llamas y faltan cuatro tripulantes; Yibuti habla de siete desaparecidos y 19 rescatados. Nadie lo ha reivindicado y los analistas lo atribuyen probablemente a los hutíes, que mantienen como objetivo a los buques con vínculos saudíes. Es el primer ataque confirmado contra un mercante en la zona desde el 24 de agosto. JMIC mantuvo el 17 de diciembre la amenaza en «sustancial»: ve muy posibles nuevos ataques selectivos, pero poco probable que se dirijan contra todo el tráfico. La coalición saudí presiona al puerto hutí de Ras Isa: el 19 de diciembre actuó contra tres buques que acusa de eludir la inspección de la ONU, el 25 un ataque aéreo alcanzó a otro mientras descargaba combustible (dos muertos según los hutíes) y el 26 anunció medidas contra cuatro más. Cruzan unos 24 buques al día (13-16 de diciembre), frente a 61 en 2023.",
+   "fecha": "2026-12-26",
+   "fuente": "Arab News (coalición saudí) y Reuters",
+   "url": "https://arabnews.com/middle-east/yemeni-armed-forces-target-houthi-tankers-moving-fuel-from-taiz-3017894",
    "lat": 12.6,
    "lon": 43.3,
-   "fiab": "A1"
+   "fiab": "A2"
   },
   {
    "id": "yeda",
@@ -272,17 +272,6 @@
    "url": "https://deeparrival.com/news/strait-of-gibraltar-ferries-levante-december-24-25-2026/",
    "paso": "estrecho",
    "fiab": "C2"
-  },
-  {
-   "fecha": "2026-12-21",
-   "zona": "Guayaquil (Ecuador)",
-   "tipo": "Crimen organizado",
-   "titulo": "80 kg de cocaína ocultos en los parantes de un contenedor que entraba al puerto de Guayaquil",
-   "detalle": "Operativo nocturno de la Unidad de Investigación de Puertos y Aeropuertos (UIPA); detenido el conductor del cabezal.",
-   "fuente": "Policía Nacional del Ecuador",
-   "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/",
-   "paso": "origen_sudam",
-   "fiab": "A2"
   },
   {
    "fecha": "2026-12-24",
@@ -1658,6 +1647,39 @@
    "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
    "paso": "aden",
    "fiab": "A1"
+  },
+  {
+   "fecha": "2026-12-25",
+   "zona": "Ras Isa (Yemen, Mar Rojo)",
+   "tipo": "Geopolítico",
+   "titulo": "Ataque aéreo contra un buque que descargaba combustible en el puerto hutí de Ras Isa",
+   "detalle": "Según Reuters, con fuentes militares yemeníes; la televisión hutí cuenta dos muertos y diez heridos y culpa a Arabia Saudí, y la coalición niega atacar a civiles. El buque no se ha identificado.",
+   "fuente": "Antigua News (Reuters, Al Masirah)",
+   "url": "https://antigua.news/2026/12/26/yemen-ras-isa-fuel-ship-strike-houthis-saudi-ports",
+   "paso": "bab",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-26",
+   "zona": "Ras Isa (Yemen, Mar Rojo)",
+   "tipo": "Geopolítico",
+   "titulo": "La coalición saudí actúa contra otros cuatro buques que abastecían a Ras Isa",
+   "detalle": "Los acusa de eludir la inspección de la ONU y fondear en aguas yemeníes sin permiso; no aclara qué medida tomó y avisa de que hará lo mismo con otros.",
+   "fuente": "Arab News (coalición saudí)",
+   "url": "https://arabnews.com/middle-east/yemeni-armed-forces-target-houthi-tankers-moving-fuel-from-taiz-3017894",
+   "paso": "bab",
+   "fiab": "A2"
+  },
+  {
+   "fecha": "2026-12-26",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Irán afirma que otros tres petroleros ardieron tras chocar con minas",
+   "detalle": "La Armada habla de un tercer caso en el este del estrecho desde el viernes y la Guardia Revolucionaria, de dos en el oeste; sin buques identificados ni confirmación independiente.",
+   "fuente": "Tehran Times (Armada iraní y Guardia Revolucionaria)",
+   "url": "https://www.tehrantimes.com/news/533509/Iran-reports-more-tanker-fires-after-mine-strikes-in-Strait-of",
+   "paso": "ormuz",
+   "fiab": "C3"
   }
  ],
  "rutas": {
@@ -2039,6 +2061,16 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-27",
+   "paso": "bab",
+   "texto": "Un ataque aéreo alcanzó el 25 de diciembre un buque que descargaba combustible en el puerto hutí de Ras Isa, y el 26 la coalición saudí anunció medidas contra otros cuatro buques. No hay ataques confirmados al tráfico mercante; el paso sigue en crítico."
+  },
+  {
+   "fecha": "2026-12-27",
+   "paso": "ormuz",
+   "texto": "Irán afirma que el 26 de diciembre otros tres petroleros ardieron tras chocar con minas en Ormuz, sin confirmación independiente. No hay nuevos avisos de UKMTO desde el ataque frente a Jubail; el paso sigue en crítico."
+  },
+  {
    "fecha": "2026-12-26",
    "paso": "ormuz",
    "texto": "Un proyectil incendió el 25 de diciembre un petrolero a 66 mn al noreste de Jubail (Arabia Saudí), sin heridos, y la Guardia Revolucionaria afirma que otros cuatro petroleros chocaron con minas, sin confirmación. El paso sigue en crítico."
@@ -2052,16 +2084,6 @@
    "fecha": "2026-12-25",
    "paso": "ormuz",
    "texto": "Un proyectil alcanzó el 24 de diciembre junto al petrolero AL TARF, fondeado frente a Shinas (Omán), con tres heridos y dos desaparecidos según la India; UKMTO sitúa el impacto en un remolcador abarloado. Otro petrolero fue atacado a la salida del estrecho, sin heridos. El paso sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-24",
-   "paso": "ormuz",
-   "texto": "Tres petroleros alcanzados por drones cerca de Basora el 23 de diciembre e Irak sin poder exportar crudo ese día; el 22, el metanero qatarí AL SHAMAL dañado en el Golfo Pérsico y el CHARLOTTE MAERSK alcanzado fondeado frente a Jor Fakkan. El paso sigue en crítico."
-  },
-  {
-   "fecha": "2026-12-23",
-   "paso": "yeda",
-   "texto": "UKMTO confirma que un petrolero fue alcanzado por un proyectil el 20 de diciembre mientras estaba atracado en la terminal petrolera de Jazán. Es el primer buque atacado en un puerto saudí del Mar Rojo tras la amenaza hutí: el paso sube de alto a crítico."
   }
  ],
  "enlaces": {

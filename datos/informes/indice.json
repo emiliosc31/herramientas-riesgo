@@ -1,5 +1,15 @@
 [
  {
+  "id": "diario-2026-12-27",
+  "tipo": "diario",
+  "fecha": "2026-12-27",
+  "desde": "2026-12-26",
+  "hasta": "2026-12-27",
+  "titulo": "Informe diario · 27 de diciembre de 2026",
+  "sintesis": "Día sin ataques confirmados contra el tráfico mercante: UKMTO no ha emitido nuevos avisos desde el petrolero alcanzado frente a Jubail el 25. Irán afirma que otros tres petroleros ardieron el 26 tras chocar con minas en Ormuz, sin confirmación, y en el Mar Rojo la coalición saudí aprieta el cerco al puerto hutí de Ras Isa, donde un ataque aéreo alcanzó el 25 un buque que descargaba combustible. No hay cambios de nivel: Ormuz, Bab el-Mandeb y los puertos saudíes del Mar Rojo siguen en crítico.",
+  "alerta": null
+ },
+ {
   "id": "diario-2026-12-26",
   "tipo": "diario",
   "fecha": "2026-12-26",
