@@ -1,0 +1,243 @@
+{
+ "id": "diario-2026-12-29",
+ "tipo": "diario",
+ "fecha": "2026-12-29",
+ "desde": "2026-12-28",
+ "hasta": "2026-12-29",
+ "titulo": "Informe diario · 29 de diciembre de 2026",
+ "sintesis": "Sube el coste humano en Ormuz: el 28 de diciembre un dron alcanzó al OCEAN FREEDOM y murió un tripulante indio, y UKMTO avisó de otros dos petroleros alcanzados al salir del estrecho, frente a Kumzar (un herido) y a 7 mn al norte de Jasab. En el crimen organizado, Ecuador intervino 112 kg de cocaína con destino a Países Bajos en Posorja y la Guardia Civil investiga si un alijo de 543 kg hallado en Almería pasó por Algeciras. No hay cambios de nivel: Ormuz, Bab el-Mandeb y los puertos saudíes del Mar Rojo siguen en crítico.",
+ "alerta": "Ataques en la ruta hacia Algeciras desde el Golfo (28 de diciembre): un marino muerto en el OCEAN FREEDOM, alcanzado por un dron cerca del Estrecho de Ormuz, y dos petroleros alcanzados por proyectiles al salir del estrecho, frente a Kumzar (un herido) y Jasab (Omán).",
+ "secciones": [
+  {
+   "titulo": "Qué ha pasado",
+   "vinetas": [
+    "Ormuz: el ministro indio de Navegación informó el 29 de diciembre de que un tripulante del OCEAN FREEDOM (bandera de Antigua y Barbuda, 17 tripulantes indios) murió por las heridas tras el ataque con dron del día 28; el buque se desvió a Jor Fakkan (EAU). No se ha publicado el punto exacto del ataque.",
+    "UKMTO avisó el 28 de dos petroleros alcanzados por proyectiles en el tránsito de salida: uno al este de Kumzar, con un tripulante herido, que siguió por sus medios, y otro a 7 mn al norte de Jasab a las 18:18 UTC (aviso 276-26), con la tripulación a salvo. No se ha confirmado si el primero es el OCEAN FREEDOM.",
+    "Ecuador: el 27 de diciembre la policía halló 112,68 kg de cocaína entre palés de fruta de un contenedor con destino a Países Bajos en el puerto de Posorja y detuvo al delegado de la empresa exportadora.",
+    "España: la Guardia Civil intervino durante el fin de semana unos 543 kg de cocaína en el Poniente almeriense, con dos detenidos. Fuentes de la investigación apuntan a un posible paso por el puerto de Algeciras, sin confirmar y con la causa bajo secreto.",
+    "No hemos encontrado novedades de las últimas 48 horas en las fuentes abiertas consultadas sobre el Mar Rojo y Bab el-Mandeb, el Golfo de Adén y la cuenca somalí, Malaca y Singapur (ReCAAP sigue sin publicar sus informes semanales de la segunda quincena de diciembre), el Golfo de Guinea, Tema, Abiyán, Lomé, Dakar, Suez, Panamá (sin avisos nuevos de la ACP), el Cabo, el cruce del Estrecho y Tánger Med, ni los puertos de Santos, Cartagena, Surinam, Shanghái o Jebel Ali."
+   ]
+  },
+  {
+   "titulo": "Qué significa para las rutas hacia Algeciras",
+   "vinetas": [
+    "Rutas desde el Golfo: tres buques alcanzados en un solo día y, por primera vez desde el AL TARF, un muerto. Dos de los ataques fueron contra buques que salían, es decir, con carga ya embarcada hacia destinos como Algeciras. Ormuz sigue en crítico.",
+    "Rutas desde Sudamérica: Posorja vuelve a aparecer como puerto de salida de cocaína en fruta hacia el norte de Europa, el mismo patrón que llega a Algeciras. Si se confirma que el alijo de Almería pasó por Algeciras, sería otro caso de droga que sale del recinto portuario sin ser detectada.",
+    "Resto de rutas: sin cambios desde el informe de ayer."
+   ]
+  },
+  {
+   "titulo": "Recomendaciones",
+   "vinetas": [
+    "Para cargas desde Jebel Ali y otros puertos del Golfo, confirmar con la naviera el plan de paso por Ormuz y que la cobertura de guerra y de tripulación sigue en vigor tras los ataques del 28.",
+    "Prever retrasos y desvíos a puertos de los EAU (como Jor Fakkan) de buques dañados, y revisar con el seguro qué ocurre con la carga en ese caso.",
+    "En contenedores de fruta desde Ecuador, pedir al proveedor la trazabilidad del llenado y los precintos, y pedir en Algeciras inspección a la llegada cuando el perfil de riesgo lo aconseje."
+   ]
+  }
+ ],
+ "cambios": [],
+ "pasos": {
+  "malaca": 2,
+  "ormuz": 4,
+  "aden": 3,
+  "bab": 4,
+  "yeda": 4,
+  "suez": 2,
+  "cabo": 1,
+  "guinea": 2,
+  "panama": 2,
+  "origen_sudam": 3,
+  "algeciras": 3,
+  "tanger": 3,
+  "estrecho": 2,
+  "origen_afro": 3
+ },
+ "rutasDims": {
+  "asia_suez": [
+   4,
+   3,
+   1,
+   4,
+   2
+  ],
+  "asia_cabo": [
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "golfo_suez": [
+   5,
+   3,
+   1,
+   5,
+   3
+  ],
+  "golfo_cabo": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "golfo_salalah": [
+   3,
+   4,
+   1,
+   4,
+   2
+  ],
+  "golfo_yeda": [
+   4,
+   1,
+   1,
+   3,
+   2
+  ],
+  "sudam_este_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "sudam_oeste_panama": [
+   1,
+   1,
+   5,
+   1,
+   2
+  ],
+  "sudam_oeste_magallanes": [
+   1,
+   1,
+   5,
+   1,
+   4
+  ],
+  "caribe_dir": [
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "na_roro": [
+   1,
+   1,
+   4,
+   1,
+   3
+  ],
+  "na_feeder": [
+   1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "ao_dir": [
+   1,
+   2,
+   4,
+   1,
+   1
+  ],
+  "ao_trans": [
+   1,
+   2,
+   4,
+   1,
+   2
+  ]
+ },
+ "incidentes": [
+  {
+   "fecha": "2026-12-28",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "MV OCEAN FREEDOM alcanzado por un dron: muere un marino indio",
+   "detalle": "Buque con bandera de Antigua y Barbuda y 17 tripulantes indios; según el ministro indio de Navegación, un marino murió por las heridas y el buque se desvió a Jor Fakkan. No consta el punto exacto del ataque.",
+   "fuente": "Business Standard (PTI, Ministerio de Puertos y Navegación de la India)",
+   "url": "https://www.business-standard.com/amp/india-news/indian-seafarer-killed-in-drone-strike-on-antigua-barbuda-flagged-vessel-126122900202_1.html",
+   "paso": "ormuz",
+   "fiab": "C2"
+  },
+  {
+   "fecha": "2026-12-28",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Petrolero alcanzado por un proyectil al este de Kumzar al salir del estrecho: un herido",
+   "detalle": "Según UKMTO, el buque hacía el tránsito de salida y pudo seguir por sus medios; sin daños ambientales comunicados. Podría tratarse del OCEAN FREEDOM, sin confirmar.",
+   "fuente": "Middle East Eye (UKMTO)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-28",
+   "zona": "Estrecho de Ormuz",
+   "tipo": "Geopolítico",
+   "titulo": "Segundo petrolero alcanzado el mismo día a 7 mn al norte de Jasab, también de salida",
+   "detalle": "Aviso UKMTO 276-26: impacto hacia las 18:18 UTC, tripulación a salvo y sin contaminación comunicada; no se ha identificado el buque.",
+   "fuente": "DefconLevel (texto del aviso UKMTO 276-26)",
+   "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz",
+   "paso": "ormuz",
+   "fiab": "C1"
+  },
+  {
+   "fecha": "2026-12-28",
+   "zona": "Almería (posible paso por Algeciras)",
+   "tipo": "Crimen organizado",
+   "titulo": "543 kg de cocaína en el Poniente almeriense; los primeros indicios apuntan al puerto de Algeciras",
+   "detalle": "Dos detenidos, uno en prisión provisional; la causa, de la UCO, está bajo secreto y el paso por Algeciras no está confirmado.",
+   "fuente": "Algeciras al Minuto (Europa Press)",
+   "url": "https://www.algecirasalminuto.es/sucesos/algeciras-alijo-cocaina-almeria/",
+   "paso": "algeciras",
+   "fiab": "C3"
+  },
+  {
+   "fecha": "2026-12-27",
+   "zona": "Ecuador (Posorja)",
+   "tipo": "Crimen organizado",
+   "titulo": "112,68 kg de cocaína entre palés de fruta con destino a Países Bajos en Posorja",
+   "detalle": "313 láminas ocultas en un contenedor de exportación; detenido el delegado de la empresa exportadora, según el ministro del Interior de Ecuador.",
+   "fuente": "El Comercio (Ministerio del Interior de Ecuador)",
+   "url": "https://www.elcomercio.com/actualidad/seguridad/policia-de-ecuador-descubre-313-laminas-con-cocaina-en-un-cargamento-de-fruta-en-posorja/",
+   "paso": "origen_sudam",
+   "fiab": "C2"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Business Standard (PTI): muere un marino indio en el ataque con dron al OCEAN FREEDOM (29 de diciembre)",
+   "url": "https://www.business-standard.com/amp/india-news/indian-seafarer-killed-in-drone-strike-on-antigua-barbuda-flagged-vessel-126122900202_1.html"
+  },
+  {
+   "t": "The Week: desvío del OCEAN FREEDOM a Jor Fakkan (29 de diciembre)",
+   "url": "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html"
+  },
+  {
+   "t": "Middle East Eye (UKMTO): petrolero alcanzado al este de Kumzar (28 de diciembre)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz"
+  },
+  {
+   "t": "Middle East Eye (UKMTO): segundo petrolero alcanzado al norte de Jasab (28 de diciembre)",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto"
+  },
+  {
+   "t": "DefconLevel: texto del aviso UKMTO 276-26 (28 de diciembre)",
+   "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz"
+  },
+  {
+   "t": "El Comercio: 112,68 kg de cocaína en fruta en Posorja (28 de diciembre)",
+   "url": "https://www.elcomercio.com/actualidad/seguridad/policia-de-ecuador-descubre-313-laminas-con-cocaina-en-un-cargamento-de-fruta-en-posorja/"
+  },
+  {
+   "t": "Algeciras al Minuto (Europa Press): alijo de Almería con posible paso por Algeciras (28 de diciembre)",
+   "url": "https://www.algecirasalminuto.es/sucesos/algeciras-alijo-cocaina-almeria/"
+  }
+ ],
+ "nota": "Informe elaborado con fuentes abiertas y revisado por el consultor antes de su difusión. Las puntuaciones son orientativas."
+}
